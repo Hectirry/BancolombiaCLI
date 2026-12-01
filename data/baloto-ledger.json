@@ -574,6 +574,27 @@
       "note": "seed 1134, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; second proposal for this night: on 2026-11-20 22:00 COT the owner asked for different combinations and for algorithms that learn from the misses; replaces the super/posterior entry recorded 2026-11-21T02:56Z (11 18 31 37 41 + 11, 04 20 22 27 33 + 13); seed is the next after 1126, counting up from the date seed 1121, whose two tickets both have a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
       "revancha": true,
       "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-01T15:30:25.889Z",
+      "targetDate": "2026-12-02",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            4,
+            9,
+            18,
+            31,
+            36
+          ],
+          "super": 1
+        }
+      ],
+      "note": "seed 1202, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked for one combination ('dame una combinación', 2026-12-01); recorded with Revancha, as every entry since 2026-10-24; seed is the first from the date seed 1202 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }
