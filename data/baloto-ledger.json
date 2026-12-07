@@ -595,6 +595,27 @@
       "note": "seed 1202, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked for one combination ('dame una combinación', 2026-12-01); recorded with Revancha, as every entry since 2026-10-24; seed is the first from the date seed 1202 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
       "revancha": true,
       "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-07T02:18:30.040Z",
+      "targetDate": "2026-12-07",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            8,
+            9,
+            31,
+            32,
+            41
+          ],
+          "super": 10
+        }
+      ],
+      "note": "seed 1207, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked which combination to use for the 2026-12-07 draw ('que combinación uso para mañana', 2026-12-06 21:17 COT); one ticket, recorded with Revancha as he played it on 2026-12-02; seed is the first from the date seed 1207 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }
