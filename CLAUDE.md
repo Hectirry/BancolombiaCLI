@@ -128,6 +128,16 @@ with `--note`.
 Do not present RTP, breakeven jackpot or co-winner figures alongside it
 unless asked; the owner has said that reads as optimising payout again.
 
+Since 2026-12-08 the owner also has a numbered list of 1 000 simulated draws
+(`experiments/balotera/results/sorteos-1000-2026-12-08.txt`, written by
+`experiments/balotera/sorteos.ts` from operating-system entropy and committed
+before he chose from it). When he names a draw number, hand him that line
+exactly as it stands. It is his own way of choosing among equally likely
+tickets — the simulator's automatic — not a recommendation of the model: say
+so in one line, not a lecture. If he plays it, record it in the ledger under
+its own family (`sim/owner-pick`, never `super/*`), and keep rule 2 in view:
+next to another ticket, the two Súper Balotas should differ.
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that

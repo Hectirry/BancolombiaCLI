@@ -112,3 +112,25 @@ bun experiments/balotera/analyse.ts out
 
 About 0.15 s a draw on one core. The archived draws were produced with Bun;
 another engine gives different draws and the same statistics.
+
+## `sorteos.ts` — a numbered list to pick a ticket from
+
+Owner, 2026-12-08: generate 1 000 random draws with the simulator; he names
+afterwards the number of the draw he wants.
+
+`bun experiments/balotera/sorteos.ts <count> <out path without extension>`
+writes complete draws — five balls from the 43-ball machine, then one from the
+16-ball machine, on the page's settings — numbered from 1, with seeds from a
+stream started by 32 bits of operating-system entropy. Nobody chose the list,
+its author included; the base seed is in the file and reproduces it in the
+same engine.
+
+`results/sorteos-1000-2026-12-08.txt` (and `.json`, with seeds and extraction
+order) is that list: base seed 1579582671, Bun 1.4.4, 1 000 distinct
+combinations, main numbers χ²(42) = 37.0, Súper Balota χ²(15) = 22.1 — a fair
+machine by construction. It was committed before the owner named a number, so
+the draw he is handed is the one that was already there.
+
+It is a way of choosing a ticket, like an automatic one: draw N of the list is
+exactly as likely to come out of the real machine as any other combination.
+Nothing in it is a selection criterion (sections 1–3 above).
