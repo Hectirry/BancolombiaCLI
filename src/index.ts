@@ -309,6 +309,24 @@ baloto
   });
 
 baloto
+  .command("record")
+  .description("Write tickets that did not come from `super` (the owner's own picks, an experiment) to the ledger against the next draw")
+  .requiredOption("--model <label>", "family/label for the entry, e.g. sim/owner-pick; never super/*")
+  .option(
+    "--ticket <numbers>",
+    'A ticket as "n n n n n + s"; repeat the option for several',
+    (value: string, all: string[]) => [...all, value],
+    [] as string[],
+  )
+  .option("-g, --game <game>", "baloto or revancha", "baloto")
+  .option("--revancha", "The tickets also play the night's Revancha draw")
+  .option("--note <text>", "A remark kept in the entry")
+  .action(async (opts: Record<string, unknown>) => {
+    const { recordCommand } = await import("./commands/baloto.ts");
+    await recordCommand(opts as never);
+  });
+
+baloto
   .command("ledger <action> [path]")
   .description("backup: copy the live ledger into data/ (commit it); restore: add the backup's entries the live ledger lacks")
   .action(async (action: string, path: string | undefined) => {

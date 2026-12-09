@@ -24,6 +24,32 @@ describe("nextDrawDate", () => {
   });
 });
 
+describe("parseTicket", () => {
+  test("reads five numbers, a plus and the Súper Balota, however they are spaced, and sorts the five", async () => {
+    const { parseTicket } = await import("../src/baloto/ledger.ts");
+    expect(parseTicket("05 08 24 27 36 + 15")).toEqual({ main: [5, 8, 24, 27, 36], super: 15 });
+    expect(parseTicket("36,5,27, 8,24+15")).toEqual({ main: [5, 8, 24, 27, 36], super: 15 });
+    expect(parseTicket("  1 2 3 4 43   +   16 ")).toEqual({ main: [1, 2, 3, 4, 43], super: 16 });
+  });
+
+  test("refuses anything that is not a playable ticket, and says why", async () => {
+    const { parseTicket } = await import("../src/baloto/ledger.ts");
+    expect(() => parseTicket("05 08 24 27 36 15")).toThrow('one "+"');
+    expect(() => parseTicket("05 08 24 27 + 15")).toThrow("5 main numbers and has 4");
+    expect(() => parseTicket("05 08 24 27 36 40 + 15")).toThrow("has 6");
+    expect(() => parseTicket("05 08 24 27 27 + 15")).toThrow("repeated");
+    expect(() => parseTicket("05 08 24 27 44 + 15")).toThrow("from 1 to 43");
+    expect(() => parseTicket("00 08 24 27 36 + 15")).toThrow("from 1 to 43");
+    expect(() => parseTicket("05 08 24 27 36 + 17")).toThrow("from 1 to 16");
+    expect(() => parseTicket("05 08 24 27 36 + 0")).toThrow("from 1 to 16");
+    expect(() => parseTicket("05 08 24 27 36 + 1 2")).toThrow("exactly one Súper Balota");
+    expect(() => parseTicket("05 08 24 27 36 + ")).toThrow("exactly one Súper Balota");
+    expect(() => parseTicket("05 08 24 27 3x + 15")).toThrow("from 1 to 43");
+    expect(() => parseTicket("05 08 24 27 3.5 + 15")).toThrow("from 1 to 43");
+    expect(() => parseTicket("05 08 24 27 36 + 15 + 2")).toThrow('one "+"');
+  });
+});
+
 describe("recordRecommendation", () => {
   test("keeps the last word per (draw, game, model) and sorts by target", () => {
     let ledger: Ledger = { entries: [] };

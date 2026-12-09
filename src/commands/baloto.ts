@@ -1763,6 +1763,69 @@ export async function simulateCommand(opts: {
  * does not have it; `backup` copies it into `data/`, `restore` adds back the
  * entries the live file lacks and never rewrites one it has.
  */
+/**
+ * `baloto record` — write tickets that did not come from `baloto super` to the
+ * ledger against the next draw: the owner's own picks, an experiment. The
+ * night is then scored like any other, under its own model label, and is
+ * never mixed with the model's recommendations.
+ */
+export async function recordCommand(opts: {
+  game?: string;
+  model?: string;
+  ticket?: string[];
+  revancha?: boolean;
+  note?: string;
+}): Promise<void> {
+  const game = parseGame(opts.game);
+  const model = (opts.model ?? "").trim();
+  if (!/^[a-z0-9-]+\/[a-z0-9-]+$/i.test(model)) {
+    throw new Error('--model must look like family/label, for example "sim/owner-pick".');
+  }
+  const { entryExpectation, loadLedger, modelFamily, nextDrawDate, parseTicket, recordRecommendation, saveLedger } =
+    await import("../baloto/ledger.ts");
+  if (modelFamily(model) === "super") {
+    throw new Error("The model's own tickets are recorded by `baloto super --record`. Use another family here, such as sim/owner-pick.");
+  }
+  const tickets = (opts.ticket ?? []).map(parseTicket);
+  if (tickets.length === 0) throw new Error('Give at least one --ticket "n n n n n + s".');
+  const dataset = await requireDataset();
+  const draws = drawsFor(dataset, game);
+  const latest = draws[draws.length - 1]?.date;
+  if (!latest) throw new Error("No draws in the dataset: run `bancolombia baloto update` first.");
+
+  const revancha = opts.revancha === true;
+  const entry = {
+    recordedAt: new Date().toISOString(),
+    targetDate: nextDrawDate(latest),
+    game,
+    model,
+    tickets,
+    ...(opts.note ? { note: opts.note } : {}),
+    revancha,
+    cost: tickets.length * (ECONOMICS.ticketPrice + (revancha ? ECONOMICS.revanchaPrice : 0)),
+  };
+  await saveLedger(recordRecommendation(await loadLedger(), entry));
+
+  const two = (n: number) => String(n).padStart(2, "0");
+  console.log(table(["MAIN NUMBERS", "SÚPER"], tickets.map((t) => [t.main.map(two).join(" "), two(t.super)])));
+  console.log("");
+  const balls = new Set(tickets.map((t) => t.super)).size;
+  if (balls < tickets.length) {
+    console.log(
+      c.yellow(
+        `  ${tickets.length} tickets carry ${balls} distinct Súper Balota(s): a repeated ball adds no coverage — ` +
+          "the hit probability below counts each ball once.",
+      ),
+    );
+  }
+  console.log(
+    c.green(
+      `  Recorded as ${model} for the ${entry.targetDate} draw${revancha ? " (Baloto and Revancha)" : ""}: ${money(entry.cost)} staked ` +
+        `against a ${pct(entryExpectation(entry))} night. Score it afterwards with: bancolombia baloto score`,
+    ),
+  );
+}
+
 export async function ledgerCommand(action: string, path: string | undefined): Promise<void> {
   const { ledgerBackupPath, ledgerPath, loadLedger, mergeLedgers, readLedgerFile, saveLedger, writeLedgerFile } =
     await import("../baloto/ledger.ts");

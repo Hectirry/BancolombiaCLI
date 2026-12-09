@@ -14,7 +14,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetPath, type Draw, type Game } from "./dataset.ts";
-import { ECONOMICS, PRIZE_TIERS, SUPER_POOL, classify } from "./rules.ts";
+import { ECONOMICS, MAIN_PICK, MAIN_POOL, PRIZE_TIERS, SUPER_POOL, classify } from "./rules.ts";
 import { poissonBinomialPmf } from "./numeric.ts";
 
 export interface LedgerTicket {
@@ -133,6 +133,35 @@ export function mergeLedgers(live: Ledger, backup: Ledger): { ledger: Ledger; ad
   const entries = [...live.entries, ...added];
   entries.sort((a, b) => a.targetDate.localeCompare(b.targetDate) || a.recordedAt.localeCompare(b.recordedAt));
   return { ledger: { entries }, added: added.length, kept: backup.entries.length - added.length };
+}
+
+/**
+ * "05 08 24 27 36 + 15" → a ticket: five main numbers, a "+", the Súper
+ * Balota. Spaces or commas may separate the numbers. Anything that is not
+ * five distinct numbers of 1–43 and one Súper Balota of 1–16 is refused,
+ * because a mistyped ticket in the ledger would be scored as if it had been
+ * played.
+ */
+export function parseTicket(text: string): LedgerTicket {
+  const parts = text.split("+");
+  const numbers = (part: string): number[] =>
+    part
+      .trim()
+      .split(/[\s,]+/)
+      .filter((word) => word.length > 0)
+      .map((word) => (/^\d+$/.test(word) ? Number(word) : Number.NaN));
+  const main = numbers(parts[0] ?? "");
+  const supers = numbers(parts[1] ?? "");
+  const fail = (why: string): never => {
+    throw new Error(`"${text}" is not a ticket: ${why}. Write it as "05 08 24 27 36 + 15".`);
+  };
+  if (parts.length !== 2) fail('it needs one "+" before the Súper Balota');
+  if (main.length !== MAIN_PICK) fail(`it needs ${MAIN_PICK} main numbers and has ${main.length}`);
+  if (main.some((n) => !(n >= 1 && n <= MAIN_POOL))) fail(`the main numbers go from 1 to ${MAIN_POOL}`);
+  if (new Set(main).size !== MAIN_PICK) fail("a main number is repeated");
+  if (supers.length !== 1) fail("it needs exactly one Súper Balota");
+  if (!(supers[0]! >= 1 && supers[0]! <= SUPER_POOL)) fail(`the Súper Balota goes from 1 to ${SUPER_POOL}`);
+  return { main: [...main].sort((a, b) => a - b), super: supers[0]! };
 }
 
 /** Draw days: Monday (1), Wednesday (3), Saturday (6). */

@@ -225,6 +225,8 @@ bancolombia baloto algorithms               # Markov, affinity, k-NN, delta, log
 bancolombia baloto regime                   # hidden-Markov regimes vs i.i.d. by BIC; Baloto × Revancha independence
 bancolombia baloto super -n 2 --revancha    # the same tickets in both of the night's draws: 1 − (1 − N/16)²
 bancolombia baloto super -n 3 --record      # …and write the tickets to the ledger before the draw
+bancolombia baloto record --model sim/owner-pick --ticket "05 08 24 27 36 + 15" --revancha
+                                            # tickets that did not come from the model (the owner's own picks), scored under their own label
 bancolombia baloto score                    # every recorded recommendation vs the draw that followed
 bancolombia baloto postmortem --draws 12    # why the last draws were missed, and what chance alone would have "found"
 bancolombia baloto simulate -n 2 --revancha # what each level of coverage buys over a season; the ball choice replayed on the real nights

@@ -616,6 +616,37 @@
       "note": "seed 1207, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked which combination to use for the 2026-12-07 draw ('que combinación uso para mañana', 2026-12-06 21:17 COT); one ticket, recorded with Revancha as he played it on 2026-12-02; seed is the first from the date seed 1207 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
       "revancha": true,
       "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-09T01:05:50.259Z",
+      "targetDate": "2026-12-09",
+      "game": "baloto",
+      "model": "sim/owner-pick",
+      "tickets": [
+        {
+          "main": [
+            5,
+            8,
+            24,
+            27,
+            36
+          ],
+          "super": 15
+        },
+        {
+          "main": [
+            14,
+            17,
+            24,
+            30,
+            34
+          ],
+          "super": 13
+        }
+      ],
+      "note": "the owner's own pick: draws 777 and 536 of the 1 000 simulated draws in experiments/balotera/results/sorteos-1000-2026-12-08.txt (sha256 743b3da7…a6ee47, committed in 1f6d305 at 2026-12-09T00:59Z, before he named the numbers at 01:04Z); not a recommendation of the model; recorded with Revancha, as he played on 2026-12-02",
+      "revancha": true,
+      "cost": 18000
     }
   ]
 }

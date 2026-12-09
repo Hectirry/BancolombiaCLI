@@ -135,8 +135,11 @@ before he chose from it). When he names a draw number, hand him that line
 exactly as it stands. It is his own way of choosing among equally likely
 tickets — the simulator's automatic — not a recommendation of the model: say
 so in one line, not a lecture. If he plays it, record it in the ledger under
-its own family (`sim/owner-pick`, never `super/*`), and keep rule 2 in view:
-next to another ticket, the two Súper Balotas should differ.
+its own family, never `super/*`
+(`bun src/index.ts baloto record --model sim/owner-pick --ticket "n n n n n + s" [--ticket …] --revancha --note "…"`,
+which refuses a mistyped ticket and a `super/*` label), back the ledger up,
+and keep rule 2 in view: next to another ticket, the two Súper Balotas should
+differ. First use: draws 777 and 536 for 2026-12-09.
 
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
@@ -278,7 +281,8 @@ cuando el examen sale limpio." Never refit on a single draw.
 The live half of that discipline is the **ledger** (`src/baloto/ledger.ts`,
 `~/.bancolombia/baloto-ledger.json`): `baloto super --record` writes the
 tickets against the next draw date *before* the draw, with their cost and
-whether they play Revancha; `baloto score` matches every entry to every draw
+whether they play Revancha (`baloto record` does the same for tickets that
+did not come from the model, under their own label); `baloto score` matches every entry to every draw
 it played and reports Súper Balota hits against the exact expectation
 (Σ over nights of N/16, or 1 − (1 − N/16)² with Revancha) with a two-sided
 exact binomial p-value, pesos staked per hit against the model's own figure,
