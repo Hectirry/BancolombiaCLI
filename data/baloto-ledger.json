@@ -647,6 +647,27 @@
       "note": "the owner's own pick: draws 777 and 536 of the 1 000 simulated draws in experiments/balotera/results/sorteos-1000-2026-12-08.txt (sha256 743b3da7…a6ee47, committed in 1f6d305 at 2026-12-09T00:59Z, before he named the numbers at 01:04Z); not a recommendation of the model; recorded with Revancha, as he played on 2026-12-02",
       "revancha": true,
       "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-13T14:24:35.578Z",
+      "targetDate": "2026-12-14",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            1,
+            8,
+            12,
+            22,
+            30
+          ],
+          "super": 10
+        }
+      ],
+      "note": "seed 1214, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked to run the routine ('Corre la rutina', 2026-12-13 09:23 COT): history updated, ledger scored, one ticket with Revancha as on 2026-12-02 and 2026-12-07; seed is the first from the date seed 1214 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }
