@@ -668,6 +668,27 @@
       "note": "seed 1214, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked to run the routine ('Corre la rutina', 2026-12-13 09:23 COT): history updated, ledger scored, one ticket with Revancha as on 2026-12-02 and 2026-12-07; seed is the first from the date seed 1214 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
       "revancha": true,
       "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-14T02:03:38.620Z",
+      "targetDate": "2026-12-14",
+      "game": "baloto",
+      "model": "judgment/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            4,
+            5,
+            8,
+            25,
+            32
+          ],
+          "super": 10
+        }
+      ],
+      "note": "the owner asked for one combination by my own judgment, rules set aside for that prompt (2026-12-13 21:00 COT). Súper Balota 10: the ball with the highest one-step probability under the change-point model summed over both draws (Baloto 8.48 %, Revancha 6.51 %), because it came out 25 times in Baloto's last 200 draws against 12.5 expected (z 3.65; a fair pair of machines shows a trailing run that hot in 14 % of histories; Revancha 8 of 200). Mains: the five most drawn over both machines (2 008 draws). A judgment call inside noise, not a rule that cleared the tournament; recorded so it is scored and not remembered",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }
