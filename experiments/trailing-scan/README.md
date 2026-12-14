@@ -33,4 +33,8 @@ that the run dissolves: about 9 appearances in the next 145 draws, not 18.
 
 On the owner's request for one combination by judgment alone (2026-12-13),
 this run was the tie-break for the Súper Balota: ledger entry
-`judgment/own-criteria` for 2026-12-14, 04 05 08 25 32 + 10.
+`judgment/own-criteria` for 2026-12-14, 04 05 08 25 32 + 10. The routine
+ticket for that night already carried ball 10, so when the owner asked for a
+new one the same evening it was replaced, before the draw, by
+14 27 33 36 42 + 13 (`experiments/judgment/ticket.ts`: a ball and numbers no
+ticket on record carries, then the same order).

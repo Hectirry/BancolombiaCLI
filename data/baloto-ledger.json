@@ -670,23 +670,23 @@
       "cost": 9000
     },
     {
-      "recordedAt": "2026-12-14T02:03:38.620Z",
+      "recordedAt": "2026-12-14T03:00:08.600Z",
       "targetDate": "2026-12-14",
       "game": "baloto",
       "model": "judgment/own-criteria",
       "tickets": [
         {
           "main": [
-            4,
-            5,
-            8,
-            25,
-            32
+            14,
+            27,
+            33,
+            36,
+            42
           ],
-          "super": 10
+          "super": 13
         }
       ],
-      "note": "the owner asked for one combination by my own judgment, rules set aside for that prompt (2026-12-13 21:00 COT). Súper Balota 10: the ball with the highest one-step probability under the change-point model summed over both draws (Baloto 8.48 %, Revancha 6.51 %), because it came out 25 times in Baloto's last 200 draws against 12.5 expected (z 3.65; a fair pair of machines shows a trailing run that hot in 14 % of histories; Revancha 8 of 200). Mains: the five most drawn over both machines (2 008 draws). A judgment call inside noise, not a rule that cleared the tournament; recorded so it is scored and not remembered",
+      "note": "second judgment ticket for this night: the owner asked for a new prediction 'by your own rules and criteria, with maximum reasoning to hit' (2026-12-13 21:49 COT). Replaces 04 05 08 25 32 + 10, recorded 2026-12-14T02:03Z for the same draw (kept in git history): its ball is the one the super/tracker ticket for this night already carries, and two tickets on one ball hit at 1/16, not 2/16. Built by experiments/judgment/ticket.ts. Coverage first, the one step that is not a tie-break: a Súper Balota and five numbers that neither ticket on record carries, so next to either of them the night is 23.44 % for $18.000 instead of 12.11 %. Ball 13: the highest change-point probability summed over both draws among the balls left (13.59 % against 12.50 %), and the most drawn over both machines (142 in 2 008). Mains: the five most drawn over both machines among the numbers left, amplitude 28. The order itself is not a prediction: replayed walk-forward on 604 nights its first ball hit on 57 against 73.1 expected and its second on 76",
       "revancha": true,
       "cost": 9000
     }

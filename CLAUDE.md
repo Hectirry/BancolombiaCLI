@@ -141,6 +141,30 @@ which refuses a mistyped ticket and a `super/*` label), back the ledger up,
 and keep rule 2 in view: next to another ticket, the two Súper Balotas should
 differ. First use: draws 777 and 536 for 2026-12-09.
 
+Since 2026-12-13 the owner also asks, some nights, for a combination "by your
+own rules and criteria", the rules above set aside for that prompt. That is a
+ticket by judgment: its own ledger family (`judgment/own-criteria`, recorded
+with `baloto record`), never `super/*`, and never a reason to touch `super`.
+`bun experiments/judgment/ticket.ts` builds it, so that it is the same three
+steps every time and the ledger scores a rule instead of a mood. (1) Coverage
+against the night comes first, and is the only step that is not a tie-break:
+a Súper Balota and five numbers that no ticket already on record for that
+night carries — rules 2 and 5, read across entries. The first judgment ticket
+(04 05 08 25 32 + 10 for 2026-12-14) repeated the routine ticket's ball: two
+tickets with Revancha at 12.11 % where 23.44 % was on offer. The owner asked
+for a new one the same evening and 14 27 33 36 42 + 13 replaced it. (2) The
+ball: the highest change-point probability summed over both draws. (3) The
+numbers: the most drawn over both machines, with a typical amplitude. Steps 2
+and 3 are an order among equals: replayed walk-forward on 604 nights
+(`ticket.ts replay`) the first ball of that order hit on 57 nights against
+73.1 expected (z = −2.01), the second on 76 (+0.36), and the numbers matched
+0.5695 a draw against 0.5814 (z = −0.60). So say in one line that only the
+coverage is real, and give the exact figures next to the tickets he already
+holds, which the script prints. The evidence moves slowly: with nothing else
+on record it still returns 04 05 08 25 32 + 10. A second request for the same
+night replaces the first in the ledger (one entry per family); say why in the
+note.
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that
@@ -188,7 +212,7 @@ a tiebreak.
 | Multiple-comparison control (Holm, Bonferroni) | false positives from scanning 43×19 features | TESTED `profile`: 38 comparisons, none survive |
 | Walk-forward / holdout validation | overfitting of any rule | ENTERED: the discipline every tournament uses |
 | Sequential analysis (Wald SPRT) | deciding "persist" without peeking | TESTED as a *plan*: H0 18.75 % vs H1 21 %, α=β=5 % needs ≈1 850 draws (~12 years at 156/yr) to decide. Live hypotheses will not resolve in a season; say so. |
-| Extreme-value / scan statistics | a window where one ball ran hot | TESTED `physical`: max 3.61σ over 110 596 cells vs 5.11σ critical; Súper 10/14 at p=0.078 corrected. **Watch item, 2026-12-13** (`experiments/trailing-scan/`): Súper Balota 10 came out 25 times in Baloto's last 200 draws against 12.5 (z = 3.65); a fair pair of machines, searched over 16 balls × 8 trailing windows × 2 machines, shows a run that hot in 14.1 % of histories, and Revancha shows the same ball 8 times in its last 200. Not evidence. Telling 12.5 % from 6.25 % takes about 145 further Baloto draws; a fair machine predicts the run dissolves (≈ 9 appearances in those 145, not 18). It was the tie-break of the one ticket the owner asked for by judgment alone, rules set aside (`judgment/own-criteria`, 2026-12-14) — a ledger entry of its own, not a change to `super`. |
+| Extreme-value / scan statistics | a window where one ball ran hot | TESTED `physical`: max 3.61σ over 110 596 cells vs 5.11σ critical; Súper 10/14 at p=0.078 corrected. **Watch item, 2026-12-13** (`experiments/trailing-scan/`): Súper Balota 10 came out 25 times in Baloto's last 200 draws against 12.5 (z = 3.65); a fair pair of machines, searched over 16 balls × 8 trailing windows × 2 machines, shows a run that hot in 14.1 % of histories, and Revancha shows the same ball 8 times in its last 200. Not evidence. Telling 12.5 % from 6.25 % takes about 145 further Baloto draws; a fair machine predicts the run dissolves (≈ 9 appearances in those 145, not 18). It was the tie-break of the first ticket the owner asked for by judgment alone, rules set aside (04 05 08 25 32 + 10 for 2026-12-14, replaced the same evening by 14 27 33 36 42 + 13 because the routine ticket already carried the 10; `experiments/judgment/`) — a ledger entry of its own, not a change to `super`. |
 | Power analysis | what size of bias the data could even see | TESTED: 80 % power only for a ball ≥2× (main) or ≥2.4× (Súper) likelier at W=200. "Clean" means "no bias ≥ +100 %", not "no bias". |
 | Change-point detection (CUSUM / max-χ² over split points) | a ball set swapped mid-history | TESTED 2026-10-04: real max χ² 124 vs fair median 134, p=0.89 — no regime change |
 | Bayesian online change-point detection (Adams–MacKay: a posterior over how long the current regime has lasted, hazard 1/200, Dirichlet-multinomial inside each regime) | a regime that changed recently, and a forecast rebuilt from the draws since | TESTED 2026-11-21 `online.ts`, ENTERED: it believes the current regime covers 863 of 994 Baloto draws and 951 of 994 Revancha draws, and gives 10.7 % and 3.6 % to a change within the last 50 against 22.2 % from the hazard alone — the evidence argues *against* a change. As a rule: z −0.35 (Baloto, 3 balls) and −0.35 (Revancha) against 3.12. On a planted change (ball 3 at 30 % for 400 draws, then ball 12 at 40 % for 150) it dates the change at 142 draws for a true 150 and hits 41/110 against 8/110 for the all-time count, so the null on the real draws is a finding, not blindness. |
