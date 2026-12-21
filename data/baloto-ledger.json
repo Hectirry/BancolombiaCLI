@@ -720,6 +720,27 @@
       "note": "seed 1221, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; seed 1221, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked for today's combinations ('Dame las combinaciones para hoy', 2026-12-20 21:08 COT, a Sunday without a draw, so the next draw 2026-12-21); two tickets with Revancha, his usual $18.000 play; seed is the first from the date seed 1221 whose two tickets both have a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
       "revancha": true,
       "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-21T02:29:32.234Z",
+      "targetDate": "2026-12-21",
+      "game": "baloto",
+      "model": "judgment/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            4,
+            5,
+            8,
+            25,
+            32
+          ],
+          "super": 10
+        }
+      ],
+      "note": "the owner asked for a combination by my own rules and criteria ('Dame una combinación con tus propias reglas y criterios', 2026-12-20 21:29 COT). Built by experiments/judgment/ticket.ts. Coverage first, the one step that is not a tie-break: ball 10 and five numbers that neither super/tracker ticket on record for this night (15 23 41 42 43 + 14, 10 16 29 33 35 + 01) carries, so the night is 33.98 % for the Súper Balota with all three tickets and Revancha ($27.000) against 23.44 % with the two. Ball 10: the highest change-point probability summed over both draws (14.74 % against 12.50 %). Mains: the five most drawn over both machines, amplitude 28. The same ticket the script gave first for 2026-12-14, because the evidence moves slowly; that night it was replaced only because the routine ticket already carried ball 10. The order itself is not a prediction: replayed walk-forward on 604 nights its first ball hit on 57 against 73.1 expected",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }
