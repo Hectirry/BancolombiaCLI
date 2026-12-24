@@ -762,6 +762,37 @@
       "note": "the owner asked for a combination by my own criteria ('Ahora dame una combinación para hoy con tus criterios', 2026-12-24 06:47 COT, a Thursday without a draw, so the next draw 2026-12-26). Built by experiments/judgment/ticket.ts. Nothing else is on record for this night, so the coverage step leaves every ball and number free. Ball 10: the highest change-point probability summed over both draws (14.09 % against 12.50 %). Mains: the five most drawn over both machines, amplitude 28. The same ticket as for 2026-12-21 (no match on either draw that night): two more nights do not move the order. The order itself is not a prediction: replayed walk-forward on 609 nights its first ball hit on 57 against 73.7 expected (z -2.08)",
       "revancha": true,
       "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-24T11:51:20.138Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            3,
+            12,
+            14,
+            19,
+            31
+          ],
+          "super": 3
+        },
+        {
+          "main": [
+            6,
+            9,
+            13,
+            17,
+            39
+          ],
+          "super": 1
+        }
+      ],
+      "note": "seed 1227, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; seed 1227, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked for today's combinations ('Dame las combinaciones para hoy', 2026-12-24 06:50 COT, a Thursday without a draw, so the next draw 2026-12-26); two tickets with Revancha, his usual $18.000 play; seed is the first from the date seed 1226 whose two tickets both have a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude); 1226 gave amplitudes 21 and 18. The judgment/own-criteria ticket on record for this night (04 05 08 25 32 + 10) shares no ball and no number with these",
+      "revancha": true,
+      "cost": 18000
     }
   ]
 }
