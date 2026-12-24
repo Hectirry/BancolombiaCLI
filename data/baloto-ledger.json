@@ -793,6 +793,47 @@
       "note": "seed 1227, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; seed 1227, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked for today's combinations ('Dame las combinaciones para hoy', 2026-12-24 06:50 COT, a Thursday without a draw, so the next draw 2026-12-26); two tickets with Revancha, his usual $18.000 play; seed is the first from the date seed 1226 whose two tickets both have a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude); 1226 gave amplitudes 21 and 18. The judgment/own-criteria ticket on record for this night (04 05 08 25 32 + 10) shares no ball and no number with these",
       "revancha": true,
       "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-24T11:56:17.765Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "agents/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            2,
+            16,
+            23,
+            29,
+            37
+          ],
+          "super": 6
+        },
+        {
+          "main": [
+            15,
+            22,
+            27,
+            33,
+            42
+          ],
+          "super": 14
+        },
+        {
+          "main": [
+            1,
+            18,
+            21,
+            34,
+            36
+          ],
+          "super": 7
+        }
+      ],
+      "note": "the owner asked for agents to give him a combination by their own criteria ('Despliega agentes para que me den un combinación con sus criterios 3', 2026-12-24 06:51 COT): three agents, one ticket each, built in order, each excluding every ball and number of the three tickets already on record for this night (04 05 08 25 32 + 10, 03 12 14 19 31 + 03, 06 09 13 17 39 + 01) and of the agents before it; amplitude 24–35. Scripts in experiments/agents/. (1) Recent form: fast (half-life 8 nights) minus slow (40) exponential average of appearances over both machines; replay on 609 nights: ball 62 hits against 76.1 (z -1.67), mains 0.5920 a draw against 0.5814 (z +0.54). (2) Return hazard at the current absence, both machines summed: ball 83 against 76.1 (z +0.81), mains 0.5731 (z -0.43). (3) Typical layout and the five numbers that came out together most often, ball under which they matched best: its first ticket 07 16 18 26 37 + 11 shared 16 and 37 with agent 1 and was rebuilt with those excluded; replay ball 67 against 76.1 (z -1.08), mains 0.5632 (z -0.93). All inside noise: an order among equals, not a prediction. Coverage is the real part: six tickets on the night with six balls and thirty numbers, none shared",
+      "revancha": true,
+      "cost": 27000
     }
   ]
 }

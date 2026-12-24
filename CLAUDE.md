@@ -165,6 +165,19 @@ on record it still returns 04 05 08 25 32 + 10. A second request for the same
 night replaces the first in the ledger (one entry per family); say why in the
 note.
 
+Since 2026-12-24 the owner also asks, some nights, for agents to give him a
+combination each "by their own criteria" ("despliega agentes"). Three rules
+are archived in `experiments/agents/` (recent form, return hazard at the
+current absence, typical layout with the best company), each fixed before its
+replay and each inside noise on 609 nights (ball z −1.67, +0.81, −1.08; mains
++0.54, −0.43, −0.93). Run them in order, each excluding every ball and number
+of the tickets on record for the night and of the agents before it — that
+coverage is the only real part — and record the tickets as one entry under
+`agents/own-criteria`, never `super/*`. Give the exact coverage of the night
+with them and say in one line that the rules are an order among equals. First
+use: 02 16 23 29 37 + 06, 15 22 27 33 42 + 14 and 01 18 21 34 36 + 07 for
+2026-12-26.
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that
