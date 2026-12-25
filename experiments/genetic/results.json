@@ -1,0 +1,119 @@
+{
+ "chance": {
+  "main_per_draw": 0.5813953488372093,
+  "points_per_draw": 0.3411811706444434,
+  "super": 0.0625
+ },
+ "baloto": {
+  "best": {
+   "draws": 607,
+   "super_hits": 39,
+   "super_expected": 37.9375,
+   "super_z": 0.17815948405088128,
+   "super_p": 0.9056187719702009,
+   "main_per_draw": 0.586490939044481,
+   "main_z": 0.184131605395261,
+   "points_per_draw": 0.37067545304777594,
+   "points_z": 0.2387263101718977,
+   "three_plus": 9,
+   "three_plus_expected": 7.878215516757774,
+   "three_plus_p": 0.7806903242408593
+  },
+  "in_sample": {
+   "main_per_draw": 0.7035914332784184,
+   "super_rate": 0.08728171334431631,
+   "points_per_draw": 2.0337726523887976
+  },
+  "ten": {
+   "nights": 607,
+   "tickets": 6070,
+   "distinct_balls_mean": 7.456342668863262,
+   "super_nights": 279,
+   "super_expected": 282.875
+  },
+  "showns": {
+   "draws": 607,
+   "super_hits": 36,
+   "super_expected": 37.9375,
+   "super_z": -0.32487905915160703,
+   "super_p": 0.8276116670276659,
+   "main_per_draw": 0.5766062602965404,
+   "main_z": -0.17305602010833043,
+   "points_per_draw": 0.37067545304777594,
+   "points_z": 0.2387263101718977,
+   "three_plus": 8,
+   "three_plus_expected": 7.878215516757774,
+   "three_plus_p": 1.0
+  },
+  "unbuildable_tickets": 0,
+  "first": "2021-12-08",
+  "last": "2026-12-19"
+ },
+ "revancha": {
+  "best": {
+   "draws": 607,
+   "super_hits": 46,
+   "super_expected": 37.9375,
+   "super_z": 1.3519160848566874,
+   "super_p": 0.20932925231461783,
+   "main_per_draw": 0.6128500823723229,
+   "main_z": 1.1366319400715048,
+   "points_per_draw": 0.32948929159802304,
+   "points_z": -0.09463390583839672,
+   "three_plus": 8,
+   "three_plus_expected": 7.878215516757774,
+   "three_plus_p": 1.0
+  },
+  "in_sample": {
+   "main_per_draw": 0.7038056013179572,
+   "super_rate": 0.08733113673805601,
+   "points_per_draw": 2.0317133443163096
+  },
+  "ten": {
+   "nights": 607,
+   "tickets": 6070,
+   "distinct_balls_mean": 7.520593080724876,
+   "super_nights": 281,
+   "super_expected": 285.3125
+  },
+  "showns": {
+   "draws": 607,
+   "super_hits": 48,
+   "super_expected": 37.9375,
+   "super_z": 1.6872751136583461,
+   "super_p": 0.11643177382945773,
+   "main_per_draw": 0.5387149917627677,
+   "main_z": -1.542275251205431,
+   "points_per_draw": 0.37067545304777594,
+   "points_z": 0.2387263101718977,
+   "three_plus": 9,
+   "three_plus_expected": 7.878215516757774,
+   "three_plus_p": 0.7806903242408593
+  },
+  "unbuildable_tickets": 0,
+  "first": "2021-12-08",
+  "last": "2026-12-19"
+ },
+ "fair_control": {
+  "note": "in-sample fit on fair.py seed 1 (Baloto, first 80 nights) against the same 80 real nights",
+  "fair": {
+   "nights": 80,
+   "points_per_draw": 2.0656,
+   "main_per_draw": 0.7022,
+   "super_rate": 0.0916
+  },
+  "real": {
+   "nights": 80,
+   "points_per_draw": 2.0312,
+   "main_per_draw": 0.7056,
+   "super_rate": 0.086
+  }
+ },
+ "run": {
+  "clone_commit": "e64d9b22dc0f41949949cc9d0f64e0da31e2bb63",
+  "geneticalgorithm2": "6.2.12",
+  "targets": 1214,
+  "seconds": 1287,
+  "jobs": 4
+ }
+}

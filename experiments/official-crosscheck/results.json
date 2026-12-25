@@ -1,0 +1,20 @@
+{
+ "pages": 200,
+ "officialRows": 1344,
+ "firstDate": "2021-05-01",
+ "lastDate": "2026-12-23",
+ "firstIndex": 2081,
+ "lastIndex": 2752,
+ "agree": 1343,
+ "differences": [
+  {
+   "date": "2021-06-12",
+   "game": "revancha",
+   "index": 2093,
+   "official": "18 19 25 26 43 + 9",
+   "dataset": "18 25 26 29 43 + 9"
+  }
+ ],
+ "datasetRowsInRange": 1344,
+ "datasetRowsNotOnSite": []
+}

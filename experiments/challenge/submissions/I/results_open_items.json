@@ -1,0 +1,998 @@
+{
+ "n_nights": 859,
+ "n_mc": 2000,
+ "permutation_entropy": [
+  {
+   "machine": "baloto",
+   "series": "super",
+   "order": 3,
+   "H_norm": 0.99721,
+   "fair_median": 0.9961,
+   "fair_2.5": 0.98987,
+   "fair_97.5": 0.99869,
+   "z": 0.69,
+   "p": 0.5377
+  },
+  {
+   "machine": "revancha",
+   "series": "super",
+   "order": 3,
+   "H_norm": 0.99633,
+   "fair_median": 0.9961,
+   "fair_2.5": 0.98987,
+   "fair_97.5": 0.99869,
+   "z": 0.3,
+   "p": 0.9175
+  },
+  {
+   "machine": "baloto",
+   "series": "super",
+   "order": 4,
+   "H_norm": 0.99232,
+   "fair_median": 0.99252,
+   "fair_2.5": 0.9863,
+   "fair_97.5": 0.99624,
+   "z": 0.04,
+   "p": 0.9515
+  },
+  {
+   "machine": "revancha",
+   "series": "super",
+   "order": 4,
+   "H_norm": 0.99272,
+   "fair_median": 0.99252,
+   "fair_2.5": 0.9863,
+   "fair_97.5": 0.99624,
+   "z": 0.2,
+   "p": 0.9225
+  },
+  {
+   "machine": "baloto",
+   "series": "super",
+   "order": 5,
+   "H_norm": 0.97775,
+   "fair_median": 0.9806,
+   "fair_2.5": 0.97345,
+   "fair_97.5": 0.98639,
+   "z": -0.81,
+   "p": 0.4148
+  },
+  {
+   "machine": "revancha",
+   "series": "super",
+   "order": 5,
+   "H_norm": 0.98038,
+   "fair_median": 0.9806,
+   "fair_2.5": 0.97345,
+   "fair_97.5": 0.98639,
+   "z": -0.02,
+   "p": 0.9435
+  },
+  {
+   "machine": "baloto",
+   "series": "sum",
+   "order": 3,
+   "H_norm": 0.99969,
+   "fair_median": 0.99907,
+   "fair_2.5": 0.99606,
+   "fair_97.5": 0.99988,
+   "z": 0.93,
+   "p": 0.2149
+  },
+  {
+   "machine": "revancha",
+   "series": "sum",
+   "order": 3,
+   "H_norm": 0.99965,
+   "fair_median": 0.99907,
+   "fair_2.5": 0.99606,
+   "fair_97.5": 0.99988,
+   "z": 0.88,
+   "p": 0.2639
+  },
+  {
+   "machine": "baloto",
+   "series": "sum",
+   "order": 4,
+   "H_norm": 0.99766,
+   "fair_median": 0.99635,
+   "fair_2.5": 0.99282,
+   "fair_97.5": 0.99834,
+   "z": 1.06,
+   "p": 0.2589
+  },
+  {
+   "machine": "revancha",
+   "series": "sum",
+   "order": 4,
+   "H_norm": 0.99646,
+   "fair_median": 0.99635,
+   "fair_2.5": 0.99282,
+   "fair_97.5": 0.99834,
+   "z": 0.21,
+   "p": 0.9405
+  },
+  {
+   "machine": "baloto",
+   "series": "sum",
+   "order": 5,
+   "H_norm": 0.98527,
+   "fair_median": 0.98564,
+   "fair_2.5": 0.98029,
+   "fair_97.5": 0.98966,
+   "z": -0.07,
+   "p": 0.8646
+  },
+  {
+   "machine": "revancha",
+   "series": "sum",
+   "order": 5,
+   "H_norm": 0.98509,
+   "fair_median": 0.98564,
+   "fair_2.5": 0.98029,
+   "fair_97.5": 0.98966,
+   "z": -0.15,
+   "p": 0.8106
+  },
+  {
+   "machine": "baloto",
+   "series": "amplitude",
+   "order": 3,
+   "H_norm": 0.99954,
+   "fair_median": 0.998,
+   "fair_2.5": 0.99361,
+   "fair_97.5": 0.99957,
+   "z": 1.24,
+   "p": 0.064
+  },
+  {
+   "machine": "revancha",
+   "series": "amplitude",
+   "order": 3,
+   "H_norm": 0.99812,
+   "fair_median": 0.998,
+   "fair_2.5": 0.99361,
+   "fair_97.5": 0.99957,
+   "z": 0.32,
+   "p": 0.9205
+  },
+  {
+   "machine": "baloto",
+   "series": "amplitude",
+   "order": 4,
+   "H_norm": 0.99617,
+   "fair_median": 0.99493,
+   "fair_2.5": 0.99013,
+   "fair_97.5": 0.99761,
+   "z": 0.76,
+   "p": 0.4858
+  },
+  {
+   "machine": "revancha",
+   "series": "amplitude",
+   "order": 4,
+   "H_norm": 0.99584,
+   "fair_median": 0.99493,
+   "fair_2.5": 0.99013,
+   "fair_97.5": 0.99761,
+   "z": 0.59,
+   "p": 0.6217
+  },
+  {
+   "machine": "baloto",
+   "series": "amplitude",
+   "order": 5,
+   "H_norm": 0.98592,
+   "fair_median": 0.98383,
+   "fair_2.5": 0.97762,
+   "fair_97.5": 0.9886,
+   "z": 0.84,
+   "p": 0.4028
+  },
+  {
+   "machine": "revancha",
+   "series": "amplitude",
+   "order": 5,
+   "H_norm": 0.98525,
+   "fair_median": 0.98383,
+   "fair_2.5": 0.97762,
+   "fair_97.5": 0.9886,
+   "z": 0.59,
+   "p": 0.5657
+  }
+ ],
+ "recurrence": [
+  {
+   "machine": "baloto",
+   "series": "super",
+   "stat": "recurrence_rate",
+   "obs": 0.06258,
+   "fair_median": 0.06245,
+   "fair_2.5": 0.06186,
+   "fair_97.5": 0.0634,
+   "p": 0.7666
+  },
+  {
+   "machine": "baloto",
+   "series": "super",
+   "stat": "determinism",
+   "obs": 0.1209,
+   "fair_median": 0.12074,
+   "fair_2.5": 0.11528,
+   "fair_97.5": 0.12711,
+   "p": 0.9655
+  },
+  {
+   "machine": "baloto",
+   "series": "super",
+   "stat": "longest_diagonal",
+   "obs": 4.0,
+   "fair_median": 4.0,
+   "fair_2.5": 4.0,
+   "fair_97.5": 5.0,
+   "p": 1.0
+  },
+  {
+   "machine": "baloto",
+   "series": "mains(share>=2)",
+   "stat": "recurrence_rate",
+   "obs": 0.09449,
+   "fair_median": 0.09513,
+   "fair_2.5": 0.09426,
+   "fair_97.5": 0.09612,
+   "p": 0.1729
+  },
+  {
+   "machine": "baloto",
+   "series": "mains(share>=2)",
+   "stat": "determinism",
+   "obs": 0.17846,
+   "fair_median": 0.18077,
+   "fair_2.5": 0.17519,
+   "fair_97.5": 0.18646,
+   "p": 0.4128
+  },
+  {
+   "machine": "baloto",
+   "series": "mains(share>=2)",
+   "stat": "longest_diagonal",
+   "obs": 5.0,
+   "fair_median": 5.0,
+   "fair_2.5": 4.0,
+   "fair_97.5": 6.0,
+   "p": 1.0
+  },
+  {
+   "machine": "revancha",
+   "series": "super",
+   "stat": "recurrence_rate",
+   "obs": 0.0622,
+   "fair_median": 0.06245,
+   "fair_2.5": 0.06186,
+   "fair_97.5": 0.0634,
+   "p": 0.5057
+  },
+  {
+   "machine": "revancha",
+   "series": "super",
+   "stat": "determinism",
+   "obs": 0.11722,
+   "fair_median": 0.12074,
+   "fair_2.5": 0.11528,
+   "fair_97.5": 0.12711,
+   "p": 0.2239
+  },
+  {
+   "machine": "revancha",
+   "series": "super",
+   "stat": "longest_diagonal",
+   "obs": 4.0,
+   "fair_median": 4.0,
+   "fair_2.5": 4.0,
+   "fair_97.5": 5.0,
+   "p": 1.0
+  },
+  {
+   "machine": "revancha",
+   "series": "mains(share>=2)",
+   "stat": "recurrence_rate",
+   "obs": 0.09512,
+   "fair_median": 0.09513,
+   "fair_2.5": 0.09426,
+   "fair_97.5": 0.09612,
+   "p": 0.9975
+  },
+  {
+   "machine": "revancha",
+   "series": "mains(share>=2)",
+   "stat": "determinism",
+   "obs": 0.17856,
+   "fair_median": 0.18077,
+   "fair_2.5": 0.17519,
+   "fair_97.5": 0.18646,
+   "p": 0.4348
+  },
+  {
+   "machine": "revancha",
+   "series": "mains(share>=2)",
+   "stat": "longest_diagonal",
+   "obs": 5.0,
+   "fair_median": 5.0,
+   "fair_2.5": 4.0,
+   "fair_97.5": 6.0,
+   "p": 1.0
+  }
+ ],
+ "recurrence_n_mc": 2000,
+ "elias_check": {
+  "bits": 313215,
+  "share_of_ones": 0.49993,
+  "z": -0.07
+ },
+ "nist": [
+  {
+   "stream": "baloto:super 4-bit",
+   "bits": 3436,
+   "test": "monobit",
+   "p_nist": 0.9728,
+   "p_mc": 0.988
+  },
+  {
+   "stream": "baloto:super 4-bit",
+   "bits": 3436,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.7929,
+   "p_mc": 0.7921
+  },
+  {
+   "stream": "baloto:super 4-bit",
+   "bits": 3436,
+   "test": "runs",
+   "p_nist": 0.2749,
+   "p_mc": 0.2729
+  },
+  {
+   "stream": "baloto:super 4-bit",
+   "bits": 3436,
+   "test": "longest_run",
+   "p_nist": 0.8309,
+   "p_mc": 0.8441
+  },
+  {
+   "stream": "baloto:super 4-bit",
+   "bits": 3436,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.6575,
+   "p_mc": 0.6532
+  },
+  {
+   "stream": "baloto:super 4-bit",
+   "bits": 3436,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.5392,
+   "p_mc": 0.5462
+  },
+  {
+   "stream": "baloto:super 4-bit",
+   "bits": 3436,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.6602,
+   "p_mc": 0.6537
+  },
+  {
+   "stream": "baloto:mains rank (Elias)",
+   "bits": 15627,
+   "test": "monobit",
+   "p_nist": 0.3097,
+   "p_mc": 0.2984
+  },
+  {
+   "stream": "baloto:mains rank (Elias)",
+   "bits": 15627,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.7599,
+   "p_mc": 0.7701
+  },
+  {
+   "stream": "baloto:mains rank (Elias)",
+   "bits": 15627,
+   "test": "runs",
+   "p_nist": 0.0187,
+   "p_mc": 0.019
+  },
+  {
+   "stream": "baloto:mains rank (Elias)",
+   "bits": 15627,
+   "test": "longest_run",
+   "p_nist": 0.2222,
+   "p_mc": 0.2219
+  },
+  {
+   "stream": "baloto:mains rank (Elias)",
+   "bits": 15627,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.112,
+   "p_mc": 0.1129
+  },
+  {
+   "stream": "baloto:mains rank (Elias)",
+   "bits": 15627,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.6163,
+   "p_mc": 0.6262
+  },
+  {
+   "stream": "baloto:mains rank (Elias)",
+   "bits": 15627,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.1154,
+   "p_mc": 0.1169
+  },
+  {
+   "stream": "baloto:super bit-plane 0",
+   "bits": 859,
+   "test": "monobit",
+   "p_nist": 0.2324,
+   "p_mc": 0.2434
+  },
+  {
+   "stream": "baloto:super bit-plane 0",
+   "bits": 859,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.3963,
+   "p_mc": 0.4188
+  },
+  {
+   "stream": "baloto:super bit-plane 0",
+   "bits": 859,
+   "test": "runs",
+   "p_nist": 0.1193,
+   "p_mc": 0.1209
+  },
+  {
+   "stream": "baloto:super bit-plane 0",
+   "bits": 859,
+   "test": "longest_run",
+   "p_nist": 0.3381,
+   "p_mc": 0.3413
+  },
+  {
+   "stream": "baloto:super bit-plane 0",
+   "bits": 859,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.3838,
+   "p_mc": 0.3843
+  },
+  {
+   "stream": "baloto:super bit-plane 0",
+   "bits": 859,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.9185,
+   "p_mc": 0.923
+  },
+  {
+   "stream": "baloto:super bit-plane 0",
+   "bits": 859,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.4042,
+   "p_mc": 0.4148
+  },
+  {
+   "stream": "baloto:super bit-plane 1",
+   "bits": 859,
+   "test": "monobit",
+   "p_nist": 0.9185,
+   "p_mc": 0.943
+  },
+  {
+   "stream": "baloto:super bit-plane 1",
+   "bits": 859,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.576,
+   "p_mc": 0.5897
+  },
+  {
+   "stream": "baloto:super bit-plane 1",
+   "bits": 859,
+   "test": "runs",
+   "p_nist": 0.1246,
+   "p_mc": 0.1299
+  },
+  {
+   "stream": "baloto:super bit-plane 1",
+   "bits": 859,
+   "test": "longest_run",
+   "p_nist": 0.2761,
+   "p_mc": 0.2799
+  },
+  {
+   "stream": "baloto:super bit-plane 1",
+   "bits": 859,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.6379,
+   "p_mc": 0.6517
+  },
+  {
+   "stream": "baloto:super bit-plane 1",
+   "bits": 859,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.9185,
+   "p_mc": 0.923
+  },
+  {
+   "stream": "baloto:super bit-plane 1",
+   "bits": 859,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.6476,
+   "p_mc": 0.6572
+  },
+  {
+   "stream": "baloto:super bit-plane 2",
+   "bits": 859,
+   "test": "monobit",
+   "p_nist": 0.5168,
+   "p_mc": 0.5342
+  },
+  {
+   "stream": "baloto:super bit-plane 2",
+   "bits": 859,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.6329,
+   "p_mc": 0.6447
+  },
+  {
+   "stream": "baloto:super bit-plane 2",
+   "bits": 859,
+   "test": "runs",
+   "p_nist": 0.9298,
+   "p_mc": 0.939
+  },
+  {
+   "stream": "baloto:super bit-plane 2",
+   "bits": 859,
+   "test": "longest_run",
+   "p_nist": 0.624,
+   "p_mc": 0.6142
+  },
+  {
+   "stream": "baloto:super bit-plane 2",
+   "bits": 859,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.9426,
+   "p_mc": 0.9375
+  },
+  {
+   "stream": "baloto:super bit-plane 2",
+   "bits": 859,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.8447,
+   "p_mc": 0.8566
+  },
+  {
+   "stream": "baloto:super bit-plane 2",
+   "bits": 859,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.9406,
+   "p_mc": 0.9355
+  },
+  {
+   "stream": "baloto:super bit-plane 3",
+   "bits": 859,
+   "test": "monobit",
+   "p_nist": 0.0946,
+   "p_mc": 0.1024
+  },
+  {
+   "stream": "baloto:super bit-plane 3",
+   "bits": 859,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.1658,
+   "p_mc": 0.1724
+  },
+  {
+   "stream": "baloto:super bit-plane 3",
+   "bits": 859,
+   "test": "runs",
+   "p_nist": 0.4892,
+   "p_mc": 0.4848
+  },
+  {
+   "stream": "baloto:super bit-plane 3",
+   "bits": 859,
+   "test": "longest_run",
+   "p_nist": 0.1053,
+   "p_mc": 0.1109
+  },
+  {
+   "stream": "baloto:super bit-plane 3",
+   "bits": 859,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.0868,
+   "p_mc": 0.0805
+  },
+  {
+   "stream": "baloto:super bit-plane 3",
+   "bits": 859,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.0942,
+   "p_mc": 0.098
+  },
+  {
+   "stream": "baloto:super bit-plane 3",
+   "bits": 859,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.0827,
+   "p_mc": 0.08
+  },
+  {
+   "stream": "revancha:super 4-bit",
+   "bits": 3436,
+   "test": "monobit",
+   "p_nist": 0.4737,
+   "p_mc": 0.4843
+  },
+  {
+   "stream": "revancha:super 4-bit",
+   "bits": 3436,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.1798,
+   "p_mc": 0.1739
+  },
+  {
+   "stream": "revancha:super 4-bit",
+   "bits": 3436,
+   "test": "runs",
+   "p_nist": 0.4377,
+   "p_mc": 0.4393
+  },
+  {
+   "stream": "revancha:super 4-bit",
+   "bits": 3436,
+   "test": "longest_run",
+   "p_nist": 0.3374,
+   "p_mc": 0.3528
+  },
+  {
+   "stream": "revancha:super 4-bit",
+   "bits": 3436,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.5973,
+   "p_mc": 0.5897
+  },
+  {
+   "stream": "revancha:super 4-bit",
+   "bits": 3436,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.4528,
+   "p_mc": 0.4563
+  },
+  {
+   "stream": "revancha:super 4-bit",
+   "bits": 3436,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.6142,
+   "p_mc": 0.6067
+  },
+  {
+   "stream": "revancha:mains rank (Elias)",
+   "bits": 15661,
+   "test": "monobit",
+   "p_nist": 0.0237,
+   "p_mc": 0.025
+  },
+  {
+   "stream": "revancha:mains rank (Elias)",
+   "bits": 15661,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.3367,
+   "p_mc": 0.3343
+  },
+  {
+   "stream": "revancha:mains rank (Elias)",
+   "bits": 15661,
+   "test": "runs",
+   "p_nist": 0.0231,
+   "p_mc": 0.0255
+  },
+  {
+   "stream": "revancha:mains rank (Elias)",
+   "bits": 15661,
+   "test": "longest_run",
+   "p_nist": 0.7492,
+   "p_mc": 0.7591
+  },
+  {
+   "stream": "revancha:mains rank (Elias)",
+   "bits": 15661,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.0281,
+   "p_mc": 0.028
+  },
+  {
+   "stream": "revancha:mains rank (Elias)",
+   "bits": 15661,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.6748,
+   "p_mc": 0.6732
+  },
+  {
+   "stream": "revancha:mains rank (Elias)",
+   "bits": 15661,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.0276,
+   "p_mc": 0.029
+  },
+  {
+   "stream": "revancha:super bit-plane 0",
+   "bits": 859,
+   "test": "monobit",
+   "p_nist": 0.1423,
+   "p_mc": 0.1559
+  },
+  {
+   "stream": "revancha:super bit-plane 0",
+   "bits": 859,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.7916,
+   "p_mc": 0.7986
+  },
+  {
+   "stream": "revancha:super bit-plane 0",
+   "bits": 859,
+   "test": "runs",
+   "p_nist": 0.3954,
+   "p_mc": 0.3883
+  },
+  {
+   "stream": "revancha:super bit-plane 0",
+   "bits": 859,
+   "test": "longest_run",
+   "p_nist": 0.2638,
+   "p_mc": 0.2704
+  },
+  {
+   "stream": "revancha:super bit-plane 0",
+   "bits": 859,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.2239,
+   "p_mc": 0.2269
+  },
+  {
+   "stream": "revancha:super bit-plane 0",
+   "bits": 859,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.2613,
+   "p_mc": 0.2624
+  },
+  {
+   "stream": "revancha:super bit-plane 0",
+   "bits": 859,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.2072,
+   "p_mc": 0.2089
+  },
+  {
+   "stream": "revancha:super bit-plane 1",
+   "bits": 859,
+   "test": "monobit",
+   "p_nist": 0.3569,
+   "p_mc": 0.3673
+  },
+  {
+   "stream": "revancha:super bit-plane 1",
+   "bits": 859,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.094,
+   "p_mc": 0.1
+  },
+  {
+   "stream": "revancha:super bit-plane 1",
+   "bits": 859,
+   "test": "runs",
+   "p_nist": 0.5421,
+   "p_mc": 0.5397
+  },
+  {
+   "stream": "revancha:super bit-plane 1",
+   "bits": 859,
+   "test": "longest_run",
+   "p_nist": 0.4117,
+   "p_mc": 0.4188
+  },
+  {
+   "stream": "revancha:super bit-plane 1",
+   "bits": 859,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.6001,
+   "p_mc": 0.6057
+  },
+  {
+   "stream": "revancha:super bit-plane 1",
+   "bits": 859,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.4568,
+   "p_mc": 0.4613
+  },
+  {
+   "stream": "revancha:super bit-plane 1",
+   "bits": 859,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.6104,
+   "p_mc": 0.6222
+  },
+  {
+   "stream": "revancha:super bit-plane 2",
+   "bits": 859,
+   "test": "monobit",
+   "p_nist": 0.3224,
+   "p_mc": 0.3348
+  },
+  {
+   "stream": "revancha:super bit-plane 2",
+   "bits": 859,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.094,
+   "p_mc": 0.1
+  },
+  {
+   "stream": "revancha:super bit-plane 2",
+   "bits": 859,
+   "test": "runs",
+   "p_nist": 0.8382,
+   "p_mc": 0.8406
+  },
+  {
+   "stream": "revancha:super bit-plane 2",
+   "bits": 859,
+   "test": "longest_run",
+   "p_nist": 0.8915,
+   "p_mc": 0.9055
+  },
+  {
+   "stream": "revancha:super bit-plane 2",
+   "bits": 859,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.7259,
+   "p_mc": 0.7326
+  },
+  {
+   "stream": "revancha:super bit-plane 2",
+   "bits": 859,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.5929,
+   "p_mc": 0.5957
+  },
+  {
+   "stream": "revancha:super bit-plane 2",
+   "bits": 859,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.7375,
+   "p_mc": 0.7416
+  },
+  {
+   "stream": "revancha:super bit-plane 3",
+   "bits": 859,
+   "test": "monobit",
+   "p_nist": 0.9185,
+   "p_mc": 0.943
+  },
+  {
+   "stream": "revancha:super bit-plane 3",
+   "bits": 859,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.155,
+   "p_mc": 0.1594
+  },
+  {
+   "stream": "revancha:super bit-plane 3",
+   "bits": 859,
+   "test": "runs",
+   "p_nist": 0.7585,
+   "p_mc": 0.7581
+  },
+  {
+   "stream": "revancha:super bit-plane 3",
+   "bits": 859,
+   "test": "longest_run",
+   "p_nist": 0.5978,
+   "p_mc": 0.5982
+  },
+  {
+   "stream": "revancha:super bit-plane 3",
+   "bits": 859,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.5191,
+   "p_mc": 0.5272
+  },
+  {
+   "stream": "revancha:super bit-plane 3",
+   "bits": 859,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.2089,
+   "p_mc": 0.2149
+  },
+  {
+   "stream": "revancha:super bit-plane 3",
+   "bits": 859,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.5181,
+   "p_mc": 0.5297
+  },
+  {
+   "stream": "night: baloto+revancha super, 8 bits",
+   "bits": 6872,
+   "test": "monobit",
+   "p_nist": 0.5956,
+   "p_mc": 0.6142
+  },
+  {
+   "stream": "night: baloto+revancha super, 8 bits",
+   "bits": 6872,
+   "test": "block_freq(M=32)",
+   "p_nist": 0.7553,
+   "p_mc": 0.7551
+  },
+  {
+   "stream": "night: baloto+revancha super, 8 bits",
+   "bits": 6872,
+   "test": "runs",
+   "p_nist": 0.978,
+   "p_mc": 0.9765
+  },
+  {
+   "stream": "night: baloto+revancha super, 8 bits",
+   "bits": 6872,
+   "test": "longest_run",
+   "p_nist": 0.1339,
+   "p_mc": 0.1214
+  },
+  {
+   "stream": "night: baloto+revancha super, 8 bits",
+   "bits": 6872,
+   "test": "serial_d1(m=3)",
+   "p_nist": 0.6148,
+   "p_mc": 0.6287
+  },
+  {
+   "stream": "night: baloto+revancha super, 8 bits",
+   "bits": 6872,
+   "test": "serial_d2(m=3)",
+   "p_nist": 0.3032,
+   "p_mc": 0.3293
+  },
+  {
+   "stream": "night: baloto+revancha super, 8 bits",
+   "bits": 6872,
+   "test": "approx_entropy(m=2)",
+   "p_nist": 0.6116,
+   "p_mc": 0.6247
+  }
+ ],
+ "nist_summary": {
+  "tests": 91,
+  "below_0.05": 5,
+  "expected_below_0.05": 4.55,
+  "min_p_mc": 0.019,
+  "bonferroni_threshold": 0.0005494505494505495,
+  "min_row": {
+   "stream": "baloto:mains rank (Elias)",
+   "bits": 15627,
+   "test": "runs",
+   "p_nist": 0.0187,
+   "p_mc": 0.019
+  },
+  "n_mc": 2000
+ },
+ "pe_summary": {
+  "tests": 18,
+  "below_0.05": 0,
+  "min_p": 0.064,
+  "bonferroni_threshold": 0.002777777777777778
+ },
+ "rqa_summary": {
+  "tests": 12,
+  "below_0.05": 0,
+  "min_p": 0.1729,
+  "bonferroni_threshold": 0.004166666666666667
+ }
+}

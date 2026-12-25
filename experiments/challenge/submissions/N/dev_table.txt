@@ -1,0 +1,23 @@
+=== DEV 401-700, pooled over both machines (600 machine-nights) ===
+1 chronos-tiny/ind         n= 600  top2  59 (exp 75.0, z -1.98)  ball rank 8.978 (8.5, z -2.54)  top5 mains 0.5683 (0.5814, z -0.47)  main rank 22.353 (22, z -1.64)  zsum -6.63  LL ball 2.9521 (ln16 2.7726)  LL main 3.8429 (ln43 3.7612)
+                             balls z-sum -4.52   mains z-sum -2.11   | per machine: baloto: top2 z +0.26, rank z -0.80, top5 z +0.13, mrank z -1.13; revancha: top2 z -3.06, rank z -2.79, top5 z -0.80, mrank z -1.19
+                             best mixing weight on the model: balls lam=0.0 (LL 2.7726 vs 2.7726), mains lam=0.0 (LL 3.7612 vs 3.7612)
+2 chronos-tiny/roll        n= 600  top2  68 (exp 75.0, z -0.86)  ball rank 8.760 (8.5, z -1.38)  top5 mains 0.5467 (0.5814, z -1.25)  main rank 22.492 (22, z -2.28)  zsum -5.78  LL ball 3.7753 (ln16 2.7726)  LL main 4.6148 (ln43 3.7612)
+                             balls z-sum -2.25   mains z-sum -3.53   | per machine: baloto: top2 z -1.13, rank z -1.38, top5 z -1.22, mrank z -2.10; revancha: top2 z -0.09, rank z -0.58, top5 z -0.54, mrank z -1.13
+                             best mixing weight on the model: balls lam=0.0 (LL 2.7726 vs 2.7726), mains lam=0.0 (LL 3.7612 vs 3.7612)
+3 chronos-small/ind        n= 600  top2  62 (exp 75.0, z -1.60)  ball rank 8.463 (8.5, z +0.19)  top5 mains 0.5733 (0.5814, z -0.29)  main rank 22.304 (22, z -1.41)  zsum -3.11  LL ball 2.9935 (ln16 2.7726)  LL main 3.8779 (ln43 3.7612)
+                             balls z-sum -1.41   mains z-sum -1.70   | per machine: baloto: top2 z -0.26, rank z +0.21, top5 z +0.13, mrank z -1.23; revancha: top2 z -2.01, rank z +0.06, top5 z -0.54, mrank z -0.77
+                             best mixing weight on the model: balls lam=0.0 (LL 2.7726 vs 2.7726), mains lam=0.0 (LL 3.7612 vs 3.7612)
+4 chronos-small/roll       n= 600  top2  67 (exp 75.0, z -0.99)  ball rank 8.803 (8.5, z -1.61)  top5 mains 0.5667 (0.5814, z -0.53)  main rank 22.491 (22, z -2.28)  zsum -5.41  LL ball 4.4764 (ln16 2.7726)  LL main 4.8591 (ln43 3.7612)
+                             balls z-sum -2.60   mains z-sum -2.81   | per machine: baloto: top2 z -1.13, rank z -1.58, top5 z -1.05, mrank z -1.93; revancha: top2 z -0.26, rank z -0.70, top5 z +0.30, mrank z -1.29
+                             best mixing weight on the model: balls lam=0.0 (LL 2.7726 vs 2.7726), mains lam=0.0 (LL 3.7612 vs 3.7612)
+5 tabpfn-v2/lag8           n= 600  top2  70 (exp 75.0, z -0.62)  ball rank 8.512 (8.5, z -0.06)  top5 mains 0.6200 (0.5814, z +1.39)  main rank 21.789 (22, z +0.98)  zsum +1.69  LL ball 2.7755 (ln16 2.7726)  LL main 3.7616 (ln43 3.7612)
+                             balls z-sum -0.68   mains z-sum +2.37   | per machine: baloto: top2 z -0.79, rank z -0.10, top5 z +1.91, mrank z +0.91; revancha: top2 z -0.09, rank z +0.01, top5 z +0.05, mrank z +0.47
+                             best mixing weight on the model: balls lam=0.02 (LL 2.7726 vs 2.7726), mains lam=0.5 (LL 3.7609 vs 3.7612)
+6 distilgpt2/in-context    n= 600  top2  75 (exp 75.0, z +0.00)  ball rank 8.443 (8.5, z +0.30)  top5 mains 0.6200 (0.5814, z +1.39)  main rank 21.769 (22, z +1.07)  zsum +2.76  LL ball 4.1485 (ln16 2.7726)  LL main 5.1492 (ln43 3.7612)
+                             balls z-sum +0.30   mains z-sum +2.46   | per machine: baloto: top2 z -0.09, rank z +1.49, top5 z +0.98, mrank z +0.18; revancha: top2 z +0.09, rank z -1.06, top5 z +0.98, mrank z +1.33
+                             best mixing weight on the model: balls lam=0.0 (LL 2.7726 vs 2.7726), mains lam=0.0 (LL 3.7612 vs 3.7612)
+7 rank-average of 6        n= 600  top2  71 (exp 75.0, z -0.49)  ball rank 8.670 (8.5, z -0.90)  top5 mains 0.5667 (0.5814, z -0.53)  main rank 22.309 (22, z -1.43)  zsum -3.36
+                             balls z-sum -1.40   mains z-sum -1.96   | per machine: baloto: top2 z +0.61, rank z +0.08, top5 z -0.80, mrank z -1.40; revancha: top2 z -1.31, rank z -1.35, top5 z +0.05, mrank z -0.63
+
+SELECTED balls: 6 distilgpt2/in-context (dev z-sum +0.30);  mains: 6 distilgpt2/in-context (dev z-sum +2.46)

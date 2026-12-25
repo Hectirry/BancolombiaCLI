@@ -1,0 +1,7 @@
+i=450 (4.8s)  baloto: balls top2 same, full same; mains top5 same, full same  revancha: balls top2 same, full same; mains top5 same, full same
+i=600 (4.9s)  baloto: balls top2 same, full same; mains top5 same, full same  revancha: balls top2 same, full same; mains top5 same, full same
+i=700 (4.8s)  baloto: balls top2 same, full same; mains top5 same, full same  revancha: balls top2 same, full same; mains top5 same, full same
+i=800 (4.8s)  baloto: balls top2 same, full same; mains top5 same, full same  revancha: balls top2 same, full same; mains top5 same, full same
+i=858 (4.9s)  baloto: balls top2 same, full same; mains top5 same, full same  revancha: balls top2 same, full same; mains top5 same, full same
+full design history (the first lockbox call): 4.8s and 4.9s on one core; deterministic: True
+{"baloto": {"balls": [5, 9, 6, 10, 4, 7, 3, 8, 15, 13, 1, 11, 12, 2, 14, 16], "mains": [9, 29, 24, 10, 14, 19, 17, 18, 8, 25, 11, 28, 23, 12, 34, 13, 26, 21, 6, 27, 15, 7, 16, 4, 39, 3, 30, 20, 1, 33, 5, 22, 31, 35, 2, 36, 38, 32, 41, 37, 40, 43, 42]}, "revancha": {"balls": [10, 9, 12, 13, 8, 11, 14, 7, 15, 5, 6, 3, 4, 16, 2, 1], "mains": [24, 23, 3, 9, 25, 4, 20, 8, 15, 7, 5, 2, 12, 22, 10, 6, 17
