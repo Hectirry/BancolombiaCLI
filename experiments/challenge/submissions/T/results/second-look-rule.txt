@@ -1,0 +1,9 @@
+Written 2026-12-25 before the look (researcher T).
+After the frozen choice (lhp-W128-K3) was confirmed once on 701-859 and fell to chance, a split-half
+check of the summary ACFs (thing #40) showed Revancha's sum series replicating its lag pattern between
+nights 1-429 and 430-859 (r = +0.526, single p = 0.004, x10 series = 0.04), next to its Ljung-Box
+Q20 = 34.9 (single p = 0.023) and the dev replay of "sum-tilt" on Revancha mains (top-5 z +2.34,
+mean rank z -2.78; Baloto +0.05 / +1.10).
+Second and last look at 701-859, one config, one machine, mains only: sum-tilt on Revancha.
+Decision rule: if mean rank z <= -1.0 AND top-5 z >= 0, predict.py uses sum-tilt for the Revancha
+mains; otherwise predict.py stays exactly as frozen. Either way the look is reported as a second look.

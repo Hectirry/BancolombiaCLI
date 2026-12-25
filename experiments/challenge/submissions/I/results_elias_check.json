@@ -1,0 +1,26 @@
+{
+ "baloto": {
+  "bits": 15627,
+  "share_of_ones": 0.5041,
+  "z_monobit": 1.02,
+  "z_runs": 2.35
+ },
+ "revancha": {
+  "bits": 15661,
+  "share_of_ones": 0.509,
+  "z_monobit": 2.26,
+  "z_runs": 2.27
+ },
+ "fair_machine_through_encoder": {
+  "n": 400,
+  "runs_z_mean": 0.033,
+  "runs_z_sd": 0.98,
+  "monobit_z_mean": -0.049,
+  "monobit_z_sd": 0.998,
+  "share_|runs_z|>1.96": 0.05
+ },
+ "stouffer_runs_both_machines": {
+  "z": 3.27,
+  "p_two_sided": 0.0011
+ }
+}

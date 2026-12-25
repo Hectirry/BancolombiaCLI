@@ -233,6 +233,9 @@ a tiebreak.
 | Hidden Markov / regime models | latent machine states | TESTED 2026-10-04 `regime`: 2-state HMM log-lik −2687.6 vs i.i.d. −2693.3, but BIC 5602 vs 5490 — i.i.d. wins by 112 nats; the HMM predictive is ENTERED in the tournament (117/574, z=+1.00) |
 | Dependence between Baloto and Revancha (same night) | shared machine quirks | TESTED 2026-10-04 `regime`: 16×16 permutation χ² = 239.6, p = 0.25; same Súper 47 vs 60.9 expected (p = 0.98) — independent |
 | The leading rule's "cold" family (windows 50/100/200, recency-weighted, rank-sum ensemble, cold-and-absent), pre-registered | whether "cold" at z = +1.62 is signal or the max of 13 noises | TESTED 2026-10-06 `docs/PRERREGISTRO.md`: a uniform prior never changes the cold order (monotone in the count); the reported cell (n=3, warmup 400) is the max of a 16-cell grid; all excess sits in the middle third (z +2.40, outer thirds +0.03/+0.37); fair Monte Carlo of the rule itself gives P(z ≥ 1.62) = 0.058; cold played 11 triples, modal 6-9-15 (fixed z +1.20, rank 75/560), today's 1-4-8 ranks 535/560; six variants ENTERED (`coldFamilyRules`), all within ±1.05 against a 19-rule threshold of 3.01. Live hypothesis needs 1 767 nights. Verdict: noise. |
+| Evenness of the counts (Pearson statistic of the final counts, cold and hot numbers walk-forward, repeats at lags 1–3, against 20 000 fair pairs of machines) | draws that remember: numbers that are behind catching up | TESTED 2026-12-25 (`experiments/dispersion/`), **watch item**: both machines' main numbers are more even than a fair machine usually leaves them — Pearson 23.06 (Baloto, 2.1 % of fair machines as even) and 27.73 (Revancha, 9.5 %), both together 0.8 % (27.78 and 0.9 % once one Revancha number was corrected, `experiments/official-crosscheck/`); the five least drawn of each machine matched 0.6128 a draw (z +1.96), the five most drawn 0.5402 (−2.60), against 2.97 for the main-number tournament. Found by looking, among dozens of tests. Not playable: the two machines' counts are unrelated (−0.034) and a ticket plays both draws, so the five least drawn over both matched 0.5781 against 0.5811. The Súper Balota shows nothing (26.8 %). Pairs add nothing beyond the single counts (`experiments/audit/`); the 2017 nights neither confirm nor dissolve it (1.6 % with them). |
+| Pair uniformity (Genest–Lockhart–Stephens, Canada 6/49), order statistics of the sorted numbers (Coronel-Brizio, the test that rejected Mexico's Melate at p = 0.006), era splits at the two operational changes (2022-05-25 new operator, 2022-09-28 new studio) | two balls that travel together; a machine that favours low or high numbers; a change of balls or machine | TESTED 2026-12-25 (`experiments/audit/`), 20 000 fair histories: pair statistic 1 681.7 against 1 785.2 ± 70.2 (7.0 % as low) and exactly at the middle (50.8 %) once the single counts are taken out; order statistics Q 4.38 and 1.50 against 5.0 ± 3.2; the eight era cells between 6.7 % and 79 %. Nothing. The audits by ball set and by order of extraction that the UK allows cannot be run: Baloto publishes neither (at least five sets per game, tonight's chosen by a certified generator; the signed record of machines and sets exists and is not published). |
+| The 2017 nights as a holdout (the game began 2017-04-22; the dataset starts 2018-01-03, so 73 Baloto and 18 Revancha nights had never been read) | a lasting preference of a machine: let 2018–2026 "predict" 2017 | TESTED 2026-12-25 (`experiments/holdout-2017/`), six tests written before any figure was computed: the two most drawn balls of each machine came out 18 times in 91 draws against 11.4 (z +2.10, the only one that leans; family threshold 2.64; mean rank +0.81; their rate in 2017, 17.8 % and 27.8 %, is above their own selected rate of 15.1 % and 14.3 % in 2018–2026, so the excess is luck on any reading); five most drawn numbers −0.60, five least drawn +0.94, correlation of the counts −0.09 (fair ± 0.15); Súper Balota 10 came out 5 times against 4.6; Baloto's lag-2 shortage is 0.6197 there against 0.5814. The nights are not merged into the dataset — that is an open decision (`rules.ts`, `FORMAT_START_DATE`). |
 
 ### Information theory & algorithmic randomness
 | Area | What it would catch | Status |
@@ -240,23 +243,30 @@ a tiebreak.
 | Compressibility (gzip as a Kolmogorov proxy) | any regularity a universal coder can exploit | TESTED 2026-10-04: Súper 529 bytes vs fair median 530 (P=0.38); main numbers 3 386 vs 3 380 — real is *less* compressible than 98.7 % of fair histories |
 | Entropy rate / conditional entropy H(Xₜ\|Xₜ₋₁) | first-order memory | TESTED 2026-10-04: 3.806 bits vs fair median 3.809 (max 4.0), P=0.42 — no memory |
 | Universal prediction (context-tree weighting, Willems–Shtarkov–Tjalkens: a Bayesian mixture over every variable-order Markov model to depth 2, updated one ball at a time) | memory of any finite order — "13 follows 4", "after two 7s a 2" — without naming it in advance | TESTED 2026-11-21 `online.ts`, ENTERED: it codes the 994 Baloto Súper Balotas in 4 023 bits and Revancha's in 4 024, against 3 976 for a coder that simply knows the sixteen are equally likely — learning cost 47 bits and bought nothing. Posterior weight on "no memory at all": 100.0 % on both machines (prior 50 %). It therefore plays the most frequent balls, 11-13, every night: the best learner theory offers reproduces the posterior order, which is why the balls repeated. z −0.16 (2 balls) and +0.80 (3) on Baloto, −0.16 and −0.35 on Revancha. On planted second-order memory it hits 48 % with one ball (z = +38.8). |
-| NIST SP 800-22 battery (runs, longest run, serial, approximate entropy) | PRNG-style defects | OPEN but low value: the draw is mechanical, not algorithmic; `stats` already covers runs and serial correlation |
+| NIST SP 800-22 battery (monobit, block frequency, runs, longest run, serial, approximate entropy) on exactly fair bit streams (the four bits of the ball; the quintet's rank through Elias extraction) | PRNG-style defects | TESTED 2026-12-25 (`experiments/challenge/submissions/I/`, design nights 1–859): 91 p-values, 5 below 0.05 against 4.55 expected, smallest 0.019 against 0.00055. The runs test on the main numbers leaned the same way on both machines (z +2.35, +2.24: too many alternations) and did not repeat out of sample: −0.51 and −0.51 on the 150 hidden nights, −0.50 and −1.11 on 2017. |
+| Universal predictors beyond CTW (PPM-C, LZ78, deeper context trees) and lagged mutual information (lags 1–8, within and across machines) | memory a fixed-depth model misses; dependence at a distance | TESTED 2026-12-25 (same directory): 120 walk-forward cells, largest \|z\| 2.73 (LZ78, *worse* than chance), no coder shorter than the one that knows the balls are equally likely; 192 mutual-information tests, smallest p 0.0038 against 0.00026. Null. |
 | Benford / digit laws | human-generated or tampered sequences | N/A: uniform discrete 1..43 does not follow Benford by construction; a "deviation" would be an artefact |
 
 Two independent hints point the same way — the main numbers are slightly
 *too* uniform (Pearson percentile 2.9 %, compressibility percentile 98.7 %).
 A third hint of the same flavour sits on the other machine: Revancha showed
 all 43 numbers within its first 20 draws of 2018 (p ≈ 0.004), which is what
-the old `due-numbers` statistic was really reading.
-That is a watch item, not a lever: over-uniformity cannot be bet on.
+the old `due-numbers` statistic was really reading. Measured head-on on
+2026-12-25 against 20 000 fair pairs of machines (`experiments/dispersion/`,
+row above): fewer than 1 % of fair pairs are as even, the strongest single
+figure in the study and still short of any corrected threshold.
+That is a watch item, not a lever: over-uniformity cannot be bet on — each
+machine's cold numbers did well on that machine only, a ticket plays both
+draws, and it does not reach the Súper Balota.
 
 ### Time series & signal processing
 | Area | What it would catch | Status |
 | --- | --- | --- |
 | Periodogram + Fisher's g | a ball on a cycle | TESTED `algorithms`: no significant cycle at the Bonferroni threshold (sharpest ball 33, exact Fisher p=0.027 vs 0.0012) |
-| Wavelets / time-localised spectra | a cycle that exists only for a while | OPEN: low prior; the windowed scan in `physical` already localises in time, and found nothing |
+| Wavelets / time-localised spectra (short-time Fourier and Morlet wavelet over the 118 indicator series of both machines, linear chirps, Lomb–Scargle in calendar time) | a cycle that exists only for a while, or drifts | TESTED 2026-12-25 (`experiments/challenge/submissions/T/`, design nights, 1 000 fair machines on the same dates): short-time Fourier maximum 23.5 against a fair median of 20.4 (p = 0.19), wavelet maximum 15.1 against 17.2 (p = 0.99), chirps p = 0.94, calendar periods p = 0.46 and 0.42. Smallest of 30 headline p-values 0.025. Its frozen spectral predictor scored at chance on the hidden nights (blind challenge below). |
+| Sum series (sum, odd count, spread of each draw: autocorrelation, Ljung–Box, spectrum — the method of a Korean lottery study) | a draw's shape predicting the next | TESTED 2026-12-25 (same directory): strongest autocorrelation r = −0.113 (Revancha odd count, lag 13, corrected p = 0.15), largest Ljung–Box Q(20) 37.9 (p = 0.105), strongest period 2.63 draws (p = 0.67). Null. |
 | ARIMA / state-space on counts | autocorrelated frequencies | N/A for i.i.d. categorical draws: autocorrelation of the indicator series is what `stats` and the entropy test measure, and it is nil |
-| Recurrence plots / permutation entropy | deterministic structure in an apparently random series | OPEN: cheap to add beside the gzip test; expected null |
+| Recurrence plots / permutation entropy | deterministic structure in an apparently random series | TESTED 2026-12-25 (`experiments/challenge/submissions/I/`): permutation entropy, 18 tests, every \|z\| ≤ 1.24 (smallest p 0.064); recurrence rate and determinism, 12 tests, smallest p 0.17. Null, as expected. |
 
 ### Machine learning
 | Area | What it would catch | Status |
@@ -267,6 +277,8 @@ That is a watch item, not a lever: over-uniformity cannot be bet on.
 | LSTM / sequence models (LSTM, GRU, 2-layer Transformer; PyTorch 2.14) | non-linear memory over the raw sequence | TESTED 2026-10-17, not ENTERED (`experiments/sequence/`). Input the last 20 draws (16-hot Súper + 43-hot mains), hidden 32, refit every 25 draws on past windows only, top-3 softmax, 579 draws per machine against 108.56 expected. Baloto: LSTM 108 (z −0.06), GRU 104 (−0.49), Transformer 105 (−0.38). Revancha as replication: 115 (+0.69), 118 (+1.00), 93 (−1.66). Log loss 2.84–3.38 against ln 16 = 2.773 for the constant 1/16 in every case — they fit noise, the Transformer most. Nothing nears 3.08 (24 Súper rules). Verdict: noise, as predicted. |
 | Off-the-shelf AI lottery predictor (`cpeoples/powerpredict`: statistics, Markov, patterns, Transformer + LSTM/GRU, master ensemble) | whatever the most complete public GitHub predictor finds | TESTED 2026-10-19, not ENTERED (`experiments/powerpredict/`): its code unchanged, walk-forward, 580 draws per machine, 3 distinct balls. Súper z from −1.14 to +0.66 across six models and two machines; deep learning −0.61 / +0.66, master ensemble +0.45 / −1.14. A different random stream moved one model from +1.84 to +0.56. Its master ensemble averages ball labels. Verdict: noise. |
 | Genetic algorithm fitting a seeded generator to past draws (`gnh1201/lotto_genetic_algorithm`: four integers in a Mersenne Twister seed formula, searched by `geneticalgorithm2` to reproduce the last 100 draws; plus its `test_showns` absent-numbers rule) | a pseudo-random seed behind the draws | TESTED 2026-12-20, not ENTERED (`experiments/genetic/`): its generator, scoring and GA parameters unchanged and checked value for value against the clone, adapted to 5 of 43 + 1 of 16, walk-forward on 607 draws per machine (100-draw window, refit every draw). In sample it reaches 2.03 points a draw against 0.34 by chance (0.70 matches against 0.58, Súper 8.7 %) — and 2.07 on a fair random history of the same length: selection among ~25 000 vectors, not learning. Next draw: Súper 39/607 (z +0.18) on Baloto and 46/607 (+1.35) on Revancha against 37.9; mains +0.18 / +1.14; three or more matches 9 and 8 against 7.9. `test_showns`: Súper −0.32 / +1.69, mains −0.17 / −1.54. The best vector changed on all 606 consecutive nights. The original never draws 45 and hangs when b = 0. Air machines have no seed to recover. Verdict: noise. |
+| Automated rule search (161 past-only features per ball and 163 per number, every column alone, 10 000 random sparse combinations, a (50+200) evolutionary strategy for 25 generations; 40 648 distinct rules) | any rule a person would not think of — and whether a rule's record on one stretch says anything about the next | TESTED 2026-12-25, not ENTERED (`experiments/challenge/submissions/E/`), recipe written before the first run: skill on nights 401–700 against skill on 701–859 correlates −0.13 over the four cells (fair 0 ± 0.10, because the rules share columns; with a planted effect +0.85); the same rule on Baloto against Revancha −0.17 and −0.29 (fair 0 ± 0.2). The evolutionary winner reaches z ≈ 6 on discovery — and 6.4 ± 0.5 on a fair machine — then −1.08, +0.37, +0.24, −2.01 on confirmation. Best single rule z 4.02 on 459 nights; a fair machine's best reaches that in 5 % of histories. Its frozen ensemble of the top 1 % scored at chance on the hidden nights (blind challenge below). Selection, not learning. |
+| Pretrained foundation models, with no training on these draws (Chronos-Bolt tiny and small on the 0/1 and rolling-count series, TabPFN v2 on eight lag features, distilgpt2 reading the draws in context, their rank average) | structure a general-purpose forecaster recognises — trend, cycle, burst, hazard — without the overfitting of a model trained here | TESTED 2026-12-25, not ENTERED (`experiments/challenge/submissions/N/`), seven candidates and the selection rule fixed before any figure was read: every model's log loss is worse than the constant (balls: TabPFN 2.7755, Chronos 2.95–4.48, distilgpt2 4.15, against ln 16 = 2.7726); Chronos fed a 0/1 series re-derives the "hot" rule (ρ = +0.73 with the all-time rate); all seven changed sign between nights 401–700 and 701–859; largest \|z\| of 28 pooled cells over 918 draws +1.66 against 3.12. The selected one (distilgpt2) scored at chance on the hidden nights. TabPFN v2.5 and later are licence-gated and were not run; Chronos-2 and TimesFM were not run (the same kind of model). |
 | Conformal prediction | honest uncertainty sets around any predictor | N/A as a *predictor*; useful only as a wrapper, and the exact sets here are already known (N/16, 7 221/962 598) |
 
 ### Combinatorics & design theory
@@ -277,6 +289,7 @@ That is a watch item, not a lever: over-uniformity cannot be bet on.
 | Minimal-overlap (linear) designs for N > 8 tickets | the best P(≥3 main) once disjoint tickets are impossible (5N > 43) | TESTED 2026-10-04 `coverage.ts`: exact enumeration of the 962 598 draws (`winAnythingExact`, `countWinningDraws`); two tickets sharing one number lose 36 draws, sharing two lose 351, so the best designs share ≤ 1 and \|∪Tᵢ\| = 7 221·N − 36·Σₓ C(dₓ,2) with balanced degrees (`linearBoundDraws`). Proven optimal for N ≤ 9 (N=9: 64 917/962 598); for 10 ≤ N ≤ 20 `optimiseCoverage` reaches that bound every time and 20 000-move exhaustive searches never beat it — "linear-optimal", global optimum conjectured. P(SB) = 1 from N = 16 with balanced distinct balls, so P(win anything) = 1 whatever the main numbers. |
 | Covering designs / "lottery wheels" C(v,k,t) | a *guaranteed* t-match | N/A at any sane budget: the Schönheim bound for C(43,5,3) is ⌈43/5·⌈42/4·⌈41/3⌉⌉⌉ = **1 265 tickets** to guarantee one 3-match (the La Jolla repository stops at v ≤ 32). A 2-if-5 guarantee needs ≥95 tickets and 2 matches pay nothing without the Súper Balota. Wheels redistribute wins across tickets; they do not change expected matches. |
 | Group testing / orthogonal arrays | structured coverage of the 16 Súper Balotas | N/A: with 16 outcomes and one ball per ticket the optimal design is trivial — distinct balls, N/16 |
+| Concentrating a budget on one night against spreading it over several | more chance of at least one hit for the same tickets | TESTED 2026-12-25 (arithmetic from rule 2): three tickets with distinct balls on one night hit at least once with 18.75 %, one ticket on each of three nights with 1 − (15/16)³ = 17.60 %; two with Revancha on one night 23.44 %, one with Revancha on two nights 22.75 %. The expected number of hits is the same either way (one per $72.000 staked with Revancha, one per $96.000 without, however it is split): distinct balls on one night turn would-be double hits into single ones. What the owner plays, two tickets with Revancha on the same night, is already the concentrated form. |
 | Revancha as a second independent draw | more draws per ticket instead of more tickets per draw | TESTED and ADOPTED (rule 6) 2026-10-04: 1 − (1 − N/16)² exact, Monte Carlo agrees within 1.7σ; two Revancha tickets 23.44 % vs three plain 18.75 % at $18.000; edge n(8 − n)/256, crossover at eight tickets |
 
 ### Physics & dynamics
@@ -285,6 +298,8 @@ That is a watch item, not a lever: over-uniformity cannot be bet on.
 | Chaos / Lyapunov exponents | whether the chamber is predictable from initial conditions | TESTED `chaos`: λ≈54 s⁻¹, error doubles every 13 ms, prediction dead in <1.5 s even at Planck precision |
 | Simulated air machine (`experiments/balotera/`: two air machines following the Acuerdo 03 de 2026 protocol; ball size, machine size, air and timings assumed — the regulation does not publish them) | what would have to be physically true for a selection rule to exist | TESTED 2026-11-16, 38 000 simulated draws. Fair machine: with 0.5 s of mixing the starting slot matters (slot χ² 360 against 38, first ball from the two bottom rows 45.3 % against 32.6 %); from 2.5 s it does not (p = 0.89, and 0.68 at 8 s). A rule built on 8 000 fair draws fails on the next 8 000: hottest number 1 002 then 886, hot five 0.5769 matches a draw (z −0.59), correlation −0.105; the same split on the real history gives −0.212 (Baloto) and −0.274 (Revancha), hot five z −0.16 and −1.08. One ball 5–10 % lighter: 12.37 % against 11.63 % (z +2.31, 10 000 draws; nothing against the same-seed baseline); 10 % heavier 11.16 % (z −1.03). An effect that size needs ≈ 28 000 real draws to show, 705 000 with five ball sets rotating. The model's effect size is not calibrated; the real history is the judge and it is flat. A simulator returns what was put into it: no selection criterion. |
 | Ball mass / dimension asymmetry | a light or heavy ball | TESTED indirectly via `physical`. Literature note: controlled experiments find a 1–5 % *lighter* ball biases a drum while a heavier one does not — so a real defect would show as one ball *over*-drawn, which is exactly what the windowed scan looks for and has not found |
+| Schedule and mechanism (weekday, day of month, draw number modulo small periods, what the twin machine drew the night before, mixtures of ball sets, drift) | a machine, a ball set or a crew that behaves differently on some nights | TESTED 2026-12-25, not ENTERED (`experiments/challenge/submissions/M/`): 143 tests on the design nights, smallest p 0.004 against 0.00035. The strongest, "Baloto avoids the numbers Revancha drew the night before" (overlap 0.514 against 0.581, z −2.90; the reverse direction +0.81), went into its frozen predictor, which then scored the best of the blind challenge on the hidden nights (five-number matches z +2.84 against a threshold of 3.02, mean rank of the numbers +0.13) after −1.63 on the 918 draws before them: 0.5813 a draw over all 1 218 against 0.5814 by chance. Noise. |
+| Ball sets and machines (the audit the UK allows: each draw's set and machine are public there) | one defective set among several | N/A with what is published: the regulation (Acuerdo 03 de 2021, Resolución 20231200009644) requires at least five ball sets per game, tonight's chosen by a certified generator, sets certified for weight, size and texture and retired on the maker's schedule; a defect in one set reaches a bettor at one fifth strength and cannot be known when buying. The signed record of the machines and sets used each night exists and is not published — only the owner could ask Coljuegos or Bogotá's Secretaría de Gobierno for it, and it would be a diagnostic, not a lever (`experiments/challenge/submissions/R/REPORT.md`). A new concession starts 2027-05-25: treat that date as a regime boundary. |
 | Weather / humidity / venue | environmental drift | OPEN and almost certainly N/A: no covariate is published per draw; a proxy (month) is already a `profile` feature and is flat |
 
 ### Decision theory & game theory
@@ -298,16 +313,60 @@ That is a watch item, not a lever: over-uniformity cannot be bet on.
 | Tracking the best expert (fixed share, Herbster–Warmuth: exponential weights that keep a floor under every rule, so the forecaster can follow a *sequence* of leaders instead of the best one overall) | a rule that is good for a season and then stops — which follow-the-leader and the Bayesian average are too slow to drop | TESTED 2026-11-21 `meta.ts` (`trackingSuperRules`, η = 0.5, share 1/50, fixed in advance), ENTERED: Baloto 120/594 (z = +0.91) with 3 balls and 87/594 (+1.58) with 2; Revancha 102 (−0.99) and 59 (−1.89). Same algorithm, opposite signs on twin machines: noise. Over 60 fair histories its z averages +0.14 with sd 1. In the tests, with two one-note experts whose turn changes, it follows the switch that the Bayesian average sleeps through. Its weight on 2026-11-21: "repeat the last drawn" 19 %, "cold" 11 %, "hot-100" 10 % — nobody in charge. Used since 2026-11-21 as the order of the balls handed to the owner (rule 4), because it changes almost every night; that is variety, not skill. |
 | Thompson sampling / bandits (draw one plausible machine from the Dirichlet posterior, play its best balls) | nothing by itself — it is how a learner keeps exploring while evidence is thin | TESTED 2026-11-21 `online.ts`, ENTERED: z −0.78 / −1.27 (Baloto, 3 / 2 balls), +0.17 / +0.22 (Revancha). The sixteen arms pay the same, so exploring and exploiting coincide. Its balls change every night by construction (16 of the last 16). |
 
+### The blind challenge of 2026-12-25
+
+On 2026-12-24 the owner gave free rein ("experimenta, haz test, imagina
+soluciones diferentes… investiga repos que puedan mejorar"). So that the
+search could not reward itself, it was run blind (`experiments/challenge/`):
+five research agents, one line each, saw only nights 1–859 and each handed
+back a frozen predictor ranking the sixteen balls and the 43 numbers;
+`score.py` then ran it on nights 860–1 009 (2026-01-10 to 2026-12-23, 300
+draws), giving it only the past. Threshold fixed in advance for five
+submissions × four pooled measures: |z| > 3.02 (z positive = better than
+chance).
+
+| Line | Ball in the first two (37.5 expected) | Mean rank of the ball | Five-number matches a draw (0.5814) | Mean rank of the numbers |
+| --- | --- | --- | --- | --- |
+| M — mechanism and schedule | 48 (+1.83) | +2.19 | 0.6933 (+2.84) | +0.13 |
+| T — time and frequency | 30 (−1.31) | −0.33 | 0.6067 (+0.64) | −0.21 |
+| I — information theory | 40 (+0.44) | −0.33 | 0.5533 (−0.71) | +0.19 |
+| E — automated rule search | 40 (+0.44) | +0.29 | 0.5600 (−0.54) | −1.27 |
+| N — pretrained models | 46 (+1.48) | +0.35 | 0.5667 (−0.37) | −0.57 |
+
+Nothing clears. M's +2.84 follows −1.63 on the 918 draws before the lockbox
+with the same program (0.5813 a draw over all 1 218), and the largest of
+twenty cells reaches 2.84 in about one fair challenge in twelve. Controls on
+the same nights: each machine's most drawn first −3.08 on the five-number
+measure (the evenness watch item, seen from the other side), a random order
+within ±1.7, and a planted bias (ball 7 at 15 %) found at +3.58 and +4.28.
+Power: 300 draws can only show a rule about 40 % better than chance. The
+predictors stay frozen and `score.py` takes a starting night, so any of them
+can be scored on later draws; a rule still goes through the tournament before
+it changes a recommendation.
+
+A sixth agent surveyed the outside world (`submissions/R/REPORT.md`). What it
+changed here: the game began on 2017-04-22, not 2018 (→ `experiments/holdout-2017/`);
+baloto.com has a paginated history from draw 2081 (→ `experiments/official-crosscheck/`,
+one wrong number found and corrected); two audit tests the registry lacked
+(→ `experiments/audit/`). What it found elsewhere: every 2025–26 repository
+with an honest test against chance ends at chance (Lebanese, Vietnamese,
+Spanish, UK, Thai and Singapore lotteries); no lottery work with TimesFM,
+Chronos or TabPFN and such a test existed before this one.
+
 ### What this registry means operationally
 1. Prediction of *which* numbers: twenty-eight Súper rules (thirteen base,
    six of the cold family, five meta, four online learners), fourteen
-   main-number strategies, and six information-theoretic
-   tests say the same thing. The
+   main-number strategies, six information-theoretic
+   tests, and five frozen predictors from independent research lines scored
+   blind on a year of draws they never saw say the same thing. The
    working hypothesis is exchangeability, and the burden of proof is on any
    new technique, in a tournament, at the Bonferroni threshold.
 2. The only exact levers are coverage (rule 2) and disjointness (rule 5).
 3. OPEN items are invitations, with the expected result stated in advance so
-   that a "finding" has to beat a prediction, not a blank page.
+   that a "finding" has to beat a prediction, not a blank page. As of
+   2026-12-25 what remains open is weather and venue (no data is published),
+   the audit by ball set (the records exist; only the owner can ask for them)
+   and the decision to merge the 2017 nights into the dataset.
 
 ## Scoring discipline (all Baloto models)
 
@@ -338,6 +397,18 @@ carry a note saying their original `recordedAt` was lost). So after every
 `bun src/index.ts baloto ledger restore`, which adds the backup's entries
 the live ledger lacks and never rewrites one it has. The committed copy is a
 backup, never a place to edit entries.
+
+The dataset has a check of its own (`experiments/official-crosscheck/`,
+2026-12-25): the operator's paginated history, draws 2081–2752, agrees with it
+on 1 343 of 1 344 rows, and the one difference (Revancha of 2021-06-12: a 19
+the archive gives as 29) was settled by `reconcileDraws`, operator over
+archive. The dataset is rebuilt from the archive on a fresh container and the
+29 comes back, so after `baloto update --full` run
+`bun experiments/official-crosscheck/crosscheck.ts <out.json> 1 200 --fix`.
+The game began on 2017-04-22; the dataset starts on 2018-01-03
+(`FORMAT_START_DATE`) and the 2017 nights the archive has are kept apart
+(`experiments/holdout-2017/`). Merging them is the owner's decision: it shifts
+every published figure a little.
 
 `baloto simulate` (`src/baloto/simulate.ts`) is the coverage lever made
 visible: fair-machine seasons per plan (first hit, worst drought, share of

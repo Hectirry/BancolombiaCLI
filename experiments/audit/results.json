@@ -1,0 +1,208 @@
+{
+ "nights": 1009,
+ "histories": 20000,
+ "cuts": {
+  "2022-05-25": 448,
+  "2022-09-28": 484
+ },
+ "tests": {
+  "pairs": {
+   "baloto": {
+    "real": 800.9495849609375,
+    "fair_mean": 892.327880859375,
+    "fair_sd": 49.62904739379883,
+    "share_fair_at_or_above": 0.97255,
+    "share_fair_at_or_below": 0.02745
+   },
+   "revancha": {
+    "real": 880.7787475585938,
+    "fair_mean": 892.8795166015625,
+    "fair_sd": 49.2007942199707,
+    "share_fair_at_or_above": 0.5871,
+    "share_fair_at_or_below": 0.4129
+   },
+   "both": {
+    "real": 1681.728271484375,
+    "fair_mean": 1785.2073974609375,
+    "fair_sd": 70.24263763427734,
+    "share_fair_at_or_above": 0.9296,
+    "share_fair_at_or_below": 0.0704
+   }
+  },
+  "singles": {
+   "baloto": {
+    "real": 23.05926513671875,
+    "fair_mean": 38.001075744628906,
+    "fair_sd": 8.321144104003906,
+    "share_fair_at_or_above": 0.97965,
+    "share_fair_at_or_below": 0.0205
+   },
+   "revancha": {
+    "real": 27.78116798400879,
+    "fair_mean": 37.98369216918945,
+    "fair_sd": 8.305541038513184,
+    "share_fair_at_or_above": 0.89965,
+    "share_fair_at_or_below": 0.10095
+   },
+   "both": {
+    "real": 50.840431213378906,
+    "fair_mean": 75.98477172851562,
+    "fair_sd": 11.703496932983398,
+    "share_fair_at_or_above": 0.991,
+    "share_fair_at_or_below": 0.009
+   }
+  },
+  "pairs beyond singles": {
+   "baloto": {
+    "real": -29.45784693097744,
+    "fair_mean": 3.131617631879635e-13,
+    "fair_sd": 35.691961108280495,
+    "share_fair_at_or_above": 0.7927,
+    "share_fair_at_or_below": 0.2073
+   },
+   "revancha": {
+    "real": 29.737514098215797,
+    "fair_mean": -2.5283952709287403e-14,
+    "fair_sd": 35.506170855152135,
+    "share_fair_at_or_above": 0.20075,
+    "share_fair_at_or_below": 0.79925
+   },
+   "both": {
+    "real": 0.27966716723835816,
+    "fair_mean": 2.8794602258130907e-13,
+    "fair_sd": 50.90274092110672,
+    "share_fair_at_or_above": 0.49175,
+    "share_fair_at_or_below": 0.50825
+   }
+  },
+  "order": {
+   "baloto": {
+    "real": 4.378016511682062,
+    "fair_mean": 5.031077709466515,
+    "fair_sd": 3.1699329290862632,
+    "share_fair_at_or_above": 0.4998,
+    "share_fair_at_or_below": 0.5002
+   },
+   "revancha": {
+    "real": 1.4987457381177245,
+    "fair_mean": 4.981879276108364,
+    "fair_sd": 3.132412495747484,
+    "share_fair_at_or_above": 0.91105,
+    "share_fair_at_or_below": 0.08895
+   },
+   "both": {
+    "real": 5.8767622497997865,
+    "fair_mean": 10.012956985574878,
+    "fair_sd": 4.4488709156347195,
+    "share_fair_at_or_above": 0.82845,
+    "share_fair_at_or_below": 0.17155
+   }
+  },
+  "era 2022-05-25 mains": {
+   "baloto": {
+    "real": 38.15808009889723,
+    "fair_mean": 37.965725201229105,
+    "fair_sd": 8.196764345267152,
+    "share_fair_at_or_above": 0.46095,
+    "share_fair_at_or_below": 0.53905
+   },
+   "revancha": {
+    "real": 43.48852744275389,
+    "fair_mean": 38.021404966803466,
+    "fair_sd": 8.313501285656663,
+    "share_fair_at_or_above": 0.24385,
+    "share_fair_at_or_below": 0.75615
+   },
+   "both": {
+    "real": 81.64660754165112,
+    "fair_mean": 75.98713016803258,
+    "fair_sd": 11.691156197858865,
+    "share_fair_at_or_above": 0.3004,
+    "share_fair_at_or_below": 0.6996
+   }
+  },
+  "era 2022-05-25 balls": {
+   "baloto": {
+    "real": 23.87269585281891,
+    "fair_mean": 15.03505357101062,
+    "fair_sd": 5.447700919914176,
+    "share_fair_at_or_above": 0.0671,
+    "share_fair_at_or_below": 0.9329
+   },
+   "revancha": {
+    "real": 14.512688980537483,
+    "fair_mean": 15.066251741675954,
+    "fair_sd": 5.418284622355575,
+    "share_fair_at_or_above": 0.494,
+    "share_fair_at_or_below": 0.506
+   },
+   "both": {
+    "real": 38.3853848333564,
+    "fair_mean": 30.10130531268657,
+    "fair_sd": 7.690571549701968,
+    "share_fair_at_or_above": 0.14095,
+    "share_fair_at_or_below": 0.85905
+   }
+  },
+  "era 2022-09-28 mains": {
+   "baloto": {
+    "real": 35.804417230118254,
+    "fair_mean": 37.95327275090749,
+    "fair_sd": 8.234005687479172,
+    "share_fair_at_or_above": 0.5751,
+    "share_fair_at_or_below": 0.4249
+   },
+   "revancha": {
+    "real": 46.872064449576044,
+    "fair_mean": 37.95567441472813,
+    "fair_sd": 8.295440399032643,
+    "share_fair_at_or_above": 0.14145,
+    "share_fair_at_or_below": 0.85855
+   },
+   "both": {
+    "real": 82.67648167969429,
+    "fair_mean": 75.90894716563562,
+    "fair_sd": 11.687839063582684,
+    "share_fair_at_or_above": 0.26985,
+    "share_fair_at_or_below": 0.73015
+   }
+  },
+  "era 2022-09-28 balls": {
+   "baloto": {
+    "real": 20.005205998353073,
+    "fair_mean": 15.044423965762155,
+    "fair_sd": 5.434549016947182,
+    "share_fair_at_or_above": 0.17405,
+    "share_fair_at_or_below": 0.82595
+   },
+   "revancha": {
+    "real": 10.55314348311149,
+    "fair_mean": 15.06430573627057,
+    "fair_sd": 5.445150753863667,
+    "share_fair_at_or_above": 0.79225,
+    "share_fair_at_or_below": 0.20775
+   },
+   "both": {
+    "real": 30.558349481464564,
+    "fair_mean": 30.10872970203272,
+    "fair_sd": 7.709694761388988,
+    "share_fair_at_or_above": 0.44205,
+    "share_fair_at_or_below": 0.55795
+   }
+  }
+ },
+ "baloto_sorted_means": [
+  7.366699702675917,
+  14.446977205153617,
+  21.769078295341924,
+  29.214073339940533,
+  36.81665014866204
+ ],
+ "revancha_sorted_means": [
+  7.3557978196233895,
+  14.76412289395441,
+  21.97621407333994,
+  29.37165510406343,
+  36.55599603567889
+ ]
+}

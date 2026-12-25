@@ -20,9 +20,13 @@ export const MAIN_PICK = 5;
 export const SUPER_POOL = 16;
 
 /**
- * First draw played under the current 5/43 + 1/16 format. Draws before this
- * date used a different game (six balls from 1..45) and must never be mixed
- * into the statistics: they live in a different sample space.
+ * First draw the dataset holds. The 5/43 + 1/16 format itself began on
+ * Saturday 2017-04-22 (the last draw of the old game, six balls from 1..45,
+ * was 2017-04-19; old draws live in a different sample space and must never
+ * be mixed into the statistics). The 73 Baloto nights and 18 Revancha nights
+ * of 2017 that the archive has are kept apart, as the one holdout no rule was
+ * ever fitted on: `experiments/holdout-2017/`. Moving this date would shift
+ * every figure the study has published, so it is a decision, not a cleanup.
  */
 export const FORMAT_START_DATE = "2018-01-03";
 

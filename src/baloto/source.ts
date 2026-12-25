@@ -17,10 +17,13 @@ export const PRIMARY_SOURCE = "https://resultados-de-loteria.com";
 /** Secondary archive, used only to cross-check the primary. */
 export const SECONDARY_SOURCE = "https://www.colombialoterias.com";
 /**
- * The operator's own site. Tertiary because it publishes one page per draw
- * number with no year index, so it cannot rebuild the history; it is the
- * authority for the latest draws, which the archives sometimes post a day or
- * more late.
+ * The operator's own site. Tertiary because it cannot rebuild the whole
+ * history: its paginated index (`/resultados?page=N`, ten rows a page) and its
+ * per-draw pages go back only to draw 2081 (2021-05-01), and older draw
+ * numbers redirect to the latest. It is the authority for the latest draws,
+ * which the archives sometimes post a day or more late, and for the 672
+ * nights it does list (`experiments/official-crosscheck/` compares them all
+ * with the dataset).
  */
 export const OFFICIAL_SOURCE = "https://baloto.com";
 

@@ -1,0 +1,335 @@
+{
+ "baloto/balls/rho_disc_conf": -0.25542607405239515,
+ "baloto/balls/best_disc_z": 3.281415285286183,
+ "baloto/balls/best_all_z": 2.8300623405620207,
+ "baloto/balls/top1_conf_z": -1.0580278179164382,
+ "baloto/balls/top10_conf_meanz": -0.4868648332851243,
+ "baloto/balls/top1pct_conf_meanz": -0.6668523266289957,
+ "baloto/balls/all_conf_meanz": -0.010193553172207676,
+ "baloto/balls/ens1pct_conf_z": -1.1440463396982592,
+ "baloto/balls/ens1pct_conf_meanrank": 8.918238993710691,
+ "baloto/balls/ens1pct_conf_top": 0.1320754716981132,
+ "baloto/balls/top1_conf_top": 0.0880503144654088,
+ "baloto/balls/es_disc_z": 5.861459364556999,
+ "baloto/balls/es_conf_z": -1.0752315222728024,
+ "baloto/balls/es_conf_top": 0.13836477987421383,
+ "baloto/balls/es_pop_conf_meanz": -0.7696937329037623,
+ "baloto/balls/es_n_eval": 5000,
+ "revancha/balls/rho_disc_conf": 0.2610861270269721,
+ "revancha/balls/best_disc_z": 3.8700661189062253,
+ "revancha/balls/best_all_z": 4.024865046058687,
+ "revancha/balls/top1_conf_z": 1.5225278355382865,
+ "revancha/balls/top10_conf_meanz": 0.8533037360756952,
+ "revancha/balls/top1pct_conf_meanz": 0.5896861964091845,
+ "revancha/balls/all_conf_meanz": -0.014385310240242657,
+ "revancha/balls/ens1pct_conf_z": 0.6623426177200465,
+ "revancha/balls/ens1pct_conf_meanrank": 8.257861635220126,
+ "revancha/balls/ens1pct_conf_top": 0.10062893081761007,
+ "revancha/balls/top1_conf_top": 0.16981132075471697,
+ "revancha/balls/es_disc_z": 6.863418230293242,
+ "revancha/balls/es_conf_z": 0.3698796436618452,
+ "revancha/balls/es_conf_top": 0.11949685534591195,
+ "revancha/balls/es_pop_conf_meanz": 0.4737900179742871,
+ "revancha/balls/es_n_eval": 5000,
+ "transfer/balls/rho_all_all": -0.17334071318846653,
+ "transfer/balls/rho_Bdisc_Rconf": 0.035785880938915354,
+ "transfer/balls/rho_Rdisc_Bconf": -0.2392538236610147,
+ "transfer/balls/Btop1pct_on_R_meanz": -0.4692603846213874,
+ "transfer/balls/Rtop1pct_on_B_meanz": -0.6513218138282183,
+ "pooled/balls/rho_disc_conf": -0.17809350256051465,
+ "pooled/balls/top1pct_conf_meanz": -0.40132214299499186,
+ "baloto/mains/rho_disc_conf": -0.2561684866907855,
+ "baloto/mains/best_disc_z": 3.4713930025265687,
+ "baloto/mains/best_all_z": 3.8002971592094865,
+ "baloto/mains/top1_conf_z": -0.7812000638550162,
+ "baloto/mains/top10_conf_meanz": 0.5255072737240095,
+ "baloto/mains/top1pct_conf_meanz": -0.14955984792325167,
+ "baloto/mains/all_conf_meanz": -0.013092745002614889,
+ "baloto/mains/ens1pct_conf_z": -0.6820477480580315,
+ "baloto/mains/ens1pct_conf_meanrank": 22.285534591194967,
+ "baloto/mains/ens1pct_conf_top": 0.6037735849056604,
+ "baloto/mains/top1_conf_top": 0.5534591194968553,
+ "baloto/mains/es_disc_z": 5.8600263728851205,
+ "baloto/mains/es_conf_z": 0.23736463478671552,
+ "baloto/mains/es_conf_top": 0.6792452830188679,
+ "baloto/mains/es_pop_conf_meanz": 0.2661488525241442,
+ "baloto/mains/es_n_eval": 5000,
+ "revancha/mains/rho_disc_conf": -0.2671175997780586,
+ "revancha/mains/best_disc_z": 3.075474833996449,
+ "revancha/mains/best_all_z": 3.4749110832231893,
+ "revancha/mains/top1_conf_z": 1.6795801372882877,
+ "revancha/mains/top10_conf_meanz": -0.26801171421487574,
+ "revancha/mains/top1pct_conf_meanz": -0.41387851030526496,
+ "revancha/mains/all_conf_meanz": -0.02513855924428647,
+ "revancha/mains/ens1pct_conf_z": -0.7571631388133275,
+ "revancha/mains/ens1pct_conf_meanrank": 22.316981132075473,
+ "revancha/mains/ens1pct_conf_top": 0.5408805031446541,
+ "revancha/mains/top1_conf_top": 0.6163522012578616,
+ "revancha/mains/es_disc_z": 5.761593679051661,
+ "revancha/mains/es_conf_z": -2.0130924722417833,
+ "revancha/mains/es_conf_top": 0.5471698113207547,
+ "revancha/mains/es_pop_conf_meanz": -1.1858016046193143,
+ "revancha/mains/es_n_eval": 5000,
+ "transfer/mains/rho_all_all": -0.28797368449443606,
+ "transfer/mains/rho_Bdisc_Rconf": -0.39449129781345305,
+ "transfer/mains/rho_Rdisc_Bconf": 0.13454708158191298,
+ "transfer/mains/Btop1pct_on_R_meanz": -1.1416841438824683,
+ "transfer/mains/Rtop1pct_on_B_meanz": -0.6556653047615325,
+ "pooled/mains/rho_disc_conf": -0.4431148779913481,
+ "pooled/mains/top1pct_conf_meanz": -0.8035465795384458,
+ "n_rules": {
+  "balls": 10322,
+  "mains": 10326
+ },
+ "frozen": {
+  "baloto/balls": {
+   "n_rules_in_ensemble": 103,
+   "in_sample_z": 5.2905458781526145,
+   "in_sample_top": 0.17429193899782136,
+   "top_weights": [
+    [
+     "d47:prod(ema50,o_ema50,-1.0)",
+     -0.096
+    ],
+    [
+     "o_ema50",
+     0.094
+    ],
+    [
+     "cal_mo",
+     0.061
+    ],
+    [
+     "o_f100",
+     0.057
+    ],
+    [
+     "d109:prod(o_f100,fall,0.0)",
+     -0.057
+    ],
+    [
+     "num",
+     0.053
+    ],
+    [
+     "d3:prod(x_succ1,cal_wd,1.0)",
+     -0.052
+    ],
+    [
+     "f200",
+     -0.045
+    ]
+   ],
+   "best_single_rule_z": 2.8300623405620207,
+   "strongest_single_columns_all_nights": [
+    [
+     "d109:prod(o_f100,fall,0.0)",
+     -2.32
+    ],
+    [
+     "d1:abs(fall,ema150,0.0)",
+     1.97
+    ],
+    [
+     "d111:abs(fall,ema15,-1.0)",
+     1.97
+    ],
+    [
+     "d40:abs(fall,f200,1.0)",
+     1.97
+    ],
+    [
+     "d3:prod(x_succ1,cal_wd,1.0)",
+     -1.88
+    ]
+   ]
+  },
+  "revancha/balls": {
+   "n_rules_in_ensemble": 103,
+   "in_sample_z": 4.014739599401937,
+   "in_sample_top": 0.16993464052287582,
+   "top_weights": [
+    [
+     "f3",
+     -0.131
+    ],
+    [
+     "o_labs",
+     0.129
+    ],
+    [
+     "o_ema5",
+     -0.122
+    ],
+    [
+     "d57:max(o_f20,f3,0.0)",
+     -0.104
+    ],
+    [
+     "o_f20",
+     -0.096
+    ],
+    [
+     "x_succ1",
+     -0.081
+    ],
+    [
+     "x_same_last",
+     -0.036
+    ],
+    [
+     "f2",
+     -0.031
+    ]
+   ],
+   "best_single_rule_z": 4.024865046058687,
+   "strongest_single_columns_all_nights": [
+    [
+     "d57:max(o_f20,f3,0.0)",
+     -4.06
+    ],
+    [
+     "d58:max(f3,dist_last,-1.0)",
+     -3.0
+    ],
+    [
+     "d77:min(f2,o_f20,-1.0)",
+     -2.99
+    ],
+    [
+     "o_f20",
+     -2.93
+    ],
+    [
+     "o_labs",
+     2.6
+    ]
+   ]
+  },
+  "baloto/mains": {
+   "n_rules_in_ensemble": 103,
+   "in_sample_z": 4.016042274809088,
+   "in_sample_top": 0.6557734204793029,
+   "top_weights": [
+    [
+     "haz_item",
+     0.429
+    ],
+    [
+     "d68:thr(haz_item,f100,0.0)",
+     0.144
+    ],
+    [
+     "o_f1",
+     -0.071
+    ],
+    [
+     "d90:prod(succ1,haz_item,0.0)",
+     0.035
+    ],
+    [
+     "parity",
+     -0.026
+    ],
+    [
+     "d104:thr(haz_item,f3,-1.0)",
+     0.024
+    ],
+    [
+     "f50",
+     -0.024
+    ],
+    [
+     "ema15",
+     -0.022
+    ]
+   ],
+   "best_single_rule_z": 3.8002971592094865,
+   "strongest_single_columns_all_nights": [
+    [
+     "haz_item",
+     2.75
+    ],
+    [
+     "d68:thr(haz_item,f100,0.0)",
+     2.7
+    ],
+    [
+     "d90:prod(succ1,haz_item,0.0)",
+     2.1
+    ],
+    [
+     "d25:min(haz_item,cooc_last,0.0)",
+     1.78
+    ],
+    [
+     "d84:prod(abs,o_f5,-1.0)",
+     -1.75
+    ]
+   ]
+  },
+  "revancha/mains": {
+   "n_rules_in_ensemble": 103,
+   "in_sample_z": 4.162819689520291,
+   "in_sample_top": 0.6230936819172114,
+   "top_weights": [
+    [
+     "o_fall",
+     0.322
+    ],
+    [
+     "d80:sq(succ2,o_f100,1.0)",
+     -0.123
+    ],
+    [
+     "d72:thr(o_fall,f1,0.0)",
+     0.099
+    ],
+    [
+     "d47:sq(succ2,f1,0.0)",
+     -0.07
+    ],
+    [
+     "o_ema5",
+     0.044
+    ],
+    [
+     "parity",
+     0.036
+    ],
+    [
+     "d83:abs(o_fall,o_labs,1.0)",
+     -0.031
+    ],
+    [
+     "haz_item",
+     -0.03
+    ]
+   ],
+   "best_single_rule_z": 3.4749110832231893,
+   "strongest_single_columns_all_nights": [
+    [
+     "d80:sq(succ2,o_f100,1.0)",
+     -2.71
+    ],
+    [
+     "d47:sq(succ2,f1,0.0)",
+     -2.71
+    ],
+    [
+     "d68:thr(haz_item,f100,0.0)",
+     -2.2
+    ],
+    [
+     "o_fall",
+     2.17
+    ],
+    [
+     "d45:sq(f10,f20,0.0)",
+     -1.91
+    ]
+   ]
+  }
+ },
+ "seconds": 9.374488592147827
+}
