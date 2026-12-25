@@ -20,15 +20,19 @@ export const MAIN_PICK = 5;
 export const SUPER_POOL = 16;
 
 /**
- * First draw the dataset holds. The 5/43 + 1/16 format itself began on
- * Saturday 2017-04-22 (the last draw of the old game, six balls from 1..45,
- * was 2017-04-19; old draws live in a different sample space and must never
- * be mixed into the statistics). The 73 Baloto nights and 18 Revancha nights
- * of 2017 that the archive has are kept apart, as the one holdout no rule was
- * ever fitted on: `experiments/holdout-2017/`. Moving this date would shift
- * every figure the study has published, so it is a decision, not a cleanup.
+ * First draw played under the current 5/43 + 1/16 format: Saturday
+ * 2017-04-22. The last draw of the old game (six balls from 1..45) was
+ * Wednesday 2017-04-19; old draws live in a different sample space and must
+ * never be mixed into the statistics.
+ *
+ * Until 2026-12-25 this was 2018-01-03 and the 2017 nights were unread; they
+ * served once as a holdout (`experiments/holdout-2017/`) and were then merged
+ * at the owner's request. The archive has Baloto for every night from this
+ * date but Revancha only from 2017-11-01, so Baloto's history is 55 nights
+ * longer than Revancha's. Anything that pairs the two machines must pair by
+ * date (`pairNights`), never by position.
  */
-export const FORMAT_START_DATE = "2018-01-03";
+export const FORMAT_START_DATE = "2017-04-22";
 
 /** A single ticket / draw result: five distinct main numbers plus a Súper Balota. */
 export interface Combination {

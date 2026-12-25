@@ -142,7 +142,7 @@ times against the 65 or so its weight gives (35 by chance): +0.22.
 ## Reproduce
 
 ```sh
-bun experiments/genetic/export.ts all.json                       # the whole history
+bun experiments/genetic/export.ts all.json --since 2018-01-03    # the history the challenge used
 python3 -I score.py M <python> submissions/M/predict.py all.json results/M.json 859 2
 python3 -I table.py
 ```

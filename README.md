@@ -457,12 +457,14 @@ cross-checks one against the other: over 1 402 comparable draws they agree on
 all but three, and each of those three is a defect in the *secondary* archive
 (it repeats the Baloto Súper Balota on Revancha rows through parts of
 2021–2024, and swaps the two games on one 2025 date). Only draws from
-2018-01-03 onwards are kept. The current game began on 2017-04-22 — before
-that Baloto was a different game (six balls from 1–45) and mixing the two
-would corrupt every statistic; the 2017 nights of the current game are kept
-apart as a holdout (`experiments/holdout-2017/`). The operator's own paginated
-history covers draws 2081 onwards (2021-05-01) and agrees with the dataset on
-1 343 of 1 344 rows (`experiments/official-crosscheck/`).
+2017-04-22 onwards are kept: that Saturday the current game began — before it
+Baloto was a different game (six balls from 1–45) and mixing the two would
+corrupt every statistic. The archive has Baloto for every night since, and
+Revancha from 2017-11-01, so Baloto's history is 55 nights longer. (Until
+2026-12-25 the dataset started on 2018-01-03; the 2017 nights were read once
+as a holdout, `experiments/holdout-2017/`, and then merged.) The operator's
+own paginated history covers draws 2081 onwards (2021-05-01) and agrees with
+the dataset on 1 343 of 1 344 rows (`experiments/official-crosscheck/`).
 
 Two artefacts are removed automatically and disclosed in the output: a result
 the archive repeats one day later (Baloto is drawn Monday, Wednesday and

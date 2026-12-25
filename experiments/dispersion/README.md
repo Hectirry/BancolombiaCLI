@@ -72,6 +72,6 @@ pairs as even), mean rank 8.45 against 8.50, correlation +0.10 (71 %).
 ## Reproduce
 
 ```
-bun experiments/genetic/export.ts all.json
+bun experiments/genetic/export.ts all.json --since 2018-01-03   # the history this was run on
 python -I dispersion.py all.json results.json 20000 3     # numpy; about 4 minutes
 ```

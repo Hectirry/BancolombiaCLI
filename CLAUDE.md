@@ -204,6 +204,32 @@ standing tournament and is re-scored every run), **N/A** (the mathematics
 itself says it cannot help, with the reason), **OPEN** (worth running, not yet
 run — enter it through the tournament, never through the recommendation).
 
+### The history the figures were computed on
+
+Every figure in this file dated before 2026-12-25 was computed on a history
+that began on 2018-01-03. That day the owner had the 2017 nights of the
+current game merged (it began on 2017-04-22): Baloto 1 082 draws, Revancha
+1 027 (the archive has no Revancha before 2017-11-01), 1 027 nights with both.
+The dated figures are left as they were written; they are records of what
+was measured then. What the same tools say on the merged history, 2026-12-25,
+with no verdict changed:
+
+- `stats`: Baloto and Revancha each 7/7 compatible with fair; Súper Balota
+  χ² 13.8 (p = 0.54) and 13.5 (p = 0.56); main numbers 22.5 and 26.8 against
+  37.8 (1.7 % and 8.2 % of fair machines as even — the watch item, unchanged).
+- `super`, 28 rules, |z| > 3.12, two balls: Baloto over 682 draws from −1.30
+  to +2.06 (recency ensemble; tracker −0.49); Revancha over 627 draws from
+  −1.98 (tracker) to +1.40 (most overdue). The posterior order is still
+  11-13-7 (three balls: +0.80).
+- `algorithms`, main numbers: −1.17 to +0.79; sharpest cycle ball 28,
+  p = 0.021 against 0.0012.
+- `regime`: i.i.d. over the two-state HMM by 113.5 nats of BIC; Baloto ×
+  Revancha on 1 027 nights χ² = 241.1 (p = 0.22), same ball 51 times against
+  64.2.
+- The judgment tool with nothing on record still returns 04 05 08 25 32 + 10,
+  and the routine tickets already on record for 2026-12-26 are what the
+  merged history gives too.
+
 ### The theorem that frames everything
 
 Under exchangeability (de Finetti), the probability that a *fixed* ticket
@@ -235,7 +261,7 @@ a tiebreak.
 | The leading rule's "cold" family (windows 50/100/200, recency-weighted, rank-sum ensemble, cold-and-absent), pre-registered | whether "cold" at z = +1.62 is signal or the max of 13 noises | TESTED 2026-10-06 `docs/PRERREGISTRO.md`: a uniform prior never changes the cold order (monotone in the count); the reported cell (n=3, warmup 400) is the max of a 16-cell grid; all excess sits in the middle third (z +2.40, outer thirds +0.03/+0.37); fair Monte Carlo of the rule itself gives P(z ≥ 1.62) = 0.058; cold played 11 triples, modal 6-9-15 (fixed z +1.20, rank 75/560), today's 1-4-8 ranks 535/560; six variants ENTERED (`coldFamilyRules`), all within ±1.05 against a 19-rule threshold of 3.01. Live hypothesis needs 1 767 nights. Verdict: noise. |
 | Evenness of the counts (Pearson statistic of the final counts, cold and hot numbers walk-forward, repeats at lags 1–3, against 20 000 fair pairs of machines) | draws that remember: numbers that are behind catching up | TESTED 2026-12-25 (`experiments/dispersion/`), **watch item**: both machines' main numbers are more even than a fair machine usually leaves them — Pearson 23.06 (Baloto, 2.1 % of fair machines as even) and 27.73 (Revancha, 9.5 %), both together 0.8 % (27.78 and 0.9 % once one Revancha number was corrected, `experiments/official-crosscheck/`); the five least drawn of each machine matched 0.6128 a draw (z +1.96), the five most drawn 0.5402 (−2.60), against 2.97 for the main-number tournament. Found by looking, among dozens of tests. Not playable: the two machines' counts are unrelated (−0.034) and a ticket plays both draws, so the five least drawn over both matched 0.5781 against 0.5811. The Súper Balota shows nothing (26.8 %). Pairs add nothing beyond the single counts (`experiments/audit/`); the 2017 nights neither confirm nor dissolve it (1.6 % with them). |
 | Pair uniformity (Genest–Lockhart–Stephens, Canada 6/49), order statistics of the sorted numbers (Coronel-Brizio, the test that rejected Mexico's Melate at p = 0.006), era splits at the two operational changes (2022-05-25 new operator, 2022-09-28 new studio) | two balls that travel together; a machine that favours low or high numbers; a change of balls or machine | TESTED 2026-12-25 (`experiments/audit/`), 20 000 fair histories: pair statistic 1 681.7 against 1 785.2 ± 70.2 (7.0 % as low) and exactly at the middle (50.8 %) once the single counts are taken out; order statistics Q 4.38 and 1.50 against 5.0 ± 3.2; the eight era cells between 6.7 % and 79 %. Nothing. The audits by ball set and by order of extraction that the UK allows cannot be run: Baloto publishes neither (at least five sets per game, tonight's chosen by a certified generator; the signed record of machines and sets exists and is not published). |
-| The 2017 nights as a holdout (the game began 2017-04-22; the dataset starts 2018-01-03, so 73 Baloto and 18 Revancha nights had never been read) | a lasting preference of a machine: let 2018–2026 "predict" 2017 | TESTED 2026-12-25 (`experiments/holdout-2017/`), six tests written before any figure was computed: the two most drawn balls of each machine came out 18 times in 91 draws against 11.4 (z +2.10, the only one that leans; family threshold 2.64; mean rank +0.81; their rate in 2017, 17.8 % and 27.8 %, is above their own selected rate of 15.1 % and 14.3 % in 2018–2026, so the excess is luck on any reading); five most drawn numbers −0.60, five least drawn +0.94, correlation of the counts −0.09 (fair ± 0.15); Súper Balota 10 came out 5 times against 4.6; Baloto's lag-2 shortage is 0.6197 there against 0.5814. The nights are not merged into the dataset — that is an open decision (`rules.ts`, `FORMAT_START_DATE`). |
+| The 2017 nights as a holdout (the game began 2017-04-22; the dataset starts 2018-01-03, so 73 Baloto and 18 Revancha nights had never been read) | a lasting preference of a machine: let 2018–2026 "predict" 2017 | TESTED 2026-12-25 (`experiments/holdout-2017/`), six tests written before any figure was computed: the two most drawn balls of each machine came out 18 times in 91 draws against 11.4 (z +2.10, the only one that leans; family threshold 2.64; mean rank +0.81; their rate in 2017, 17.8 % and 27.8 %, is above their own selected rate of 15.1 % and 14.3 % in 2018–2026, so the excess is luck on any reading); five most drawn numbers −0.60, five least drawn +0.94, correlation of the counts −0.09 (fair ± 0.15); Súper Balota 10 came out 5 times against 4.6; Baloto's lag-2 shortage is 0.6197 there against 0.5814. The nights were merged into the dataset afterwards, the same day, at the owner's request (`rules.ts`, `FORMAT_START_DATE`). |
 
 ### Information theory & algorithmic randomness
 | Area | What it would catch | Status |
@@ -366,7 +392,8 @@ Chronos or TabPFN and such a test existed before this one.
    that a "finding" has to beat a prediction, not a blank page. As of
    2026-12-25 what remains open is weather and venue (no data is published),
    the audit by ball set (the records exist; only the owner can ask for them)
-   and the decision to merge the 2017 nights into the dataset.
+   and a source for Revancha's draws of April–October 2017, which the archive
+   lacks.
 
 ## Scoring discipline (all Baloto models)
 
@@ -405,10 +432,15 @@ the archive gives as 29) was settled by `reconcileDraws`, operator over
 archive. The dataset is rebuilt from the archive on a fresh container and the
 29 comes back, so after `baloto update --full` run
 `bun experiments/official-crosscheck/crosscheck.ts <out.json> 1 200 --fix`.
-The game began on 2017-04-22; the dataset starts on 2018-01-03
-(`FORMAT_START_DATE`) and the 2017 nights the archive has are kept apart
-(`experiments/holdout-2017/`). Merging them is the owner's decision: it shifts
-every published figure a little.
+The game began on 2017-04-22 and, since 2026-12-25, so does the dataset
+(`FORMAT_START_DATE`; the owner had the 2017 nights merged after they had
+served once as a holdout, `experiments/holdout-2017/`). The archive has
+Baloto for every night from that date but Revancha only from 2017-11-01, so
+Baloto has 55 nights Revancha lacks: pair the machines by date
+(`pairNights`), never by position. `bun experiments/genetic/export.ts`
+writes the nights both machines have, aligned, unless given `--all`, and
+`--since 2018-01-03` gives back the history every earlier experiment was run
+on.
 
 `baloto simulate` (`src/baloto/simulate.ts`) is the coverage lever made
 visible: fair-machine seasons per plan (first hit, worst drought, share of

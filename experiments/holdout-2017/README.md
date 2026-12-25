@@ -1,7 +1,9 @@
 # The 2017 nights: a holdout nobody had read
 
 Archived run of 2026-12-25. Not part of the CLI; nothing here changes a
-recommendation.
+recommendation. **The nights were merged into the dataset the same day, at the
+owner's request, after this run** (`FORMAT_START_DATE` is now 2017-04-22);
+what follows is the one reading of them as a holdout, made before that.
 
 The game of five of 43 plus one of 16 began on Saturday 2017-04-22, not in
 2018 (press of 19 April 2017; the archive agrees: the 31 Baloto rows before
@@ -60,16 +62,16 @@ Baloto alone, against 20 000 fair 2017s:
   of numbers repeating from two draws earlier (0.5214 on Baloto, z = −2.77 in
   `experiments/dispersion/`) is 0.6197 here — the other side of chance.
 
-Having been read, these nights are no longer a holdout for these six
-questions. Whether to move `FORMAT_START_DATE` to 2017-04-22 and merge them is
-open: it would add 7 % to Baloto and shift every published figure a little,
-and Revancha would start 55 nights later than Baloto unless another source
-for its April–October 2017 draws is found.
+Having been read, these nights were no longer a holdout for these six
+questions, and the owner had them merged on 2026-12-25: Baloto 1 082 draws
+from 2017-04-22, Revancha 1 027 from 2017-11-01. Revancha starts 55 nights
+later than Baloto because the archive has no Revancha before November 2017;
+another source for those draws has not been found.
 
 ```sh
 bun experiments/holdout-2017/fetch.ts experiments/holdout-2017/nights-2017.json
 python -I experiments/holdout-2017/holdout.py <all.json> experiments/holdout-2017/nights-2017.json experiments/holdout-2017/results.json 20000 5
 ```
 
-`<all.json>` comes from `bun experiments/genetic/export.ts <all.json>`; needs
+`<all.json>` comes from `bun experiments/genetic/export.ts <all.json> --since 2018-01-03`; needs
 numpy. Files: `fetch.ts`, `nights-2017.json`, `holdout.py`, `results.json`.

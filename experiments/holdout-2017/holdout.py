@@ -31,6 +31,8 @@ allp, holdp, outp = sys.argv[1:4]
 H = int(sys.argv[4]) if len(sys.argv) > 4 else 20000
 rng = np.random.default_rng(int(sys.argv[5]) if len(sys.argv) > 5 else 5)
 later, hold = json.load(open(allp)), json.load(open(holdp))
+# the judge is 2018-2026 only, whatever the export holds (the dataset has started in 2017 since the merge)
+later = {g: [d for d in later[g] if d["date"] >= "2018-01-03"] for g in ("baloto", "revancha")}
 VAR5 = 5 * (5 / 43) * (38 / 43) * (38 / 42)          # variance of the matches of five fixed numbers
 VARRANK = (43 + 1) * (43 - 5) / 12 / 5               # variance of the mean rank of five drawn of 43
 

@@ -46,5 +46,6 @@ of the machines and sets used — which exists and is not published).
 python -I experiments/audit/audit.py <all.json> experiments/audit/results.json 20000 1
 ```
 
-`<all.json>` comes from `bun experiments/genetic/export.ts <all.json>`; needs
+`<all.json>` comes from `bun experiments/genetic/export.ts <all.json> --since 2018-01-03`
+(the history this was run on; the dataset has started on 2017-04-22 since); needs
 numpy. Files: `audit.py`, `results.json`.

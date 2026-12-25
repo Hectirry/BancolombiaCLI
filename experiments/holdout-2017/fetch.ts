@@ -2,13 +2,13 @@
  * The nights of 2017 that the dataset does not hold.
  *
  * The 5 of 43 + 1 of 16 game began on Saturday 2017-04-22 (the last 6-of-45
- * draw was Wednesday 2017-04-19), but `FORMAT_START_DATE` is 2018-01-03, so
- * every tool in `src/baloto/` has only ever read draws from 2018 on. This
+ * draw was Wednesday 2017-04-19), but until 2026-12-25 `FORMAT_START_DATE`
+ * was 2018-01-03, so no tool in `src/baloto/` had read a draw of 2017. This
  * reads the 2017 page of the archive the dataset is built from, keeps the
  * nights from 2017-04-22 that are well-formed for the current game, and
- * writes them to a file of their own. They are NOT merged into the dataset:
- * they are the only real draws no rule here was ever fitted on, which is what
- * makes them a holdout.
+ * writes them to a file of their own: at the time they were the only real
+ * draws no rule here had been fitted on, which made them a holdout. They
+ * were merged into the dataset after `holdout.py` had read them once.
  *
  *   bun experiments/holdout-2017/fetch.ts <out.json>
  */

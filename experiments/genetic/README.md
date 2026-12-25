@@ -98,7 +98,9 @@ generator was found, only a different fit to a different window each night.
 ## Files
 
 - `export.ts` — writes the cleaned draws of both machines to JSON
-  (`bun experiments/genetic/export.ts draws.json`).
+  (`bun experiments/genetic/export.ts draws.json`; add `--since 2018-01-03`
+  for the history this experiment was run on — the dataset has started on
+  2017-04-22 since 2026-12-25).
 - `wf.py` — the adaptation, the checks against the clone, the walk-forward run.
 - `analyse.py` — scores the run and replays `test_showns.py`.
 - `fair.py` — the fair control history.

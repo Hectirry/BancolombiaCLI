@@ -564,8 +564,12 @@ describe("reconcileDraws", () => {
 });
 
 describe("dataset hygiene", () => {
-  test("rejects draws from the pre-2018 game", () => {
-    expect(isValidDraw(draw({ date: "2017-12-30" }))).toBe(false);
+  test("rejects draws from the game before 2017-04-22", () => {
+    // The last six-of-45 draw was Wednesday 2017-04-19; five of 43 plus one
+    // of 16 began on Saturday 2017-04-22.
+    expect(isValidDraw(draw({ date: "2017-04-19" }))).toBe(false);
+    expect(isValidDraw(draw({ date: "2017-04-22" }))).toBe(true);
+    expect(isValidDraw(draw({ date: "2017-12-30" }))).toBe(true);
     expect(isValidDraw(draw({ date: "2018-01-03" }))).toBe(true);
   });
 
