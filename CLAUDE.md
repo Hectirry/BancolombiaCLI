@@ -200,6 +200,27 @@ both. First use: 03 18 20 37 43 + 05 and 04 09 22 27 38 + 13 for 2026-12-26.
 Whether random becomes what he is handed by default is his decision (rule 4);
 until he says so the routine command stands.
 
+The same evening he asked for "other strategies that players use to hit,
+like the random one or the least likely combinations".
+`bun experiments/strategies/ticket.ts <frias|atrasadas> [2]` holds the ones
+that read the history — the least drawn over both machines, and the longest
+absent from both draws — each an order of balls and numbers read off the same
+way: the first balls that no ticket on record for the night carries (the only
+real part), the five best-placed numbers with a typical amplitude, the next
+five sharing none. Replayed walk-forward on 627 nights (`ticket.ts replay`),
+two tickets with Revancha: cold balls 136 nights against 147.0 (z −1.03),
+numbers +0.49 and +1.57; overdue balls 153 (+0.57), numbers −0.58 and +1.28.
+Each strategy has its own ledger family (`cold/least-drawn`,
+`overdue/longest-absent`: the ledger keeps one entry per family per night, so
+two strategies never share a family), never `super/*`. Say in one line that
+any pair with distinct balls is 23.44 % with Revancha and that the strategies
+are alternatives to each other and to the routine pair: they add coverage
+only if he buys more tickets. A new strategy goes into `STRATEGIES` and
+through `replay` before a ticket is handed. First use: 06 11 17 31 38 + 15
+and 13 21 23 24 41 + 02 (cold), 07 09 32 36 41 + 16 and 11 17 24 38 43 + 08
+(overdue) for 2026-12-26. The shelf that night: routine (tracker order),
+judgment (most drawn), three agents, random, cold, overdue.
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that

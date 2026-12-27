@@ -865,6 +865,68 @@
       "note": "the owner asked whether the thing to look for is a random combination, not one that tries to point at the winners or the most likely ('Y si lo que debería buscar es una combinación aleatorea no tratando de orientar sobre las gaandorass o las más probable', 2026-12-26 19:57 COT). Yes: that is what every measurement says. One run of experiments/random/ticket.ts, taken as it came: numbers and balls from operating-system entropy; the only conditions are coverage - two balls drawn without replacement among the ten that no ticket on record for this night carries (3, 1, 10, 6, 14, 7 are taken), and no number shared between the two tickets. Nothing else was looked at, and no draw was discarded. Two tickets with Revancha, 23.44 %, the same as any other pair with distinct balls. An alternative to the super/tracker pair of this night, handed in the same message; which of them he plays is not known.",
       "revancha": true,
       "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T02:20:47.707Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "cold/least-drawn",
+      "tickets": [
+        {
+          "main": [
+            6,
+            11,
+            17,
+            31,
+            38
+          ],
+          "super": 15
+        },
+        {
+          "main": [
+            13,
+            21,
+            23,
+            24,
+            41
+          ],
+          "super": 2
+        }
+      ],
+      "note": "the owner asked for other strategies that players use to hit, 'like the random one or the least likely combinations' ('Por eso quiero tener otras estrategias que estén usando para acertar como la del caos aleatorea o las combinaciones menos probables', 2026-12-26 21:15 COT). Built by experiments/strategies/ticket.ts frias: the least drawn over both machines. Balls 15 and 2 are the least drawn that no ticket on record for this night carries (6, 5 and 1 come before them and are taken) - that coverage is the only real part; numbers are the five least drawn with a typical amplitude (24-35), then the next five sharing none. An order among equals: replayed walk-forward on 627 nights the pair of balls hit on 136 nights against 147.0 (z -1.03) and the numbers matched 0.5909 and 0.6116 a draw against 0.5814 (z +0.49, +1.57). An alternative to the other pairs of this night, 23.44 % like any pair with distinct balls; which he plays is not known.",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T02:20:56.554Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "overdue/longest-absent",
+      "tickets": [
+        {
+          "main": [
+            7,
+            9,
+            32,
+            36,
+            41
+          ],
+          "super": 16
+        },
+        {
+          "main": [
+            11,
+            17,
+            24,
+            38,
+            43
+          ],
+          "super": 8
+        }
+      ],
+      "note": "second of the strategies the owner asked for ('otras estrategias que estén usando para acertar', 2026-12-26 21:15 COT), handed in the same message as cold/least-drawn. Built by experiments/strategies/ticket.ts atrasadas: absent for the most nights from both draws. Balls 16 and 8 are the most overdue that no ticket on record for this night carries (2, 5, 7, 1, 15 and 10 are taken) - that coverage is the only real part; numbers are the five most overdue with a typical amplitude (24-35), then the next five sharing none. An order among equals: replayed walk-forward on 627 nights the pair of balls hit on 153 nights against 147.0 (z +0.57) and the numbers matched 0.5702 and 0.6061 a draw against 0.5814 (z -0.58, +1.28). An alternative to the other pairs of this night, 23.44 % like any pair with distinct balls; which he plays is not known.",
+      "revancha": true,
+      "cost": 18000
     }
   ]
 }
