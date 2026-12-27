@@ -764,37 +764,6 @@
       "cost": 9000
     },
     {
-      "recordedAt": "2026-12-24T11:51:20.138Z",
-      "targetDate": "2026-12-26",
-      "game": "baloto",
-      "model": "super/tracker",
-      "tickets": [
-        {
-          "main": [
-            3,
-            12,
-            14,
-            19,
-            31
-          ],
-          "super": 3
-        },
-        {
-          "main": [
-            6,
-            9,
-            13,
-            17,
-            39
-          ],
-          "super": 1
-        }
-      ],
-      "note": "seed 1227, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; seed 1227, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked for today's combinations ('Dame las combinaciones para hoy', 2026-12-24 06:50 COT, a Thursday without a draw, so the next draw 2026-12-26); two tickets with Revancha, his usual $18.000 play; seed is the first from the date seed 1226 whose two tickets both have a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude); 1226 gave amplitudes 21 and 18. The judgment/own-criteria ticket on record for this night (04 05 08 25 32 + 10) shares no ball and no number with these",
-      "revancha": true,
-      "cost": 18000
-    },
-    {
       "recordedAt": "2026-12-24T11:56:17.765Z",
       "targetDate": "2026-12-26",
       "game": "baloto",
@@ -834,6 +803,37 @@
       "note": "the owner asked for agents to give him a combination by their own criteria ('Despliega agentes para que me den un combinación con sus criterios 3', 2026-12-24 06:51 COT): three agents, one ticket each, built in order, each excluding every ball and number of the three tickets already on record for this night (04 05 08 25 32 + 10, 03 12 14 19 31 + 03, 06 09 13 17 39 + 01) and of the agents before it; amplitude 24–35. Scripts in experiments/agents/. (1) Recent form: fast (half-life 8 nights) minus slow (40) exponential average of appearances over both machines; replay on 609 nights: ball 62 hits against 76.1 (z -1.67), mains 0.5920 a draw against 0.5814 (z +0.54). (2) Return hazard at the current absence, both machines summed: ball 83 against 76.1 (z +0.81), mains 0.5731 (z -0.43). (3) Typical layout and the five numbers that came out together most often, ball under which they matched best: its first ticket 07 16 18 26 37 + 11 shared 16 and 37 with agent 1 and was rebuilt with those excluded; replay ball 67 against 76.1 (z -1.08), mains 0.5632 (z -0.93). All inside noise: an order among equals, not a prediction. Coverage is the real part: six tickets on the night with six balls and thirty numbers, none shared",
       "revancha": true,
       "cost": 27000
+    },
+    {
+      "recordedAt": "2026-12-27T00:53:55.066Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            11,
+            12,
+            31,
+            41,
+            43
+          ],
+          "super": 3
+        },
+        {
+          "main": [
+            10,
+            13,
+            26,
+            35,
+            40
+          ],
+          "super": 1
+        }
+      ],
+      "note": "seed 11346, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; second proposal for this night: the owner asked again on the evening of the draw ('Dame las combinaciones para esta noche con todo lo aprendido', 2026-12-26 19:50 COT), after the research campaign of 2026-12-25 and the merge of the 2017 nights; replaces the pair of seed 1227 (03 12 14 19 31 + 03, 06 09 13 17 39 + 01). Same balls as that pair: no draw has been held since, and the merged history gives the tracker the same order. What was learned changes no number: nothing cleared a threshold, so only coverage is applied. Seed 11346 is the first from 1228 whose two tickets have a typical amplitude (24-35) and share no number with the four other tickets on record for the night (04 05 08 25 32 + 10; 02 16 23 29 37 + 06; 15 22 27 33 42 + 14; 01 18 21 34 36 + 07) - rule 5 read across entries; the plain next typical seed, 1242, shares five numbers with them. Two tickets with Revancha, his usual $18.000 play, 23.44 %; the six tickets on record 60.94 %.",
+      "revancha": true,
+      "cost": 18000
     }
   ]
 }

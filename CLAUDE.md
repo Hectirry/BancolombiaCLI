@@ -124,7 +124,13 @@ the other shapes senseless, every quintet is equally likely, and the tickets
 stay disjoint, so rule 5 holds. A second proposal for the same night takes
 the next such seed and replaces the first in the ledger, whatever the
 tiebreak (one `super/*` entry per night, `modelFamily`); say why in the entry
-with `--note`.
+with `--note`. When tickets of other families are on record for that night,
+pass their main numbers to the same script with `--avoid "n n …"`, so that
+the new pair shares none with them (rule 5 read across entries). The balls
+of a second proposal are the same as the first unless a draw came in between
+— say so, and that whoever already bought the first pair gains nothing by
+buying the second. First use: 2026-12-26, seed 11346 (the plain next seed,
+1242, shared five numbers with the judgment and agent tickets).
 Do not present RTP, breakeven jackpot or co-winner figures alongside it
 unless asked; the owner has said that reads as optimising payout again.
 

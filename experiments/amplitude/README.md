@@ -49,3 +49,12 @@ prints the first seed, counting up from the date, whose structure-only tickets
 half of the exact law. That seed goes to `baloto super --seed`. The main
 numbers are still chosen by structure alone; the amplitude only decides which
 of the equally likely arrangements is handed over.
+
+When other tickets are already on record for the night (the judgment and
+agent tickets), `--avoid "n n …"` takes their main numbers and the script
+stops at the first typical seed whose tickets share none with them: tickets
+with no number in common cannot both reach three matches on different
+numbers, so this is the same disjointness, read across the whole night. First
+use 2026-12-26: `seed.ts 1228 2 24 35 --avoid "4 5 8 25 32 2 16 23 29 37 15 22 27 33 42 1 18 21 34 36"`
+gives seed 11346 (11 12 31 41 43 and 10 13 26 35 40); the plain next typical
+seed, 1242, shared five numbers with those tickets.
