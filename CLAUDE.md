@@ -147,6 +147,18 @@ which refuses a mistyped ticket and a `super/*` label), back the ledger up,
 and keep rule 2 in view: next to another ticket, the two Súper Balotas should
 differ. First use: draws 777 and 536 for 2026-12-09.
 
+On 2026-12-26 he asked for the same with the choice made for him and proof of
+it ("haz 100 simulaciones y elige 1 aleatoriamente dame evidencia"). The
+proof is an order of events anybody can check: write the list with
+`sorteos.ts`, commit and push it with its sha256 and with the rule naming a
+round of the public drand beacon that has not been published yet (a few
+rounds ahead, 30 s each: `https://api.drand.sh/public/latest`), then read
+that round and take (randomness as an integer) mod N, plus 1. The files are
+`experiments/balotera/results/sorteos-100-2026-12-26.{txt,json,eleccion.md}`;
+round 6763591 picked draw 27, 03 06 07 23 32 + 16, recorded under
+`sim/random-pick`. Say in one line that the evidence shows nobody chose the
+number, not that the number will come out.
+
 Since 2026-12-13 the owner also asks, some nights, for a combination "by your
 own rules and criteria", the rules above set aside for that prompt. That is a
 ticket by judgment: its own ledger family (`judgment/own-criteria`, recorded
