@@ -218,8 +218,22 @@ are alternatives to each other and to the routine pair: they add coverage
 only if he buys more tickets. A new strategy goes into `STRATEGIES` and
 through `replay` before a ticket is handed. First use: 06 11 17 31 38 + 15
 and 13 21 23 24 41 + 02 (cold), 07 09 32 36 41 + 16 and 11 17 24 38 43 + 08
-(overdue) for 2026-12-26. The shelf that night: routine (tracker order),
-judgment (most drawn), three agents, random, cold, overdue.
+(overdue) for 2026-12-26. He then asked to look for more strategies "of the
+opposite kind", and two went in after a search of what players and the
+literature describe: `recientes`, what came out last (players stay away from
+numbers that have just won; this is the overdue order reversed), and
+`seguidas`, the shape players avoid — three or more consecutive numbers,
+3.16 % of all tickets, the rest and the ball at random. Replay, same 627
+nights: balls 145 (z −0.18) and 139 (−0.75) against 147.0; numbers −0.21 and
++1.07, +1.07 and +0.78. The real draws show three consecutive numbers 76
+times in 2 109 against 66.6. Families `recent/just-drawn` and
+`runs/three-consecutive`; first use 02 16 18 19 28 + 12 and
+06 20 29 37 40 + 11, 09 18 32 33 34 + 09 and 23 29 40 41 42 + 04, which put
+all sixteen balls on record for that night. The best-known opposite strategy,
+playing what the crowd does not play, moves no hit probability — it is the
+payout side (`pick`), and stays there (rule 1). The shelf that night: routine
+(tracker order), judgment (most drawn), three agents, random, cold, overdue,
+just drawn, consecutive.
 
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 

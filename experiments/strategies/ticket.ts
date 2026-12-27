@@ -9,22 +9,30 @@
  *              have come out least over both machines ("cold numbers")
  *   atrasadas  the most overdue: the ball and the numbers absent for the most
  *              nights from both draws ("due numbers")
+ *   recientes  the opposite of the overdue: what came out last. Players stay
+ *              away from numbers that have just won; this plays them
+ *   seguidas   the shape players avoid: a ticket with three or more
+ *              consecutive numbers, the rest and the ball at random
  *
- * Each is an order of the sixteen balls and of the 43 numbers, built from the
- * draws before the night only, and a ticket is read off the order the same
- * way every time: the first ball that no ticket on record for the night
- * carries (rule 2 of CLAUDE.md, the one part that is not a tie-break), and
- * the five best-placed numbers whose amplitude is typical, 24–35 (the
- * owner's preference, `experiments/amplitude`). A second ticket takes the
- * next ball and the next five, sharing no number with the first.
+ * The first three are an order of the sixteen balls and of the 43 numbers,
+ * built from the draws before the night only, and a ticket is read off the
+ * order the same way every time: the first ball that no ticket on record for
+ * the night carries (rule 2 of CLAUDE.md, the one part that is not a
+ * tie-break), and the five best-placed numbers whose amplitude is typical,
+ * 24–35 (the owner's preference, `experiments/amplitude`). A second ticket
+ * takes the next ball and the next five, sharing no number with the first.
+ * `seguidas` reads no history: it draws its shape at random (operating-system
+ * entropy for a ticket, a seeded generator in `replay`) and keeps the same
+ * coverage rules.
  *
  * None of this is the model and none of it enters `baloto super`. `replay`
  * runs every strategy on the real nights so that the ledger scores a rule
  * with a known record, not a mood.
  *
- *   bun experiments/strategies/ticket.ts <frias|atrasadas> [tickets = 2]
+ *   bun experiments/strategies/ticket.ts <frias|atrasadas|recientes|seguidas> [tickets = 2]
  *   bun experiments/strategies/ticket.ts replay
  */
+import { randomInt } from "node:crypto";
 import { drawsFor, loadDataset } from "../../src/baloto/dataset.ts";
 import { loadLedger, nextDrawDate, type LedgerTicket } from "../../src/baloto/ledger.ts";
 import { MAIN_PICK, MAIN_POOL, SUPER_POOL } from "../../src/baloto/rules.ts";
@@ -34,12 +42,30 @@ const LOW = 24;
 const HIGH = 35;
 const WARMUP = 400;
 
+type Rand = () => number;
+
 interface Strategy {
   label: string;
-  /** One score per ball and per number, higher first; built from past nights only. */
-  balls: (past: Night[]) => number[];
-  numbers: (past: Night[]) => number[];
+  /** One score per ball, higher first; built from past nights only. */
+  balls: (past: Night[], rand: Rand) => number[];
+  /** One score per number, read off with a typical amplitude… */
+  numbers?: (past: Night[]) => number[];
+  /** …or a quintet of a given shape, drawn at random from the numbers not in `taken`. */
+  quintet?: (taken: Set<number>, rand: Rand) => number[];
 }
+
+/** Operating-system entropy for a ticket; a seeded generator (mulberry32) for the replay. */
+const osRand: Rand = () => randomInt(2 ** 32) / 2 ** 32;
+const seeded = (seed: number): Rand => {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+};
 
 /** Appearances over both draws of the night, negated: the least drawn scores highest. */
 const coldBalls = (past: Night[]): number[] => {
@@ -68,9 +94,36 @@ const overdueNumbers = (past: Night[]): number[] => {
   return s;
 };
 
+/** Three or more consecutive numbers somewhere in an ascending quintet. */
+export const hasRun = (main: number[]): boolean =>
+  main.some((n, i) => i + 2 < main.length && main[i + 1] === n + 1 && main[i + 2] === n + 2);
+
+/** A quintet with a run of three, uniform among those the free numbers allow. */
+const runQuintet = (taken: Set<number>, rand: Rand): number[] => {
+  const free = Array.from({ length: MAIN_POOL }, (_, i) => i + 1).filter((n) => !taken.has(n));
+  for (let attempt = 0; attempt < 1_000_000; attempt++) {
+    const pool = [...free];
+    const main: number[] = [];
+    for (let k = 0; k < MAIN_PICK; k++) main.push(...pool.splice(Math.floor(rand() * pool.length), 1));
+    main.sort((a, b) => a - b);
+    if (hasRun(main)) return main;
+  }
+  throw new Error("No quintet with three consecutive numbers among the free ones.");
+};
+
 const STRATEGIES: Record<string, Strategy> = {
   frias: { label: "least drawn over both machines", balls: coldBalls, numbers: coldNumbers },
   atrasadas: { label: "absent longest from both draws", balls: overdueBalls, numbers: overdueNumbers },
+  recientes: {
+    label: "drawn most recently in either draw",
+    balls: (past) => overdueBalls(past).map((s) => -s),
+    numbers: (past) => overdueNumbers(past).map((s) => -s),
+  },
+  seguidas: {
+    label: "three or more consecutive numbers, the rest and the ball at random",
+    balls: (_past, rand) => Array.from({ length: SUPER_POOL }, () => rand()),
+    quintet: runQuintet,
+  },
 };
 
 /** Balls, best score first; ties to the lower ball. */
@@ -113,13 +166,14 @@ function lexLess(a: number[], b: number[]): boolean {
 }
 
 /** `count` tickets read off a strategy's orders; `takenBalls` are those on record for the night. */
-function build(strategy: Strategy, past: Night[], count: number, takenBalls: Set<number>): LedgerTicket[] {
-  const balls = ballOrder(strategy.balls(past)).filter((b) => !takenBalls.has(b));
-  const scores = strategy.numbers(past);
+function build(strategy: Strategy, past: Night[], count: number, takenBalls: Set<number>, rand: Rand): LedgerTicket[] {
+  const balls = ballOrder(strategy.balls(past, rand)).filter((b) => !takenBalls.has(b));
+  if (balls.length < count) throw new Error(`Only ${balls.length} ball(s) left that no ticket on record carries.`);
+  const scores = strategy.numbers?.(past);
   const used = new Set<number>();
   const tickets: LedgerTicket[] = [];
   for (let k = 0; k < count; k++) {
-    const main = bestQuintet(scores, used);
+    const main = scores ? bestQuintet(scores, used) : strategy.quintet!(used, rand);
     for (const n of main) used.add(n);
     tickets.push({ main, super: balls[k]! });
   }
@@ -157,7 +211,7 @@ if (mode === "replay") {
     let changed = 0;
     let previous = "";
     for (let t = WARMUP; t < nights.length; t++) {
-      const tickets = build(strategy, nights.slice(0, t), 2, new Set());
+      const tickets = build(strategy, nights.slice(0, t), 2, new Set(), seeded(t));
       const night = nights[t]!;
       const drawn = [night.baloto.super, night.revancha.super];
       tickets.forEach((ticket, k) => {
@@ -195,30 +249,34 @@ const target = nextDrawDate(latest);
 const ledger = await loadLedger();
 const onRecord = ledger.entries.filter((e) => e.targetDate === target);
 const takenBalls = new Set(onRecord.flatMap((e) => e.tickets).map((t) => t.super));
-const tickets = build(strategy, nights, count, takenBalls);
+const tickets = build(strategy, nights, count, takenBalls, osRand);
 
 console.log(`${nights.length} nights with both draws, up to ${latest}. Next draw: ${target}.`);
 console.log(onRecord.length === 0 ? "Nothing on record for that night yet." : "On record for that night:");
 for (const e of onRecord) console.log(`  ${e.model.padEnd(22)} ${e.tickets.map(show).join("  |  ")}`);
-const ballScores = strategy.balls(nights);
-const numberScores = strategy.numbers(nights);
 console.log(`\n${mode} — ${strategy.label}`);
-console.log(
-  `  balls in order (* on record for that night): ${ballOrder(ballScores)
-    .map((b) => `${b}${takenBalls.has(b) ? "*" : ""} (${Math.abs(ballScores[b - 1]!)})`)
-    .join("  ")}`,
-);
-console.log(
-  `  numbers in order, the first fifteen: ${numberScores
-    .map((s, i) => ({ n: i + 1, s }))
-    .sort((a, b) => b.s - a.s || a.n - b.n)
-    .slice(0, 15)
-    .map((x) => `${x.n} (${Math.abs(x.s)})`)
-    .join("  ")}`,
-);
+if (strategy.numbers) {
+  const ballScores = strategy.balls(nights, osRand);
+  const numberScores = strategy.numbers(nights);
+  console.log(
+    `  balls in order (* on record for that night): ${ballOrder(ballScores)
+      .map((b) => `${b}${takenBalls.has(b) ? "*" : ""} (${Math.abs(ballScores[b - 1]!)})`)
+      .join("  ")}`,
+  );
+  console.log(
+    `  numbers in order, the first fifteen: ${numberScores
+      .map((s, i) => ({ n: i + 1, s }))
+      .sort((a, b) => b.s - a.s || a.n - b.n)
+      .slice(0, 15)
+      .map((x) => `${x.n} (${Math.abs(x.s)})`)
+      .join("  ")}`,
+  );
+} else {
+  console.log(`  drawn at random, one run taken as it comes; balls on record for that night: ${[...takenBalls].sort((a, b) => a - b).join(" ")}`);
+}
 console.log("");
 for (const t of tickets) console.log(`  ${show(t)}   (amplitude ${t.main[4]! - t.main[0]!})`);
 console.log(
   `\nExact on a fair machine, with Revancha: these ${count} alone hit the Súper Balota on ${pct(twoDraws(count / SUPER_POOL))} of nights.`,
 );
-console.log("The order is one among equals (`replay`); only the distinct balls are real.");
+console.log("The choice is one among equals (`replay`); only the distinct balls are real.");
