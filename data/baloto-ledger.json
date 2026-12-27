@@ -834,6 +834,37 @@
       "note": "seed 11346, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; second proposal for this night: the owner asked again on the evening of the draw ('Dame las combinaciones para esta noche con todo lo aprendido', 2026-12-26 19:50 COT), after the research campaign of 2026-12-25 and the merge of the 2017 nights; replaces the pair of seed 1227 (03 12 14 19 31 + 03, 06 09 13 17 39 + 01). Same balls as that pair: no draw has been held since, and the merged history gives the tracker the same order. What was learned changes no number: nothing cleared a threshold, so only coverage is applied. Seed 11346 is the first from 1228 whose two tickets have a typical amplitude (24-35) and share no number with the four other tickets on record for the night (04 05 08 25 32 + 10; 02 16 23 29 37 + 06; 15 22 27 33 42 + 14; 01 18 21 34 36 + 07) - rule 5 read across entries; the plain next typical seed, 1242, shares five numbers with them. Two tickets with Revancha, his usual $18.000 play, 23.44 %; the six tickets on record 60.94 %.",
       "revancha": true,
       "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T00:59:14.239Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "random/os-entropy",
+      "tickets": [
+        {
+          "main": [
+            3,
+            18,
+            20,
+            37,
+            43
+          ],
+          "super": 5
+        },
+        {
+          "main": [
+            4,
+            9,
+            22,
+            27,
+            38
+          ],
+          "super": 13
+        }
+      ],
+      "note": "the owner asked whether the thing to look for is a random combination, not one that tries to point at the winners or the most likely ('Y si lo que debería buscar es una combinación aleatorea no tratando de orientar sobre las gaandorass o las más probable', 2026-12-26 19:57 COT). Yes: that is what every measurement says. One run of experiments/random/ticket.ts, taken as it came: numbers and balls from operating-system entropy; the only conditions are coverage - two balls drawn without replacement among the ten that no ticket on record for this night carries (3, 1, 10, 6, 14, 7 are taken), and no number shared between the two tickets. Nothing else was looked at, and no draw was discarded. Two tickets with Revancha, 23.44 %, the same as any other pair with distinct balls. An alternative to the super/tracker pair of this night, handed in the same message; which of them he plays is not known.",
+      "revancha": true,
+      "cost": 18000
     }
   ]
 }

@@ -184,6 +184,22 @@ with them and say in one line that the rules are an order among equals. First
 use: 02 16 23 29 37 + 06, 15 22 27 33 42 + 14 and 01 18 21 34 36 + 07 for
 2026-12-26.
 
+On 2026-12-26 the owner asked whether the thing to look for is simply a
+random combination, with nothing steered toward "the winners or the most
+likely". The answer is yes — it is what every measurement here says — and
+`bun experiments/random/ticket.ts 2 --balls "<balls on record for the night>"`
+draws one from operating-system entropy: balls without replacement among
+those no ticket on record carries, no number shared between its tickets,
+nothing else looked at, one run taken as it comes. Its own ledger family
+(`random/os-entropy`, recorded with `baloto record`), never `super/*`. Say in
+one line that it is exactly as likely as any other ticket and that the only
+real part is that the balls differ (two balls drawn independently coincide
+one time in sixteen, and the night drops from 23.44 % to 12.11 %). It is an
+alternative to the routine pair, not an addition, unless he says he is buying
+both. First use: 03 18 20 37 43 + 05 and 04 09 22 27 38 + 13 for 2026-12-26.
+Whether random becomes what he is handed by default is his decision (rule 4);
+until he says so the routine command stands.
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that
