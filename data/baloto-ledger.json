@@ -1010,6 +1010,27 @@
       "note": "the owner asked for 100 simulations, one chosen at random, with evidence ('Haz 100 simulaciones y elige 1 aleatoriamente dame evidencia', 2026-12-26 21:28 COT). The 100 draws of the simulated air machine (experiments/balotera/results/sorteos-100-2026-12-26.txt, base seed 4147316662 from operating-system entropy, sha256 5dc02848ed2b87724c25d8eae60e3079d12eb8d04ab8484e16d3a31a80f37c96) were committed and pushed at 02:29:53 UTC (7fba5dd) together with the rule: (randomness of drand round 6763591, as an integer) mod 100, plus 1. That round was published at 02:32:30 UTC: 77d2d2e6...9d7972be, mod 100 = 26, so draw 27, handed exactly as it stands. It is a way of choosing among equally likely tickets, not a recommendation of the model. Its ball, 16, is the ball of the overdue ticket 07 09 32 36 41 + 16 on record for this night: all sixteen balls were already on record, so a repeat could not be avoided; next to that ticket it adds no Súper Balota coverage. One ticket with Revancha, 12.11 %.",
       "revancha": true,
       "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-28T00:40:31.204Z",
+      "targetDate": "2026-12-28",
+      "game": "baloto",
+      "model": "random/os-entropy",
+      "tickets": [
+        {
+          "main": [
+            2,
+            13,
+            33,
+            39,
+            41
+          ],
+          "super": 14
+        }
+      ],
+      "note": "the owner asked for a totally random combination ('Dame una combinación aleatoria totalmente', 2026-12-27 19:39 COT, a Sunday, so the next draw 2026-12-28). One run of experiments/random/ticket.ts 1, taken as it came: five numbers and the ball from operating-system entropy. Nothing was on record for this night, so no ball was excluded and nothing at all was looked at. Exactly as likely as any other ticket: 6.25 % for the Súper Balota in one draw, 12.11 % with Revancha.",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }
