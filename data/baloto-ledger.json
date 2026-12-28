@@ -1031,6 +1031,27 @@
       "note": "the owner asked for a totally random combination ('Dame una combinación aleatoria totalmente', 2026-12-27 19:39 COT, a Sunday, so the next draw 2026-12-28). One run of experiments/random/ticket.ts 1, taken as it came: five numbers and the ball from operating-system entropy. Nothing was on record for this night, so no ball was excluded and nothing at all was looked at. Exactly as likely as any other ticket: 6.25 % for the Súper Balota in one draw, 12.11 % with Revancha.",
       "revancha": true,
       "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-28T05:27:05.896Z",
+      "targetDate": "2026-12-28",
+      "game": "baloto",
+      "model": "terminal/automatic",
+      "tickets": [
+        {
+          "main": [
+            5,
+            7,
+            25,
+            37,
+            38
+          ],
+          "super": 5
+        }
+      ],
+      "note": "the automatic ticket the owner bought at baloto.com on 2026-12-27 19:43 COT together with the random/os-entropy ticket of this night (02 13 33 39 41 + 14), read from the purchase confirmation the owner asked to have checked. The operator's own quick pick, not a recommendation. Different ball and no shared number: the two together are 23.44 % for the Súper Balota with Revancha.",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }
