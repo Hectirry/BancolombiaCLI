@@ -1083,6 +1083,37 @@
       "note": "the owner asked for tonight's numbers 'using all your potential to do this in a different way' (2026-12-30). The five frozen models of the blind challenge vote together, equal weights, both draws (experiments/council/council.py; rule committed as b9643e1 before its replay). Replay on 152 nights the models never saw: 41 nights with the ball against 35.6 (z +1.03), numbers 0.5888 and 0.5789 a draw against 0.5814. Inside noise: an order among equals. Different balls and no shared number: 23.44 % with Revancha.",
       "revancha": true,
       "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-31T09:24:06.389Z",
+      "targetDate": "2027-01-02",
+      "game": "baloto",
+      "model": "naive/fresh-agent",
+      "tickets": [
+        {
+          "main": [
+            33,
+            35,
+            36,
+            39,
+            42
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            32,
+            37,
+            38,
+            40,
+            43
+          ],
+          "super": 14
+        }
+      ],
+      "note": "the fresh agent's tickets (experiments/naive/), handed to the owner on 2026-12-30 23:50 COT for 2027-01-02; recorded once the 2026-12-30 draw was in the dataset. Its own method: coverage, numbers above 31 by a hash. Replay on 629 nights: 149 nights with the ball against 147.4 (z +0.15).",
+      "revancha": true,
+      "cost": 18000
     }
   ]
 }
