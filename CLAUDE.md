@@ -247,6 +247,18 @@ payout side (`pick`), and stays there (rule 1). The shelf that night: routine
 (tracker order), judgment (most drawn), three agents, random, cold, overdue,
 just drawn, consecutive.
 
+On 2026-12-30 he asked for the numbers "using all your potential to do this in
+a different way". `experiments/council/council.py` lets the five frozen models
+of the blind challenge vote together (equal weights, both draws, distinct
+balls, disjoint numbers); the rule was committed before its replay: 41 nights
+with the ball in 152 against 35.6 (z +1.03), numbers +0.19 and −0.06. Family
+`council/five-models`, never `super/*`; pass the balls and numbers on record
+for the night with `--balls` and `--avoid`. Say that it is an order among
+equals. The same evening he asked whether the automatic ticket picks
+non-winning numbers on purpose: no — it is sold before the balls are drawn, and
+the country's winners come in the proportions of chance in every tier (35
+jackpots against 36.5 over 1 817 draws; `tiers.py`).
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that
