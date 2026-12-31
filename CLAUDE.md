@@ -259,6 +259,29 @@ non-winning numbers on purpose: no — it is sold before the balls are drawn, an
 the country's winners come in the proportions of chance in every tier (35
 jackpots against 36.5 over 1 817 draws; `tiers.py`).
 
+The same night he asked for "an analysis with everything learned, and an
+agent that has not learned to try to win". The analysis is
+`docs/ANALISIS-2026-12-30.md` (Spanish, for him). The agent: agents started
+here carry this file in their context — probed before the launch, the
+general-purpose and catch-all types had it, `Explore` did not — so it was an
+`Explore` agent on the session's model, given the cleaned history as a CSV
+(`experiments/naive/export.ts`) and nothing else. In eleven minutes and about
+130 tests it reached the registry's verdict alone: no usable signal, play for
+coverage, two distinct balls and ten distinct numbers; it met the same flukes
+(too-even counts, Baloto's lag-2 shortage z −2.63, Baloto against the previous
+night's Revancha z −2.32). Its script (`experiments/naive/script.py`, SHA-256
+checked against its report) draws the pair by a hash of the history among
+numbers above 31 — a crowd criterion, the payout side, its own choice and
+never `super`'s (rule 1). Replay (`replay.py`), 629 nights: 149 nights with
+the ball against 147.4 (z +0.15), numbers +0.27 and +1.35. Family
+`naive/fresh-agent`; tickets for 2027-01-02, as handed in:
+33 35 36 39 42 + 13 and 32 37 38 40 43 + 14. Two things it taught about the
+tooling: export draws through `drawsFor`, never from the raw file (the raw
+file keeps the archive artefacts of 2022-11-10); and `baloto record` files a
+ticket against the draw after the last one in the dataset, so between a draw
+and its publication it would stamp the night just played — update first, and
+if the result is not out, record after it is.
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that
