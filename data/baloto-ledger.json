@@ -1052,6 +1052,37 @@
       "note": "the automatic ticket the owner bought at baloto.com on 2026-12-27 19:43 COT together with the random/os-entropy ticket of this night (02 13 33 39 41 + 14), read from the purchase confirmation the owner asked to have checked. The operator's own quick pick, not a recommendation. Different ball and no shared number: the two together are 23.44 % for the Súper Balota with Revancha.",
       "revancha": true,
       "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-31T01:37:28.888Z",
+      "targetDate": "2026-12-30",
+      "game": "baloto",
+      "model": "council/five-models",
+      "tickets": [
+        {
+          "main": [
+            4,
+            12,
+            19,
+            27,
+            35
+          ],
+          "super": 4
+        },
+        {
+          "main": [
+            14,
+            17,
+            18,
+            28,
+            39
+          ],
+          "super": 8
+        }
+      ],
+      "note": "the owner asked for tonight's numbers 'using all your potential to do this in a different way' (2026-12-30). The five frozen models of the blind challenge vote together, equal weights, both draws (experiments/council/council.py; rule committed as b9643e1 before its replay). Replay on 152 nights the models never saw: 41 nights with the ball against 35.6 (z +1.03), numbers 0.5888 and 0.5789 a draw against 0.5814. Inside noise: an order among equals. Different balls and no shared number: 23.44 % with Revancha.",
+      "revancha": true,
+      "cost": 18000
     }
   ]
 }
