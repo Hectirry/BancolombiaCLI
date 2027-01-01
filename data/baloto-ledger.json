@@ -1135,6 +1135,27 @@
       "note": "the owner asked for the ticket made of combinations that never came out (experiments/wald/, rule least-hit-exact): no quintet is left whose ten triples were never drawn; leaving out the ten numbers and the balls 13 and 14 on record for the night, this is the only one with a single triple drawn once (18 23 30, Revancha 2024-03-30). Ball: the one that came out least next to these numbers. Replay on 630 nights: 0.6222 matches a draw (z +2.13 against 2.64 for six cells; 2 of 40 fair machines show as much), ball 79 against 78.8. An order among equals.",
       "revancha": true,
       "cost": 9000
+    },
+    {
+      "recordedAt": "2027-01-01T03:34:22.380Z",
+      "targetDate": "2027-01-02",
+      "game": "baloto",
+      "model": "judgment/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            4,
+            5,
+            8,
+            25,
+            28
+          ],
+          "super": 3
+        }
+      ],
+      "note": "Owner asked for the selection of an expert player who wants luck on his side; built by experiments/judgment/ticket.ts against the naive and wald tickets on record (balls 13 14 15 excluded, no number shared). Ball and numbers are an order among equals.",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }
