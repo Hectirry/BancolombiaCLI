@@ -311,6 +311,27 @@ prints it on the `least-hit-exact` line. First use: 12 18 23 24 30 + 15 for
 2027-01-02. Say that a clean ticket does not exist, which one this is, and
 that it is an order among equals.
 
+On 2027-01-01 he asked for the other half — "review the hits, the probable
+combinations, whether there are patterns in the combinations, in the groups…
+with different thinking" — and which statistical models reinforce such a
+search. `experiments/patterns/`: a battery of eight models (exact law of six
+shapes, the typical class, principal components, association mining, the
+distances inside a draw, carry-over with neighbours, twin draws, a two-class
+latent model), committed with its prediction before the real run: 33 cells,
+none below 0.05, smallest p 0.063 (pairs of draws sharing four numbers, 481
+against 441.1 ± 21.1). The typical-shaped quintets are 31.3 % of all and were
+30.6 % of the draws; their tickets match 0.5815 a draw. And two blind hunters
+(`Explore`, only the draws to 2024-11-30) found, apart, the same three leans
+— numbers with the same final digit together (0.852 pairs a draw against
+0.797), Baloto avoiding the previous night's Revancha (0.508 against 0.581),
+Súper Balota 11 on Baloto (70 of 785) — which on the 600 draws they never saw
+came to 0.828 (z +0.95), 0.589 (+0.19) and 14 of 300 (−1.16). Ten claims,
+none past |z| 1.2. What to tell him: common shapes exist, and are common
+because more combinations have them; a pattern found by looking has to show
+again on draws it has not seen, and none did. `formas.png` is the picture he
+was sent. `Explore` agents carry no project file, but the harness hands them
+a few of the owner's recent messages as background; they say so when asked.
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that
@@ -395,6 +416,7 @@ a tiebreak.
 | Evenness of the counts (Pearson statistic of the final counts, cold and hot numbers walk-forward, repeats at lags 1–3, against 20 000 fair pairs of machines) | draws that remember: numbers that are behind catching up | TESTED 2026-12-25 (`experiments/dispersion/`), **watch item**: both machines' main numbers are more even than a fair machine usually leaves them — Pearson 23.06 (Baloto, 2.1 % of fair machines as even) and 27.73 (Revancha, 9.5 %), both together 0.8 % (27.78 and 0.9 % once one Revancha number was corrected, `experiments/official-crosscheck/`); the five least drawn of each machine matched 0.6128 a draw (z +1.96), the five most drawn 0.5402 (−2.60), against 2.97 for the main-number tournament. Found by looking, among dozens of tests. Not playable: the two machines' counts are unrelated (−0.034) and a ticket plays both draws, so the five least drawn over both matched 0.5781 against 0.5811. The Súper Balota shows nothing (26.8 %). Pairs add nothing beyond the single counts (`experiments/audit/`); the 2017 nights neither confirm nor dissolve it (1.6 % with them). |
 | Pair uniformity (Genest–Lockhart–Stephens, Canada 6/49), order statistics of the sorted numbers (Coronel-Brizio, the test that rejected Mexico's Melate at p = 0.006), era splits at the two operational changes (2022-05-25 new operator, 2022-09-28 new studio) | two balls that travel together; a machine that favours low or high numbers; a change of balls or machine | TESTED 2026-12-25 (`experiments/audit/`), 20 000 fair histories: pair statistic 1 681.7 against 1 785.2 ± 70.2 (7.0 % as low) and exactly at the middle (50.8 %) once the single counts are taken out; order statistics Q 4.38 and 1.50 against 5.0 ± 3.2; the eight era cells between 6.7 % and 79 %. Nothing. The audits by ball set and by order of extraction that the UK allows cannot be run: Baloto publishes neither (at least five sets per game, tonight's chosen by a certified generator; the signed record of machines and sets exists and is not published). |
 | Survivorship, Wald's question (combinations of numbers never drawn, the number × ball board, tickets built from never-hit and most-hit triples) | a blind zone of the board, or a machine that evens itself out above the level of single numbers | TESTED 2026-12-31 (`experiments/wald/`), script committed before the real run, 20 000 fair histories: never-drawn triples 2 188 against 2 222.0 ± 36.4, quadruples 113 316 against 113 275.0 ± 20.9 (2.7 %, the smallest of eleven cells against 0.45 %), board p = 0.95 and 0.49; walk-forward 630 nights, never-hit 0.5889 a draw (z +0.39), most-hit 0.5770 (−0.23), balls +0.38 and −1.25 against 2.50. A planted blind zone (draws with three numbers up to 14 drawn again half of the time) is found at z −3.25 and −4.20. Null. |
+| Patterns in the drawn combinations (six shapes against their exact law, the typical class, principal components, association mining, distances inside a draw, carry-over with neighbours, twin draws, latent classes; two blind hunters scored on hidden draws) | a group of numbers that travel together, a kind of combination the machine prefers, draws of different kinds, anything two fresh readers would notice | TESTED 2027-01-01 (`experiments/patterns/`), battery committed before the real run, 5 000 fair histories: 33 cells, none below 0.05, smallest p 0.063 (pairs of draws sharing four numbers 481 against 441.1 ± 21.1); largest eigenvalue 1.294 against 1.281 ± 0.014; most drawn pair 40 against 40.3 ± 2.1; two kinds of draw gain 10.6 nats against 8.2 ± 3.0. A planted club of six numbers (two or more of them in 23.9 % of draws instead of 13.6 %) is found 20 times in 20; at 19.0 %, twice. Two blind hunters (about 235 and 350 statistics on the draws to 2024-11-30) handed in ten claims: on the 600 hidden draws the largest \|z\| is 1.16 and three of ten fall on the claimed side; their pickers showed the ball on 61 and 63 nights against 70.3. Null. |
 | The 2017 nights as a holdout (the game began 2017-04-22; the dataset starts 2018-01-03, so 73 Baloto and 18 Revancha nights had never been read) | a lasting preference of a machine: let 2018–2026 "predict" 2017 | TESTED 2026-12-25 (`experiments/holdout-2017/`), six tests written before any figure was computed: the two most drawn balls of each machine came out 18 times in 91 draws against 11.4 (z +2.10, the only one that leans; family threshold 2.64; mean rank +0.81; their rate in 2017, 17.8 % and 27.8 %, is above their own selected rate of 15.1 % and 14.3 % in 2018–2026, so the excess is luck on any reading); five most drawn numbers −0.60, five least drawn +0.94, correlation of the counts −0.09 (fair ± 0.15); Súper Balota 10 came out 5 times against 4.6; Baloto's lag-2 shortage is 0.6197 there against 0.5814. The nights were merged into the dataset afterwards, the same day, at the owner's request (`rules.ts`, `FORMAT_START_DATE`). |
 
 ### Information theory & algorithmic randomness
