@@ -1,0 +1,54 @@
+=== CONFIRM 701-859 (post hoc for 1-5 and 7), pooled ===
+1 chronos-tiny/ind       n= 318  top2  42 (exp 39.8, z +0.38)  ball rank 8.173 (8.5, z +1.27)  top5 mains 0.6069 (0.5814, z +0.67)  main rank 21.815 (22, z +0.62)  zsum +2.94  LL ball 2.8471 (ln16 2.7726)  LL main 3.8120 (ln43 3.7612)
+                           per machine: baloto: top2 16/159 z -0.93, rank z +0.90, top5 z +0.18, mrank z +0.05; revancha: top2 26/159 z +1.47, rank z +0.89, top5 z +0.76, mrank z +0.84
+2 chronos-tiny/roll      n= 318  top2  40 (exp 39.8, z +0.04)  ball rank 8.129 (8.5, z +1.44)  top5 mains 0.6038 (0.5814, z +0.59)  main rank 21.809 (22, z +0.64)  zsum +2.71  LL ball 3.7618 (ln16 2.7726)  LL main 4.7096 (ln43 3.7612)
+                           per machine: baloto: top2 22/159 z +0.51, rank z +1.61, top5 z +0.65, mrank z +0.15; revancha: top2 18/159 z -0.45, rank z +0.42, top5 z +0.18, mrank z +0.76
+3 chronos-small/ind      n= 318  top2  46 (exp 39.8, z +1.06)  ball rank 8.283 (8.5, z +0.84)  top5 mains 0.5786 (0.5814, z -0.07)  main rank 21.702 (22, z +1.01)  zsum +2.83  LL ball 2.9004 (ln16 2.7726)  LL main 3.8349 (ln43 3.7612)
+                           per machine: baloto: top2 27/159 z +1.71, rank z +1.83, top5 z -0.75, mrank z +0.43; revancha: top2 19/159 z -0.21, rank z -0.65, top5 z +0.65, mrank z +1.00
+4 chronos-small/roll     n= 318  top2  43 (exp 39.8, z +0.55)  ball rank 8.154 (8.5, z +1.34)  top5 mains 0.5975 (0.5814, z +0.42)  main rank 21.760 (22, z +0.81)  zsum +3.12  LL ball 4.0225 (ln16 2.7726)  LL main 4.9930 (ln43 3.7612)
+                           per machine: baloto: top2 22/159 z +0.51, rank z +1.49, top5 z +0.76, mrank z +0.39; revancha: top2 21/159 z +0.27, rank z +0.40, top5 z -0.17, mrank z +0.76
+5 tabpfn-v2/lag8         n= 318  top2  39 (exp 39.8, z -0.13)  ball rank 8.676 (8.5, z -0.68)  top5 mains 0.4937 (0.5814, z -2.29)  main rank 22.495 (22, z -1.67)  zsum -4.77  LL ball 2.7718 (ln16 2.7726)  LL main 3.7628 (ln43 3.7612)
+                           per machine: baloto: top2 15/159 z -1.17, rank z -1.71, top5 z -2.03, mrank z -1.34; revancha: top2 24/159 z +0.99, rank z +0.75, top5 z -1.21, mrank z -1.02
+6 distilgpt2/in-context  n= 318  top2  31 (exp 39.8, z -1.48)  ball rank 8.761 (8.5, z -1.01)  top5 mains 0.6164 (0.5814, z +0.91)  main rank 22.076 (22, z -0.26)  zsum -1.84  LL ball 4.3535 (ln16 2.7726)  LL main 5.1507 (ln43 3.7612)
+                           per machine: baloto: top2 18/159 z -0.45, rank z -1.28, top5 z +0.18, mrank z -0.14; revancha: top2 13/159 z -1.65, rank z -0.15, top5 z +1.11, mrank z -0.23
+7 rank-average of 6      n= 318  top2  39 (exp 39.8, z -0.13)  ball rank 8.283 (8.5, z +0.84)  top5 mains 0.6069 (0.5814, z +0.67)  main rank 21.985 (22, z +0.05)  zsum +1.43
+                           per machine: baloto: top2 18/159 z -0.45, rank z +0.47, top5 z -0.28, mrank z -0.10; revancha: top2 21/159 z +0.27, rank z +0.71, top5 z +1.23, mrank z +0.17
+=== ALL 401-859, pooled ===
+1 chronos-tiny/ind       n= 918  top2 101 (exp 114.8, z -1.37)  ball rank 8.699 (8.5, z -1.31)  top5 mains 0.5817 (0.5814, z +0.01)  main rank 22.167 (22, z -0.96)  zsum -3.63  LL ball 2.9158 (ln16 2.7726)  LL main 3.8322 (ln43 3.7612)
+                           per machine: baloto: top2 55/459 z -0.34, rank z -0.12, top5 z +0.21, mrank z -0.88; revancha: top2 46/459 z -1.61, rank z -1.74, top5 z -0.20, mrank z -0.47
+2 chronos-tiny/roll      n= 918  top2 108 (exp 114.8, z -0.67)  ball rank 8.541 (8.5, z -0.27)  top5 mains 0.5664 (0.5814, z -0.66)  main rank 22.256 (22, z -1.47)  zsum -3.08  LL ball 3.7706 (ln16 2.7726)  LL main 4.6477 (ln43 3.7612)
+                           per machine: baloto: top2 53/459 z -0.62, rank z -0.17, top5 z -0.61, mrank z -1.61; revancha: top2 55/459 z -0.34, rank z -0.22, top5 z -0.33, mrank z -0.46
+3 chronos-small/ind      n= 918  top2 108 (exp 114.8, z -0.67)  ball rank 8.401 (8.5, z +0.65)  top5 mains 0.5752 (0.5814, z -0.28)  main rank 22.095 (22, z -0.55)  zsum -0.85  LL ball 2.9613 (ln16 2.7726)  LL main 3.8630 (ln43 3.7612)
+                           per machine: baloto: top2 63/459 z +0.79, rank z +1.25, top5 z -0.33, mrank z -0.74; revancha: top2 45/459 z -1.75, rank z -0.33, top5 z -0.06, mrank z -0.03
+4 chronos-small/roll     n= 918  top2 110 (exp 114.8, z -0.47)  ball rank 8.578 (8.5, z -0.52)  top5 mains 0.5773 (0.5814, z -0.18)  main rank 22.238 (22, z -1.36)  zsum -2.53  LL ball 4.3192 (ln16 2.7726)  LL main 4.9055 (ln43 3.7612)
+                           per machine: baloto: top2 53/459 z -0.62, rank z -0.40, top5 z -0.40, mrank z -1.33; revancha: top2 57/459 z -0.05, rank z -0.33, top5 z +0.15, mrank z -0.60
+5 tabpfn-v2/lag8         n= 918  top2 109 (exp 114.8, z -0.57)  ball rank 8.569 (8.5, z -0.45)  top5 mains 0.5763 (0.5814, z -0.23)  main rank 22.034 (22, z -0.19)  zsum -1.45  LL ball 2.7742 (ln16 2.7726)  LL main 3.7620 (ln43 3.7612)
+                           per machine: baloto: top2 48/459 z -1.32, rank z -1.09, top5 z +0.35, mrank z -0.05; revancha: top2 61/459 z +0.51, rank z +0.45, top5 z -0.68, mrank z -0.22
+6 distilgpt2/in-context  n= 918  top2 106 (exp 114.8, z -0.87)  ball rank 8.553 (8.5, z -0.35)  top5 mains 0.6187 (0.5814, z +1.66)  main rank 21.876 (22, z +0.71)  zsum +1.15  LL ball 4.2196 (ln16 2.7726)  LL main 5.1497 (ln43 3.7612)
+                           per machine: baloto: top2 55/459 z -0.34, rank z +0.45, top5 z +0.90, mrank z +0.07; revancha: top2 51/459 z -0.90, rank z -0.95, top5 z +1.45, mrank z +0.94
+7 rank-average of 6      n= 918  top2 110 (exp 114.8, z -0.47)  ball rank 8.536 (8.5, z -0.24)  top5 mains 0.5806 (0.5814, z -0.03)  main rank 22.197 (22, z -1.13)  zsum -1.87
+                           per machine: baloto: top2 59/459 z +0.23, rank z +0.34, top5 z -0.81, mrank z -1.19; revancha: top2 51/459 z -0.90, rank z -0.67, top5 z +0.76, mrank z -0.41
+
+=== TabPFN mixing weight, confirm nights (dev optimum was lam=0.5 for mains) ===
+{0.0: (2.7726, 3.7612), 0.02: (2.7725, 3.7612), 0.05: (2.7724, 3.7612), 0.1: (2.7723, 3.7613), 0.25: (2.7719, 3.7614), 0.5: (2.7716, 3.7618), 1.0: (2.7718, 3.7628)} constants 2.7726 3.7612
+
+=== What do the models track? Spearman of score with lag features, nights 401-700, every 5th night ===
+1 chronos-tiny/ind       balls: {'absence': -0.43, 'prev_gap': -0.15, 'f10': 0.35, 'f50': 0.45, 'f200': 0.42, 'rate_all': 0.73, 'other_absence': -0.03, 'other_f50': 0.04, 'label (the number itself)': 0.07}
+1 chronos-tiny/ind       mains: {'absence': -0.44, 'prev_gap': -0.2, 'f10': 0.42, 'f50': 0.52, 'f200': 0.51, 'rate_all': 0.72, 'other_absence': 0.02, 'other_f50': 0.01, 'label (the number itself)': -0.03}
+3 chronos-small/ind      balls: {'absence': -0.42, 'prev_gap': -0.09, 'f10': 0.36, 'f50': 0.32, 'f200': 0.36, 'rate_all': 0.6, 'other_absence': -0.03, 'other_f50': 0.03, 'label (the number itself)': -0.0}
+3 chronos-small/ind      mains: {'absence': -0.44, 'prev_gap': -0.16, 'f10': 0.4, 'f50': 0.46, 'f200': 0.46, 'rate_all': 0.68, 'other_absence': 0.02, 'other_f50': -0.0, 'label (the number itself)': -0.02}
+2 chronos-tiny/roll      balls: {'absence': -0.63, 'prev_gap': -0.44, 'f10': 0.54, 'f50': 0.74, 'f200': 0.33, 'rate_all': 0.22, 'other_absence': 0.05, 'other_f50': -0.04, 'label (the number itself)': 0.03}
+2 chronos-tiny/roll      mains: {'absence': -0.62, 'prev_gap': -0.48, 'f10': 0.76, 'f50': 0.54, 'f200': 0.23, 'rate_all': 0.12, 'other_absence': -0.0, 'other_f50': 0.0, 'label (the number itself)': 0.01}
+5 tabpfn-v2/lag8         balls: {'absence': 0.07, 'prev_gap': 0.01, 'f10': -0.07, 'f50': -0.07, 'f200': -0.06, 'rate_all': 0.02, 'other_absence': 0.05, 'other_f50': -0.02, 'label (the number itself)': 0.01}
+5 tabpfn-v2/lag8         mains: {'absence': 0.06, 'prev_gap': 0.08, 'f10': -0.1, 'f50': -0.05, 'f200': 0.03, 'rate_all': 0.01, 'other_absence': 0.05, 'other_f50': -0.04, 'label (the number itself)': 0.01}
+6 distilgpt2/in-context  balls: {'absence': 0.04, 'prev_gap': -0.07, 'f10': -0.01, 'f50': 0.04, 'f200': 0.08, 'rate_all': 0.01, 'other_absence': 0.01, 'other_f50': 0.01, 'label (the number itself)': -0.05}
+6 distilgpt2/in-context  mains: {'absence': 0.0, 'prev_gap': -0.03, 'f10': 0.01, 'f50': 0.05, 'f200': 0.02, 'rate_all': 0.02, 'other_absence': 0.01, 'other_f50': 0.0, 'label (the number itself)': -0.12}
+
+=== distilgpt2: how varied are its picks? nights 401-859 ===
+baloto: top-2 contains the previous night's ball on 3.9% of nights (12.5% if unrelated); share of top-2 slots per ball: max 11.2% (ball 14), min 2.4% (ball 2)
+   top-5 mains: 0.54 of the 5 come from the previous night's draw (0.58 if unrelated); most picked numbers [(24, 146), (28, 103), (27, 96), (4, 95), (9, 90), (3, 85)], never picked: []
+revancha: top-2 contains the previous night's ball on 5.4% of nights (12.5% if unrelated); share of top-2 slots per ball: max 13.2% (ball 8), min 2.0% (ball 15)
+   top-5 mains: 0.57 of the 5 come from the previous night's draw (0.58 if unrelated); most picked numbers [(24, 118), (4, 114), (28, 108), (29, 99), (9, 94), (3, 94)], never picked: []
+
+=== exact binomial tails for the single most extreme dev cell (chronos-tiny/ind, Revancha top-2) ===
+dev: P(X <= 20 | 300, 1/8) = 0.00072

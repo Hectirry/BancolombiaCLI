@@ -1,0 +1,15 @@
+baloto: pair co-occurrence dispersion (903 pairs)    obs    832.53 fair mean    891.56 sd  49.52 z -1.19 p_hi 0.8921 p_lo 0.1099
+baloto: 2 ball sets (mixture LR, nats)               obs     18.12 fair mean     21.04 sd   3.45 z -0.85 p_hi 0.8347 p_lo 0.1736
+baloto: 3 ball sets (mixture LR, nats)               obs     44.59 fair mean     43.47 sd   5.50 z +0.20 p_hi 0.3554 p_lo 0.6529
+revancha: pair co-occurrence dispersion (903 pairs)  obs    889.92 fair mean    891.56 sd  49.52 z -0.03 p_hi 0.4895 p_lo 0.5125
+revancha: 2 ball sets (mixture LR, nats)             obs     20.36 fair mean     21.04 sd   3.45 z -0.20 p_hi 0.5124 p_lo 0.4959
+revancha: 3 ball sets (mixture LR, nats)             obs     40.15 fair mean     43.47 sd   5.50 z -0.60 p_hi 0.7273 p_lo 0.2810
+both machines share the night's set (joint LR, nats) obs     52.49 fair mean     56.00 sd   5.77 z -0.61 p_hi 0.7025 p_lo 0.3058
+-- structure of the fitted class of each night (permutation of nights, 2000)
+baloto    class sd 0.270 | Box-Pierce(12)   7.14 p 0.8441 | lag-1 rho +0.017 p 0.6292 | Fisher g 0.0109 (period 4.9 nights) p 0.9840
+revancha  class sd 0.287 | Box-Pierce(12)  18.53 p 0.0950 | lag-1 rho -0.020 p 0.5672 | Fisher g 0.0138 (period 3.5 nights) p 0.6977
+joint     class sd 0.287 | Box-Pierce(12)  15.78 p 0.1914 | lag-1 rho +0.042 p 0.2139 | Fisher g 0.0128 (period 3.0 nights) p 0.8431
+B class t vs R class t       |corr| 0.020 p 0.5482
+B class t vs R class t+1     |corr| 0.012 p 0.7506
+R class t vs B class t+1     |corr| 0.069 p 0.0405
+statistics in this file: 7 likelihood/dispersion (two-sided) + 9 structure + 3 cross = 19

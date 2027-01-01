@@ -1,0 +1,136 @@
+== 1. calendar
+cal baloto ball ~ weekday                      chi2     47.8 null     30.1 z +2.25 p_hi 0.0240 p_lo 0.9765 | maxcell 2.54 p 0.1549
+cal baloto ball ~ month                        chi2    183.0 null    165.3 z +0.97 p_hi 0.1594 p_lo 0.8411 | maxcell 2.96 p 0.3518
+cal baloto ball ~ year                         chi2     93.3 null    105.1 z -0.81 p_hi 0.7836 p_lo 0.2169 | maxcell 2.46 p 0.6052
+cal baloto ball ~ era100                       chi2    116.4 null    120.6 z -0.27 p_hi 0.6047 p_lo 0.3958 | maxcell 2.40 p 0.7476
+cal baloto ball ~ gapdays                      chi2     44.2 null     29.9 z +1.92 p_hi 0.0325 p_lo 0.9680 | maxcell 2.45 p 0.1324
+cal baloto mains ~ weekday                     chi2     68.9 null     76.6 z -0.66 p_hi 0.7356 p_lo 0.2649 | maxcell 2.36 p 0.4433
+cal baloto mains ~ month                       chi2    428.0 null    419.9 z +0.29 p_hi 0.3778 p_lo 0.6227 | maxcell 3.01 p 0.4723
+cal baloto mains ~ year                        chi2    242.8 null    265.9 z -1.06 p_hi 0.8631 p_lo 0.1374 | maxcell 2.60 p 0.6837
+cal baloto mains ~ era100                      chi2    280.8 null    304.7 z -1.02 p_hi 0.8496 p_lo 0.1509 | maxcell 2.64 p 0.7056
+cal baloto mains ~ gapdays                     chi2     76.0 null     76.3 z -0.02 p_hi 0.4733 p_lo 0.5272 | maxcell 2.30 p 0.4148
+cal revancha ball ~ weekday                    chi2     30.0 null     29.8 z +0.03 p_hi 0.4478 p_lo 0.5527 | maxcell 1.66 p 0.7351
+cal revancha ball ~ month                      chi2    171.5 null    164.8 z +0.38 p_hi 0.3493 p_lo 0.6512 | maxcell 3.38 p 0.1459
+cal revancha ball ~ year                       chi2     86.9 null    105.2 z -1.31 p_hi 0.9110 p_lo 0.0895 | maxcell 2.26 p 0.7751
+cal revancha ball ~ era100                     chi2    117.8 null    120.2 z -0.15 p_hi 0.5417 p_lo 0.4588 | maxcell 2.40 p 0.7226
+cal revancha ball ~ gapdays                    chi2     30.6 null     30.1 z +0.06 p_hi 0.4388 p_lo 0.5617 | maxcell 1.66 p 0.7766
+cal revancha mains ~ weekday                   chi2     67.2 null     76.2 z -0.77 p_hi 0.7856 p_lo 0.2149 | maxcell 2.10 p 0.6292
+cal revancha mains ~ month                     chi2    425.1 null    417.7 z +0.27 p_hi 0.3853 p_lo 0.6152 | maxcell 2.69 p 0.8071
+cal revancha mains ~ year                      chi2    253.5 null    266.9 z -0.61 p_hi 0.7281 p_lo 0.2724 | maxcell 2.35 p 0.9240
+cal revancha mains ~ era100                    chi2    273.8 null    303.7 z -1.26 p_hi 0.8991 p_lo 0.1014 | maxcell 2.55 p 0.8101
+cal revancha mains ~ gapdays                   chi2     68.1 null     75.8 z -0.67 p_hi 0.7256 p_lo 0.2749 | maxcell 2.25 p 0.4793
+== 2. rotation mod k
+rot baloto ball ~ idx mod 2                    chi2     18.2 null     15.0 z +0.61 p_hi 0.2469 p_lo 0.7536 | maxcell 1.89 p 0.0860
+rot baloto ball ~ idx mod 3                    chi2     26.0 null     30.0 z -0.52 p_hi 0.6712 p_lo 0.3293 | maxcell 2.01 p 0.3683
+rot baloto ball ~ idx mod 4                    chi2     48.5 null     44.9 z +0.39 p_hi 0.3223 p_lo 0.6782 | maxcell 2.52 p 0.1484
+rot baloto ball ~ idx mod 5                    chi2     55.0 null     60.1 z -0.46 p_hi 0.6562 p_lo 0.3443 | maxcell 2.29 p 0.4853
+rot baloto ball ~ idx mod 6                    chi2     78.3 null     75.1 z +0.25 p_hi 0.3763 p_lo 0.6242 | maxcell 2.92 p 0.1349
+rot baloto ball ~ idx mod 7                    chi2     93.8 null     89.9 z +0.28 p_hi 0.3638 p_lo 0.6367 | maxcell 2.56 p 0.4278
+rot baloto ball ~ idx mod 8                    chi2    118.6 null    104.9 z +0.96 p_hi 0.1694 p_lo 0.8311 | maxcell 2.95 p 0.2104
+rot baloto ball ~ idx mod 9                    chi2    115.4 null    120.3 z -0.32 p_hi 0.6087 p_lo 0.3918 | maxcell 2.57 p 0.5337
+rot baloto ball ~ idx mod 10                   chi2    127.0 null    135.0 z -0.49 p_hi 0.6927 p_lo 0.3078 | maxcell 3.34 p 0.1184
+rot baloto ball ~ idx mod 11                   chi2    172.7 null    150.1 z +1.33 p_hi 0.0985 p_lo 0.9020 | maxcell 3.06 p 0.2769
+rot baloto ball ~ idx mod 12                   chi2    176.6 null    165.2 z +0.63 p_hi 0.2524 p_lo 0.7481 | maxcell 2.98 p 0.3838
+   OMNIBUS rot baloto ball: max z over k=2..12 = +1.33 (k=11), p = 0.5612
+rot baloto mains ~ idx mod 2                   chi2     32.2 null     38.0 z -0.70 p_hi 0.7461 p_lo 0.2544 | maxcell 1.90 p 0.1579
+rot baloto mains ~ idx mod 3                   chi2     75.2 null     76.4 z -0.10 p_hi 0.5167 p_lo 0.4838 | maxcell 1.77 p 0.9050
+rot baloto mains ~ idx mod 4                   chi2    110.4 null    114.2 z -0.26 p_hi 0.5792 p_lo 0.4213 | maxcell 2.44 p 0.3628
+rot baloto mains ~ idx mod 5                   chi2    165.9 null    152.0 z +0.85 p_hi 0.1984 p_lo 0.8021 | maxcell 2.70 p 0.2489
+rot baloto mains ~ idx mod 6                   chi2    196.1 null    190.0 z +0.33 p_hi 0.3708 p_lo 0.6297 | maxcell 2.26 p 0.8661
+rot baloto mains ~ idx mod 7                   chi2    230.5 null    228.4 z +0.10 p_hi 0.4453 p_lo 0.5552 | maxcell 3.23 p 0.0950
+rot baloto mains ~ idx mod 8                   chi2    281.9 null    266.4 z +0.70 p_hi 0.2314 p_lo 0.7691 | maxcell 2.84 p 0.3948
+rot baloto mains ~ idx mod 9                   chi2    330.8 null    304.2 z +1.12 p_hi 0.1294 p_lo 0.8711 | maxcell 2.57 p 0.7646
+rot baloto mains ~ idx mod 10                  chi2    369.4 null    342.3 z +1.10 p_hi 0.1404 p_lo 0.8601 | maxcell 3.16 p 0.2304
+rot baloto mains ~ idx mod 11                  chi2    391.4 null    381.1 z +0.39 p_hi 0.3448 p_lo 0.6557 | maxcell 2.60 p 0.8416
+rot baloto mains ~ idx mod 12                  chi2    429.7 null    418.4 z +0.43 p_hi 0.3293 p_lo 0.6712 | maxcell 3.10 p 0.3923
+   OMNIBUS rot baloto mains: max z over k=2..12 = +1.12 (k=9), p = 0.6902
+rot revancha ball ~ idx mod 2                  chi2     18.1 null     14.9 z +0.59 p_hi 0.2489 p_lo 0.7516 | maxcell 1.63 p 0.2694
+rot revancha ball ~ idx mod 3                  chi2     27.2 null     30.0 z -0.36 p_hi 0.6012 p_lo 0.3993 | maxcell 1.66 p 0.8016
+rot revancha ball ~ idx mod 4                  chi2     42.8 null     44.8 z -0.21 p_hi 0.5702 p_lo 0.4303 | maxcell 1.96 p 0.7141
+rot revancha ball ~ idx mod 5                  chi2     65.7 null     59.9 z +0.53 p_hi 0.2794 p_lo 0.7211 | maxcell 3.13 p 0.0245
+rot revancha ball ~ idx mod 6                  chi2     79.9 null     74.9 z +0.40 p_hi 0.3383 p_lo 0.6622 | maxcell 2.04 p 0.8536
+rot revancha ball ~ idx mod 7                  chi2    121.2 null     89.9 z +2.41 p_hi 0.0100 p_lo 0.9905 | maxcell 3.19 p 0.0790
+rot revancha ball ~ idx mod 8                  chi2     91.9 null    104.5 z -0.90 p_hi 0.8096 p_lo 0.1909 | maxcell 2.85 p 0.2394
+rot revancha ball ~ idx mod 9                  chi2     93.4 null    120.2 z -1.76 p_hi 0.9705 p_lo 0.0300 | maxcell 1.77 p 0.9995
+rot revancha ball ~ idx mod 10                 chi2    159.3 null    134.7 z +1.55 p_hi 0.0685 p_lo 0.9320 | maxcell 3.49 p 0.0695
+rot revancha ball ~ idx mod 11                 chi2    164.6 null    150.2 z +0.86 p_hi 0.1964 p_lo 0.8041 | maxcell 2.68 p 0.6502
+rot revancha ball ~ idx mod 12                 chi2    165.0 null    164.9 z +0.00 p_hi 0.4818 p_lo 0.5187 | maxcell 2.48 p 0.8566
+   OMNIBUS rot revancha ball: max z over k=2..12 = +2.41 (k=7), p = 0.1094
+rot revancha mains ~ idx mod 2                 chi2     42.5 null     38.4 z +0.47 p_hi 0.2944 p_lo 0.7061 | maxcell 1.97 p 0.1339
+rot revancha mains ~ idx mod 3                 chi2     81.4 null     76.2 z +0.45 p_hi 0.3073 p_lo 0.6932 | maxcell 1.89 p 0.8051
+rot revancha mains ~ idx mod 4                 chi2     91.5 null    114.8 z -1.58 p_hi 0.9555 p_lo 0.0450 | maxcell 1.99 p 0.9045
+rot revancha mains ~ idx mod 5                 chi2    152.9 null    151.7 z +0.08 p_hi 0.4628 p_lo 0.5377 | maxcell 2.60 p 0.3588
+rot revancha mains ~ idx mod 6                 chi2    214.2 null    190.7 z +1.27 p_hi 0.1089 p_lo 0.8916 | maxcell 3.23 p 0.0555
+rot revancha mains ~ idx mod 7                 chi2    207.0 null    227.7 z -1.02 p_hi 0.8501 p_lo 0.1504 | maxcell 2.46 p 0.7586
+rot revancha mains ~ idx mod 8                 chi2    236.8 null    266.9 z -1.38 p_hi 0.9230 p_lo 0.0775 | maxcell 2.66 p 0.5632
+rot revancha mains ~ idx mod 9                 chi2    272.1 null    304.6 z -1.34 p_hi 0.9145 p_lo 0.0860 | maxcell 2.90 p 0.3873
+rot revancha mains ~ idx mod 10                chi2    353.1 null    342.7 z +0.42 p_hi 0.3338 p_lo 0.6667 | maxcell 2.48 p 0.9095
+rot revancha mains ~ idx mod 11                chi2    345.1 null    379.9 z -1.33 p_hi 0.9080 p_lo 0.0925 | maxcell 3.53 p 0.0905
+rot revancha mains ~ idx mod 12                chi2    424.0 null    418.7 z +0.19 p_hi 0.4063 p_lo 0.5942 | maxcell 3.24 p 0.2554
+   OMNIBUS rot revancha mains: max z over k=2..12 = +1.27 (k=6), p = 0.5897
+== 3. cross-machine, cross-lag
+x B ball t  x R ball t                         chi2    245.1 null    225.2 z +0.94 p_hi 0.1689 p_lo 0.8316 | maxcell 3.52 p 0.1939
+       same ball 40 vs 53.7 (z -1.93)
+x B ball t  x R ball t+1                       chi2    195.0 null    225.0 z -1.42 p_hi 0.9315 p_lo 0.0690 | maxcell 2.88 p 0.6137
+       same ball 48 vs 53.6 (z -0.80)
+x R ball t  x B ball t+1                       chi2    243.6 null    226.0 z +0.84 p_hi 0.1979 p_lo 0.8026 | maxcell 3.26 p 0.3298
+       same ball 49 vs 53.6 (z -0.65)
+x B ball t  x B ball t+1                       chi2    221.1 null    225.2 z -0.20 p_hi 0.5567 p_lo 0.4438 | maxcell 2.92 p 0.5902
+       same ball 56 vs 54.6 (z +0.19)
+x R ball t  x R ball t+1                       chi2    208.6 null    225.1 z -0.79 p_hi 0.7886 p_lo 0.2119 | maxcell 2.74 p 0.7691
+       same ball 52 vs 54.3 (z -0.32)
+x B mains t x R mains t                        chi2   1384.9 null   1447.5 z -1.28 p_hi 0.9011 p_lo 0.0999 | maxcell 2.69 p 0.9920
+       overlap 0.5751 vs 0.5814 (z -0.27)
+x B mains t x R mains t+1                      chi2   1389.8 null   1444.5 z -1.15 p_hi 0.8741 p_lo 0.1269 | maxcell 3.28 p 0.4575
+       overlap 0.6002 vs 0.5814 (z +0.81)
+x R mains t x B mains t+1                      chi2   1352.4 null   1445.2 z -1.99 p_hi 0.9750 p_lo 0.0260 | maxcell 3.08 p 0.7303
+       overlap 0.5140 vs 0.5814 (z -2.90)
+x B mains t x B mains t+1                      chi2   1434.5 null   1448.3 z -0.30 p_hi 0.6154 p_lo 0.3856 | maxcell 2.98 p 0.8492
+       overlap 0.5991 vs 0.5814 (z +0.76)
+x R mains t x R mains t+1                      chi2   1426.5 null   1445.7 z -0.39 p_hi 0.6334 p_lo 0.3676 | maxcell 3.61 p 0.1538
+       overlap 0.5688 vs 0.5814 (z -0.54)
+x B mains t x B mains t+2                      chi2   1489.4 null   1448.0 z +0.86 p_hi 0.1978 p_lo 0.8032 | maxcell 3.12 p 0.6763
+       overlap 0.5193 vs 0.5814 (z -2.67)
+x R mains t x R mains t+2                      chi2   1487.6 null   1444.9 z +0.91 p_hi 0.1758 p_lo 0.8252 | maxcell 3.76 p 0.1049
+       overlap 0.5706 vs 0.5814 (z -0.46)
+x B mains t x B mains t+3                      chi2   1468.3 null   1446.7 z +0.44 p_hi 0.3207 p_lo 0.6803 | maxcell 3.48 p 0.2627
+       overlap 0.5561 vs 0.5814 (z -1.09)
+x R mains t x R mains t+3                      chi2   1414.5 null   1446.7 z -0.66 p_hi 0.7522 p_lo 0.2488 | maxcell 3.26 p 0.4875
+       overlap 0.5829 vs 0.5814 (z +0.07)
+x B ball t  x B mains t                        chi2    506.7 null    570.2 z -1.98 p_hi 0.9785 p_lo 0.0220 | maxcell 2.97 p 0.6982
+x R ball t  x R mains t                        chi2    564.0 null    569.5 z -0.17 p_hi 0.5567 p_lo 0.4438 | maxcell 3.55 p 0.1804
+x B ball t  x R mains t                        chi2    611.5 null    571.7 z +1.25 p_hi 0.1044 p_lo 0.8961 | maxcell 2.91 p 0.7606
+x R ball t  x B mains t                        chi2    555.7 null    570.4 z -0.47 p_hi 0.6742 p_lo 0.3263 | maxcell 3.13 p 0.5462
+x B ball t  x B mains t+1                      chi2    573.0 null    570.3 z +0.09 p_hi 0.4603 p_lo 0.5402 | maxcell 2.97 p 0.6837
+x R ball t  x R mains t+1                      chi2    600.5 null    571.9 z +0.91 p_hi 0.1789 p_lo 0.8216 | maxcell 3.53 p 0.2019
+x B mains t x B ball t+1                       chi2    555.7 null    570.9 z -0.48 p_hi 0.6762 p_lo 0.3243 | maxcell 2.67 p 0.9385
+x R mains t x R ball t+1                       chi2    565.5 null    570.4 z -0.15 p_hi 0.5522 p_lo 0.4483 | maxcell 3.61 p 0.1584
+x B mains t x R ball t+1                       chi2    652.4 null    570.5 z +2.53 p_hi 0.0085 p_lo 0.9920 | maxcell 3.58 p 0.1664
+x R mains t x B ball t+1                       chi2    589.8 null    571.4 z +0.59 p_hi 0.2709 p_lo 0.7296 | maxcell 3.09 p 0.5772
+   baloto: ball number also among its mains 90 vs 99.9 (z -1.05)
+   revancha: ball number also among its mains 100 vs 99.9 (z +0.01)
+== 4. drift
+drift baloto ball trend sum z^2    obs   23.058 null   16.073 z +1.22 p_hi 0.1069 p_lo 0.8936
+drift baloto ball max CUSUM        obs    1.273 null    1.385 z -0.54 p_hi 0.6777 p_lo 0.3228
+drift baloto ball split-half corr  obs   -0.079 null    0.062 z -0.78 p_hi 0.7831 p_lo 0.2174
+drift baloto mains trend sum z^2    obs   40.115 null   42.900 z -0.30 p_hi 0.6017 p_lo 0.3988
+drift baloto mains max CUSUM        obs    1.311 null    1.554 z -1.24 p_hi 0.9135 p_lo 0.0870
+drift baloto mains split-half corr  obs   -0.023 null   -0.099 z +0.69 p_hi 0.2379 p_lo 0.7626
+drift revancha ball trend sum z^2    obs    9.452 null   15.892 z -1.13 p_hi 0.8941 p_lo 0.1064
+drift revancha ball max CUSUM        obs    1.471 null    1.377 z +0.44 p_hi 0.2864 p_lo 0.7141
+drift revancha ball split-half corr  obs   -0.199 null   -0.122 z -0.41 p_hi 0.6447 p_lo 0.3558
+drift revancha mains trend sum z^2    obs   45.473 null   42.913 z +0.27 p_hi 0.3668 p_lo 0.6337
+drift revancha mains max CUSUM        obs    1.574 null    1.556 z +0.09 p_hi 0.4183 p_lo 0.5822
+drift revancha mains split-half corr  obs   -0.079 null   -0.052 z -0.25 p_hi 0.5767 p_lo 0.4238
+   split-half correlation against fair-machine Monte Carlo (pooled counts NOT held fixed):
+   baloto ball: corr -0.079; fair mean +0.013 sd 0.262; P(fair <= obs) 0.3593
+   baloto mains: corr -0.023; fair mean +0.000 sd 0.151; P(fair <= obs) 0.4358
+   revancha ball: corr -0.199; fair mean +0.013 sd 0.262; P(fair <= obs) 0.2154
+   revancha mains: corr -0.079; fair mean +0.000 sd 0.151; P(fair <= obs) 0.2969
+
+STATISTICS COUNTED (one-sided p-values + z-only tests): 304 + 16
+p < 0.01 or |z| > 2.58:
+    (np.float64(-2.896058085314302), 'z', 'overlap R mains t x B mains t+1')
+    (np.float64(-2.6682111713322616), 'z', 'overlap B mains t x B mains t+2')
+    (np.float64(0.00849575212393803), 'p_hi', 'x B mains t x R ball t+1')
+    (np.float64(0.009995002498750625), 'p_hi', 'rot revancha ball ~ idx mod 7')

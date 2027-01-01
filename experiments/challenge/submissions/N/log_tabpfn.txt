@@ -1,0 +1,24 @@
+features built 1.0s {'xb': (21088, 8), 'xm': (56674, 8)}
+  block 400-425 44.1s
+  block 425-450 73.5s
+  block 450-475 96.1s
+  block 475-500 110.2s
+  block 500-525 138.7s
+  block 525-550 159.2s
+  block 550-575 172.6s
+  block 575-600 199.3s
+  block 600-625 230.0s
+  block 625-650 253.1s
+  block 650-675 283.4s
+  block 675-700 313.6s
+  block 700-725 349.7s
+  block 725-750 376.4s
+  block 750-775 404.9s
+  block 775-800 433.4s
+  block 800-825 463.2s
+  block 825-850 489.4s
+  block 850-859 501.3s
+tabpfn-v2/lag8               dev 401-700      pooled   n= 600  top2  70 (exp 75.0, z -0.62)  ball rank 8.512 (8.5, z -0.06)  top5 mains 0.6200 (0.5814, z +1.39)  main rank 21.789 (22, z +0.98)  zsum +1.69  LL ball 2.7755 (ln16 2.7726)  LL main 3.7616 (ln43 3.7612)
+tabpfn-v2/lag8               dev 401-700      baloto   n= 300  top2  33 (exp 37.5, z -0.79)  ball rank 8.527 (8.5, z -0.10)  top5 mains 0.6567 (0.5814, z +1.91)  main rank 21.723 (22, z +0.91)  zsum +1.94  LL ball 2.7771 (ln16 2.7726)  LL main 3.7610 (ln43 3.7612)
+tabpfn-v2/lag8               dev 401-700      revancha n= 300  top2  37 (exp 37.5, z -0.09)  ball rank 8.497 (8.5, z +0.01)  top5 mains 0.5833 (0.5814, z +0.05)  main rank 21.855 (22, z +0.47)  zsum +0.45  LL ball 2.7739 (ln16 2.7726)  LL main 3.7622 (ln43 3.7612)
+shrink (lam: ball LL, main LL) dev: {0.0: (2.7726, 3.7612), 0.02: (2.7726, 3.7612), 0.05: (2.7726, 3.7611), 0.1: (2.7726, 3.7611), 0.25: (2.7727, 3.761), 0.5: (2.7733, 3.7609), 1.0: (2.7755, 3.7616)}

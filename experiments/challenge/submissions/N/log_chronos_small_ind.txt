@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights: 100%|██████████| 143/143 [00:00<00:00, 41559.41it/s]
+  i=400 3.1s
+  i=500 72.9s
+  i=600 166.6s
+  i=700 306.3s
+  i=800 418.8s
+total 485.6s for 459 nights
+chronos-bolt-small/ind       dev 401-700      pooled   n= 600  top2  62 (exp 75.0, z -1.60)  ball rank 8.463 (8.5, z +0.19)  top5 mains 0.5733 (0.5814, z -0.29)  main rank 22.304 (22, z -1.41)  zsum -3.11  LL ball 2.9935 (ln16 2.7726)  LL main 3.8779 (ln43 3.7612)
+chronos-bolt-small/ind       dev 401-700      baloto   n= 300  top2  36 (exp 37.5, z -0.26)  ball rank 8.443 (8.5, z +0.21)  top5 mains 0.5867 (0.5814, z +0.13)  main rank 22.375 (22, z -1.23)  zsum -1.14  LL ball 3.0337 (ln16 2.7726)  LL main 3.8768 (ln43 3.7612)
+chronos-bolt-small/ind       dev 401-700      revancha n= 300  top2  26 (exp 37.5, z -2.01)  ball rank 8.483 (8.5, z +0.06)  top5 mains 0.5600 (0.5814, z -0.54)  main rank 22.233 (22, z -0.77)  zsum -3.25  LL ball 2.9533 (ln16 2.7726)  LL main 3.8790 (ln43 3.7612)
+shrink (lam: ball LL, main LL) dev: {0.0: (2.7726, 3.7612), 0.02: (2.7733, 3.7615), 0.05: (2.7747, 3.7621), 0.1: (2.7779, 3.7634), 0.25: (2.7929, 3.77), 0.5: (2.8345, 3.7902), 1.0: (2.9935, 3.8779)}

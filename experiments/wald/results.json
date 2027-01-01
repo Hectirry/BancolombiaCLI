@@ -1,0 +1,242 @@
+{
+ "data": "real",
+ "baloto": {
+  "draws": 1085,
+  "from": "2017-04-22",
+  "to": "2026-12-30"
+ },
+ "revancha": {
+  "draws": 1030,
+  "from": "2017-11-01",
+  "to": "2026-12-30"
+ },
+ "sims": 20000,
+ "seed": 1943,
+ "neverDrawn": [
+  {
+   "machine": "baloto",
+   "size": 2,
+   "total": 903,
+   "neverDrawn": 0,
+   "fairExact": 0.005108713575125605,
+   "fairMean": 0.0052,
+   "fairSd": 0.07192329247192343,
+   "shareAsManyOrMore": 1,
+   "shareAsFewOrFewer": 0.9948002599870006
+  },
+  {
+   "machine": "baloto",
+   "size": 3,
+   "total": 12341,
+   "neverDrawn": 5069,
+   "fairExact": 5121.193130952375,
+   "fairMean": 5121.10145,
+   "fairSd": 36.86829203933248,
+   "shareAsManyOrMore": 0.9250037498125093,
+   "shareAsFewOrFewer": 0.08004599770011499
+  },
+  {
+   "machine": "baloto",
+   "size": 4,
+   "total": 123410,
+   "neverDrawn": 118109,
+   "fairExact": 118102.40586385854,
+   "fairMean": 118102.3658,
+   "fairSd": 11.160469988311009,
+   "shareAsManyOrMore": 0.28693565321733916,
+   "shareAsFewOrFewer": 0.744362781860907
+  },
+  {
+   "machine": "revancha",
+   "size": 2,
+   "total": 903,
+   "neverDrawn": 0,
+   "fairExact": 0.0094255691209634,
+   "fairMean": 0.0101,
+   "fairSd": 0.09998994949495559,
+   "shareAsManyOrMore": 1,
+   "shareAsFewOrFewer": 0.9899005049747512
+  },
+  {
+   "machine": "revancha",
+   "size": 3,
+   "total": 12341,
+   "neverDrawn": 5366,
+   "fairExact": 5354.68780424005,
+   "fairMean": 5354.69205,
+   "fairSd": 36.90208282465247,
+   "shareAsManyOrMore": 0.3851307434628269,
+   "shareAsFewOrFewer": 0.6264186790660466
+  },
+  {
+   "machine": "revancha",
+   "size": 4,
+   "total": 123410,
+   "neverDrawn": 118381,
+   "fairExact": 118365.877496553,
+   "fairMean": 118365.8158,
+   "fairSd": 10.47727399469936,
+   "shareAsManyOrMore": 0.08334583270836458,
+   "shareAsFewOrFewer": 0.9285035748212589
+  },
+  {
+   "machine": "both",
+   "size": 2,
+   "total": 903,
+   "neverDrawn": 0,
+   "fairExact": 5.332506414346671e-8,
+   "fairMean": 0,
+   "fairSd": 0,
+   "shareAsManyOrMore": 1,
+   "shareAsFewOrFewer": 1
+  },
+  {
+   "machine": "both",
+   "size": 3,
+   "total": 12341,
+   "neverDrawn": 2188,
+   "fairExact": 2222.055781660207,
+   "fairMean": 2222.04845,
+   "fairSd": 36.398379120470416,
+   "shareAsManyOrMore": 0.8295585220738964,
+   "shareAsFewOrFewer": 0.17879106044697765
+  },
+  {
+   "machine": "both",
+   "size": 4,
+   "total": 123410,
+   "neverDrawn": 113316,
+   "fairExact": 113275.22003508356,
+   "fairMean": 113275.0342,
+   "fairSd": 20.907078475004713,
+   "shareAsManyOrMore": 0.027298635068246587,
+   "shareAsFewOrFewer": 0.975751212439378
+  }
+ ],
+ "quintets": {
+  "different": 2113,
+  "repeated": 2,
+  "repeatedExpected": 2.3224180810681094
+ },
+ "board": {
+  "baloto": {
+   "pearson": 518.1392689950219,
+   "emptyCells": 0,
+   "shuffledMean": 570.1367454165616,
+   "shuffledSd": 31.834672314246987,
+   "shuffledEmptyCells": 0.19795,
+   "p": 0.9534023298835058
+  },
+  "revancha": {
+   "pearson": 570.7471643624621,
+   "emptyCells": 1,
+   "shuffledMean": 570.7377548978666,
+   "shuffledSd": 31.793755772751137,
+   "shuffledEmptyCells": 0.3832,
+   "p": 0.4898755062246888
+  }
+ },
+ "walkForward": {
+  "nights": 630,
+  "first": "2021-10-06",
+  "last": "2026-12-30",
+  "rules": [
+   {
+    "rule": "never-hit",
+    "draws": 1260,
+    "matchesPerDraw": 0.5888888888888889,
+    "matchesZ": 0.39013220762648726,
+    "threeOrMore": 9,
+    "threeOrMoreExpected": 9.451983070814608,
+    "bestMatch": 3,
+    "ballHits": 82,
+    "ballExpected": 78.75,
+    "ballZ": 0.37824434307572014,
+    "nightsTicketChanged": 37,
+    "meanTripleDrawsInTicket": 1.3682539682539683,
+    "nightsWithNoTripleEverDrawn": 133,
+    "ticketForNextNight": {
+     "main": [
+      3,
+      15,
+      17,
+      34,
+      41
+     ],
+     "ball": 6
+    },
+    "tripleDrawsInNextTicket": 4
+   },
+   {
+    "rule": "most-hit",
+    "draws": 1260,
+    "matchesPerDraw": 0.5769841269841269,
+    "matchesZ": -0.22965910744514803,
+    "threeOrMore": 7,
+    "threeOrMoreExpected": 9.451983070814608,
+    "bestMatch": 3,
+    "ballHits": 68,
+    "ballExpected": 78.75,
+    "ballZ": -1.2511159040196895,
+    "nightsTicketChanged": 42,
+    "meanTripleDrawsInTicket": 35.042857142857144,
+    "nightsWithNoTripleEverDrawn": 0,
+    "ticketForNextNight": {
+     "main": [
+      2,
+      6,
+      14,
+      28,
+      34
+     ],
+     "ball": 12
+    },
+    "tripleDrawsInNextTicket": 41
+   },
+   {
+    "rule": "least-hit-exact",
+    "draws": 1260,
+    "matchesPerDraw": 0.6222222222222222,
+    "matchesZ": 2.125547889827066,
+    "threeOrMore": 8,
+    "threeOrMoreExpected": 9.451983070814608,
+    "bestMatch": 3,
+    "ballHits": 79,
+    "ballExpected": 78.75,
+    "ballZ": 0.029095718698132315,
+    "nightsTicketChanged": 27,
+    "meanTripleDrawsInTicket": 0.13333333333333333,
+    "nightsWithNoTripleEverDrawn": 546,
+    "ticketForNextNight": {
+     "main": [
+      12,
+      18,
+      23,
+      24,
+      30
+     ],
+     "ball": 15
+    },
+    "tripleDrawsInNextTicket": 1
+   }
+  ]
+ },
+ "fleet": [
+  {
+   "players": 1,
+   "bestNights": 36
+  },
+  {
+   "players": 1000,
+   "bestNights": 54
+  },
+  {
+   "players": 100000,
+   "bestNights": 61
+  },
+  {
+   "players": 1000000,
+   "bestNights": 64
+  }
+ ]
+}

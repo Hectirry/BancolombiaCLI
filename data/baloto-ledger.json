@@ -1,0 +1,1161 @@
+{
+  "entries": [
+    {
+      "recordedAt": "restored:2026-09-09",
+      "targetDate": "2026-09-09",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            11,
+            20,
+            26,
+            33,
+            38
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            4,
+            17,
+            25,
+            32,
+            40
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            8,
+            15,
+            23,
+            30,
+            41
+          ],
+          "super": 7
+        }
+      ],
+      "note": "restored 2026-10-19 from the 2026-10-18 score table after a container reset; original recordedAt lost; this entry was itself a transcript backfill, not machine-stamped before its draw",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "restored:2026-09-12",
+      "targetDate": "2026-09-12",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            12,
+            21,
+            32,
+            33,
+            39
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            10,
+            20,
+            32,
+            37,
+            38
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            10,
+            23,
+            33,
+            35,
+            37
+          ],
+          "super": 7
+        }
+      ],
+      "note": "restored 2026-10-19 from the 2026-10-18 score table after a container reset; original recordedAt lost; this entry was itself a transcript backfill, not machine-stamped before its draw",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "restored:2026-09-19",
+      "targetDate": "2026-09-19",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            11,
+            21,
+            34,
+            37,
+            41
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            12,
+            29,
+            32,
+            34,
+            36
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            10,
+            26,
+            32,
+            36,
+            40
+          ],
+          "super": 7
+        }
+      ],
+      "note": "restored 2026-10-19 from the 2026-10-18 score table after a container reset; original recordedAt lost; this entry was itself a transcript backfill, not machine-stamped before its draw",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "restored:2026-10-03",
+      "targetDate": "2026-10-03",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            10,
+            20,
+            36,
+            37,
+            40
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            12,
+            21,
+            34,
+            35,
+            39
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            11,
+            25,
+            32,
+            33,
+            42
+          ],
+          "super": 7
+        }
+      ],
+      "note": "restored 2026-10-19 from the 2026-10-18 score table after a container reset; original recordedAt lost; this entry was itself a transcript backfill, not machine-stamped before its draw",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "restored:2026-10-05",
+      "targetDate": "2026-10-05",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            11,
+            25,
+            32,
+            33,
+            35
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            10,
+            20,
+            36,
+            38,
+            40
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            12,
+            22,
+            34,
+            37,
+            39
+          ],
+          "super": 7
+        }
+      ],
+      "note": "restored 2026-10-19 from the 2026-10-18 score table after a container reset; original recordedAt lost",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "restored:2026-10-07",
+      "targetDate": "2026-10-07",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            9,
+            16,
+            19,
+            23,
+            39
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            20,
+            29,
+            32,
+            33,
+            41
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            8,
+            10,
+            26,
+            34,
+            43
+          ],
+          "super": 7
+        }
+      ],
+      "note": "restored 2026-10-19 from the 2026-10-18 score table after a container reset; original recordedAt lost",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "restored:2026-10-10",
+      "targetDate": "2026-10-10",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            2,
+            5,
+            11,
+            20,
+            21
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            8,
+            23,
+            26,
+            32,
+            40
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            1,
+            10,
+            30,
+            31,
+            33
+          ],
+          "super": 7
+        }
+      ],
+      "note": "restored 2026-10-19 from the 2026-10-18 score table after a container reset; original recordedAt lost",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "restored:2026-10-12",
+      "targetDate": "2026-10-12",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            5,
+            17,
+            31,
+            33,
+            39
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            7,
+            9,
+            38,
+            42,
+            43
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            2,
+            4,
+            12,
+            23,
+            37
+          ],
+          "super": 7
+        }
+      ],
+      "note": "restored 2026-10-19 from the 2026-10-18 score table after a container reset; original recordedAt lost",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-10-13T06:34:15.471Z",
+      "targetDate": "2026-10-14",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            2,
+            6,
+            17,
+            21,
+            43
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            9,
+            10,
+            16,
+            24,
+            31
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            5,
+            11,
+            13,
+            18,
+            27
+          ],
+          "super": 7
+        }
+      ],
+      "note": "seed 1014, mains by structure only (optimal)",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-10-17T18:37:41.059Z",
+      "targetDate": "2026-10-17",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            7,
+            11,
+            25,
+            27,
+            38
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            3,
+            20,
+            29,
+            32,
+            42
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            5,
+            6,
+            13,
+            18,
+            26
+          ],
+          "super": 7
+        }
+      ],
+      "note": "seed 1017, mains by structure only (optimal)",
+      "revancha": false,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-10-17T21:55:10.451Z",
+      "targetDate": "2026-10-17",
+      "game": "baloto",
+      "model": "ml/logistic",
+      "tickets": [
+        {
+          "main": [
+            5,
+            6,
+            34,
+            38,
+            40
+          ],
+          "super": 3
+        },
+        {
+          "main": [
+            2,
+            7,
+            21,
+            23,
+            43
+          ],
+          "super": 10
+        },
+        {
+          "main": [
+            1,
+            19,
+            35,
+            36,
+            37
+          ],
+          "super": 12
+        }
+      ],
+      "revancha": false,
+      "cost": 18000,
+      "note": "IRLS logistic on lag features; top-3 Súper, top-15 mains split across 3 disjoint tickets"
+    },
+    {
+      "recordedAt": "2026-10-25T01:16:05.798Z",
+      "targetDate": "2026-10-24",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            8,
+            11,
+            36,
+            41,
+            42
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            1,
+            19,
+            21,
+            26,
+            33
+          ],
+          "super": 13
+        }
+      ],
+      "note": "seed 1024, mains by structure only (optimal)",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-11-07T02:04:59.152Z",
+      "targetDate": "2026-11-07",
+      "game": "baloto",
+      "model": "super/posterior",
+      "tickets": [
+        {
+          "main": [
+            8,
+            11,
+            17,
+            21,
+            22
+          ],
+          "super": 11
+        },
+        {
+          "main": [
+            9,
+            13,
+            14,
+            19,
+            28
+          ],
+          "super": 13
+        }
+      ],
+      "note": "seed 1107, mains by structure only (optimal)",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-11-17T01:37:04.031Z",
+      "targetDate": "2026-11-16",
+      "game": "baloto",
+      "model": "super/cold-on-request",
+      "tickets": [
+        {
+          "main": [
+            10,
+            25,
+            32,
+            33,
+            36
+          ],
+          "super": 8
+        },
+        {
+          "main": [
+            9,
+            13,
+            24,
+            34,
+            42
+          ],
+          "super": 1
+        }
+      ],
+      "note": "owner asked for two combinations 'with what was learned'; balls unchanged (lowest posterior, 8 and 1: nothing learned favours another pair); mains re-drawn disjoint with a typical amplitude (24–35), the owner's preference, which changes no probability (experiments/amplitude). Replaces the entry recorded 2026-11-16T07:48Z for the same draw (22 24 26 32 37 + 8, 01 03 29 39 42 + 1; kept in git history).",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-11-21T03:26:12.214Z",
+      "targetDate": "2026-11-21",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            16,
+            26,
+            27,
+            41,
+            42
+          ],
+          "super": 3
+        },
+        {
+          "main": [
+            3,
+            19,
+            24,
+            32,
+            38
+          ],
+          "super": 6
+        }
+      ],
+      "note": "seed 1134, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; second proposal for this night: on 2026-11-20 22:00 COT the owner asked for different combinations and for algorithms that learn from the misses; replaces the super/posterior entry recorded 2026-11-21T02:56Z (11 18 31 37 41 + 11, 04 20 22 27 33 + 13); seed is the next after 1126, counting up from the date seed 1121, whose two tickets both have a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-01T15:30:25.889Z",
+      "targetDate": "2026-12-02",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            4,
+            9,
+            18,
+            31,
+            36
+          ],
+          "super": 1
+        }
+      ],
+      "note": "seed 1202, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked for one combination ('dame una combinación', 2026-12-01); recorded with Revancha, as every entry since 2026-10-24; seed is the first from the date seed 1202 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-07T02:18:30.040Z",
+      "targetDate": "2026-12-07",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            8,
+            9,
+            31,
+            32,
+            41
+          ],
+          "super": 10
+        }
+      ],
+      "note": "seed 1207, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked which combination to use for the 2026-12-07 draw ('que combinación uso para mañana', 2026-12-06 21:17 COT); one ticket, recorded with Revancha as he played it on 2026-12-02; seed is the first from the date seed 1207 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-09T01:05:50.259Z",
+      "targetDate": "2026-12-09",
+      "game": "baloto",
+      "model": "sim/owner-pick",
+      "tickets": [
+        {
+          "main": [
+            5,
+            8,
+            24,
+            27,
+            36
+          ],
+          "super": 15
+        },
+        {
+          "main": [
+            14,
+            17,
+            24,
+            30,
+            34
+          ],
+          "super": 13
+        }
+      ],
+      "note": "the owner's own pick: draws 777 and 536 of the 1 000 simulated draws in experiments/balotera/results/sorteos-1000-2026-12-08.txt (sha256 743b3da7…a6ee47, committed in 1f6d305 at 2026-12-09T00:59Z, before he named the numbers at 01:04Z); not a recommendation of the model; recorded with Revancha, as he played on 2026-12-02",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-13T14:24:35.578Z",
+      "targetDate": "2026-12-14",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            1,
+            8,
+            12,
+            22,
+            30
+          ],
+          "super": 10
+        }
+      ],
+      "note": "seed 1214, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked to run the routine ('Corre la rutina', 2026-12-13 09:23 COT): history updated, ledger scored, one ticket with Revancha as on 2026-12-02 and 2026-12-07; seed is the first from the date seed 1214 whose ticket has a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-14T03:00:08.600Z",
+      "targetDate": "2026-12-14",
+      "game": "baloto",
+      "model": "judgment/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            14,
+            27,
+            33,
+            36,
+            42
+          ],
+          "super": 13
+        }
+      ],
+      "note": "second judgment ticket for this night: the owner asked for a new prediction 'by your own rules and criteria, with maximum reasoning to hit' (2026-12-13 21:49 COT). Replaces 04 05 08 25 32 + 10, recorded 2026-12-14T02:03Z for the same draw (kept in git history): its ball is the one the super/tracker ticket for this night already carries, and two tickets on one ball hit at 1/16, not 2/16. Built by experiments/judgment/ticket.ts. Coverage first, the one step that is not a tie-break: a Súper Balota and five numbers that neither ticket on record carries, so next to either of them the night is 23.44 % for $18.000 instead of 12.11 %. Ball 13: the highest change-point probability summed over both draws among the balls left (13.59 % against 12.50 %), and the most drawn over both machines (142 in 2 008). Mains: the five most drawn over both machines among the numbers left, amplitude 28. The order itself is not a prediction: replayed walk-forward on 604 nights its first ball hit on 57 against 73.1 expected and its second on 76",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-21T02:09:23.843Z",
+      "targetDate": "2026-12-21",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            15,
+            23,
+            41,
+            42,
+            43
+          ],
+          "super": 14
+        },
+        {
+          "main": [
+            10,
+            16,
+            29,
+            33,
+            35
+          ],
+          "super": 1
+        }
+      ],
+      "note": "seed 1221, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; seed 1221, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; owner asked for today's combinations ('Dame las combinaciones para hoy', 2026-12-20 21:08 COT, a Sunday without a draw, so the next draw 2026-12-21); two tickets with Revancha, his usual $18.000 play; seed is the first from the date seed 1221 whose two tickets both have a typical amplitude (24–35), the owner's stated preference, which changes no probability (experiments/amplitude)",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-21T02:29:32.234Z",
+      "targetDate": "2026-12-21",
+      "game": "baloto",
+      "model": "judgment/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            4,
+            5,
+            8,
+            25,
+            32
+          ],
+          "super": 10
+        }
+      ],
+      "note": "the owner asked for a combination by my own rules and criteria ('Dame una combinación con tus propias reglas y criterios', 2026-12-20 21:29 COT). Built by experiments/judgment/ticket.ts. Coverage first, the one step that is not a tie-break: ball 10 and five numbers that neither super/tracker ticket on record for this night (15 23 41 42 43 + 14, 10 16 29 33 35 + 01) carries, so the night is 33.98 % for the Súper Balota with all three tickets and Revancha ($27.000) against 23.44 % with the two. Ball 10: the highest change-point probability summed over both draws (14.74 % against 12.50 %). Mains: the five most drawn over both machines, amplitude 28. The same ticket the script gave first for 2026-12-14, because the evidence moves slowly; that night it was replaced only because the routine ticket already carried ball 10. The order itself is not a prediction: replayed walk-forward on 604 nights its first ball hit on 57 against 73.1 expected",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-24T11:47:53.158Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "judgment/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            4,
+            5,
+            8,
+            25,
+            32
+          ],
+          "super": 10
+        }
+      ],
+      "note": "the owner asked for a combination by my own criteria ('Ahora dame una combinación para hoy con tus criterios', 2026-12-24 06:47 COT, a Thursday without a draw, so the next draw 2026-12-26). Built by experiments/judgment/ticket.ts. Nothing else is on record for this night, so the coverage step leaves every ball and number free. Ball 10: the highest change-point probability summed over both draws (14.09 % against 12.50 %). Mains: the five most drawn over both machines, amplitude 28. The same ticket as for 2026-12-21 (no match on either draw that night): two more nights do not move the order. The order itself is not a prediction: replayed walk-forward on 609 nights its first ball hit on 57 against 73.7 expected (z -2.08)",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-24T11:56:17.765Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "agents/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            2,
+            16,
+            23,
+            29,
+            37
+          ],
+          "super": 6
+        },
+        {
+          "main": [
+            15,
+            22,
+            27,
+            33,
+            42
+          ],
+          "super": 14
+        },
+        {
+          "main": [
+            1,
+            18,
+            21,
+            34,
+            36
+          ],
+          "super": 7
+        }
+      ],
+      "note": "the owner asked for agents to give him a combination by their own criteria ('Despliega agentes para que me den un combinación con sus criterios 3', 2026-12-24 06:51 COT): three agents, one ticket each, built in order, each excluding every ball and number of the three tickets already on record for this night (04 05 08 25 32 + 10, 03 12 14 19 31 + 03, 06 09 13 17 39 + 01) and of the agents before it; amplitude 24–35. Scripts in experiments/agents/. (1) Recent form: fast (half-life 8 nights) minus slow (40) exponential average of appearances over both machines; replay on 609 nights: ball 62 hits against 76.1 (z -1.67), mains 0.5920 a draw against 0.5814 (z +0.54). (2) Return hazard at the current absence, both machines summed: ball 83 against 76.1 (z +0.81), mains 0.5731 (z -0.43). (3) Typical layout and the five numbers that came out together most often, ball under which they matched best: its first ticket 07 16 18 26 37 + 11 shared 16 and 37 with agent 1 and was rebuilt with those excluded; replay ball 67 against 76.1 (z -1.08), mains 0.5632 (z -0.93). All inside noise: an order among equals, not a prediction. Coverage is the real part: six tickets on the night with six balls and thirty numbers, none shared",
+      "revancha": true,
+      "cost": 27000
+    },
+    {
+      "recordedAt": "2026-12-27T00:53:55.066Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "super/tracker",
+      "tickets": [
+        {
+          "main": [
+            11,
+            12,
+            31,
+            41,
+            43
+          ],
+          "super": 3
+        },
+        {
+          "main": [
+            10,
+            13,
+            26,
+            35,
+            40
+          ],
+          "super": 1
+        }
+      ],
+      "note": "seed 11346, mains by structure only (optimal); balls ordered by \"meta: tracking the best rule (fixed share)\", an order among equally likely balls, not a prediction; second proposal for this night: the owner asked again on the evening of the draw ('Dame las combinaciones para esta noche con todo lo aprendido', 2026-12-26 19:50 COT), after the research campaign of 2026-12-25 and the merge of the 2017 nights; replaces the pair of seed 1227 (03 12 14 19 31 + 03, 06 09 13 17 39 + 01). Same balls as that pair: no draw has been held since, and the merged history gives the tracker the same order. What was learned changes no number: nothing cleared a threshold, so only coverage is applied. Seed 11346 is the first from 1228 whose two tickets have a typical amplitude (24-35) and share no number with the four other tickets on record for the night (04 05 08 25 32 + 10; 02 16 23 29 37 + 06; 15 22 27 33 42 + 14; 01 18 21 34 36 + 07) - rule 5 read across entries; the plain next typical seed, 1242, shares five numbers with them. Two tickets with Revancha, his usual $18.000 play, 23.44 %; the six tickets on record 60.94 %.",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T00:59:14.239Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "random/os-entropy",
+      "tickets": [
+        {
+          "main": [
+            3,
+            18,
+            20,
+            37,
+            43
+          ],
+          "super": 5
+        },
+        {
+          "main": [
+            4,
+            9,
+            22,
+            27,
+            38
+          ],
+          "super": 13
+        }
+      ],
+      "note": "the owner asked whether the thing to look for is a random combination, not one that tries to point at the winners or the most likely ('Y si lo que debería buscar es una combinación aleatorea no tratando de orientar sobre las gaandorass o las más probable', 2026-12-26 19:57 COT). Yes: that is what every measurement says. One run of experiments/random/ticket.ts, taken as it came: numbers and balls from operating-system entropy; the only conditions are coverage - two balls drawn without replacement among the ten that no ticket on record for this night carries (3, 1, 10, 6, 14, 7 are taken), and no number shared between the two tickets. Nothing else was looked at, and no draw was discarded. Two tickets with Revancha, 23.44 %, the same as any other pair with distinct balls. An alternative to the super/tracker pair of this night, handed in the same message; which of them he plays is not known.",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T02:20:47.707Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "cold/least-drawn",
+      "tickets": [
+        {
+          "main": [
+            6,
+            11,
+            17,
+            31,
+            38
+          ],
+          "super": 15
+        },
+        {
+          "main": [
+            13,
+            21,
+            23,
+            24,
+            41
+          ],
+          "super": 2
+        }
+      ],
+      "note": "the owner asked for other strategies that players use to hit, 'like the random one or the least likely combinations' ('Por eso quiero tener otras estrategias que estén usando para acertar como la del caos aleatorea o las combinaciones menos probables', 2026-12-26 21:15 COT). Built by experiments/strategies/ticket.ts frias: the least drawn over both machines. Balls 15 and 2 are the least drawn that no ticket on record for this night carries (6, 5 and 1 come before them and are taken) - that coverage is the only real part; numbers are the five least drawn with a typical amplitude (24-35), then the next five sharing none. An order among equals: replayed walk-forward on 627 nights the pair of balls hit on 136 nights against 147.0 (z -1.03) and the numbers matched 0.5909 and 0.6116 a draw against 0.5814 (z +0.49, +1.57). An alternative to the other pairs of this night, 23.44 % like any pair with distinct balls; which he plays is not known.",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T02:20:56.554Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "overdue/longest-absent",
+      "tickets": [
+        {
+          "main": [
+            7,
+            9,
+            32,
+            36,
+            41
+          ],
+          "super": 16
+        },
+        {
+          "main": [
+            11,
+            17,
+            24,
+            38,
+            43
+          ],
+          "super": 8
+        }
+      ],
+      "note": "second of the strategies the owner asked for ('otras estrategias que estén usando para acertar', 2026-12-26 21:15 COT), handed in the same message as cold/least-drawn. Built by experiments/strategies/ticket.ts atrasadas: absent for the most nights from both draws. Balls 16 and 8 are the most overdue that no ticket on record for this night carries (2, 5, 7, 1, 15 and 10 are taken) - that coverage is the only real part; numbers are the five most overdue with a typical amplitude (24-35), then the next five sharing none. An order among equals: replayed walk-forward on 627 nights the pair of balls hit on 153 nights against 147.0 (z +0.57) and the numbers matched 0.5702 and 0.6061 a draw against 0.5814 (z -0.58, +1.28). An alternative to the other pairs of this night, 23.44 % like any pair with distinct balls; which he plays is not known.",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T02:25:09.301Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "recent/just-drawn",
+      "tickets": [
+        {
+          "main": [
+            2,
+            16,
+            18,
+            19,
+            28
+          ],
+          "super": 12
+        },
+        {
+          "main": [
+            6,
+            20,
+            29,
+            37,
+            40
+          ],
+          "super": 11
+        }
+      ],
+      "note": "the owner asked to look for more strategies of the opposite kind ('Investiga si hay más estrategias así opuestas', 2026-12-26 21:20 COT). Built by experiments/strategies/ticket.ts recientes: what came out most recently in either draw - the opposite of the overdue, and of what players do (they stay away from numbers that have just won). Balls 12 and 11 are the most recent that no ticket on record for this night carries (3, 13 and 6 come before and are taken) - that coverage is the only real part; numbers are the five most recent with a typical amplitude (24-35), then the next five sharing none. An order among equals: replayed walk-forward on 627 nights the pair of balls hit on 145 nights against 147.0 (z -0.18) and the numbers matched 0.5774 and 0.6021 a draw against 0.5814 (z -0.21, +1.07). An alternative to the other pairs of this night, 23.44 % like any pair with distinct balls; which he plays is not known.",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T02:25:19.137Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "runs/three-consecutive",
+      "tickets": [
+        {
+          "main": [
+            9,
+            18,
+            32,
+            33,
+            34
+          ],
+          "super": 9
+        },
+        {
+          "main": [
+            23,
+            29,
+            40,
+            41,
+            42
+          ],
+          "super": 4
+        }
+      ],
+      "note": "second of the opposite strategies found for the owner ('Investiga si hay más estrategias así opuestas', 2026-12-26 21:20 COT), handed in the same message as recent/just-drawn. Built by experiments/strategies/ticket.ts seguidas: the shape players avoid - three or more consecutive numbers - with the rest of the ticket and the ball at random (operating-system entropy), one run taken as it came. Balls 9 and 4 were the last two that no ticket on record for this night carried, so the sixteen balls are now all on record. Not an order, a shape: every quintet is as likely as every other. Replayed on 627 nights with a seeded generator the pair of balls hit on 139 nights against 147.0 (z -0.75) and the numbers matched 0.6021 and 0.5965 a draw against 0.5814 (z +1.07, +0.78). An alternative to the other pairs of this night, 23.44 % like any pair with distinct balls; which he plays is not known.",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-27T02:33:05.218Z",
+      "targetDate": "2026-12-26",
+      "game": "baloto",
+      "model": "sim/random-pick",
+      "tickets": [
+        {
+          "main": [
+            3,
+            6,
+            7,
+            23,
+            32
+          ],
+          "super": 16
+        }
+      ],
+      "note": "the owner asked for 100 simulations, one chosen at random, with evidence ('Haz 100 simulaciones y elige 1 aleatoriamente dame evidencia', 2026-12-26 21:28 COT). The 100 draws of the simulated air machine (experiments/balotera/results/sorteos-100-2026-12-26.txt, base seed 4147316662 from operating-system entropy, sha256 5dc02848ed2b87724c25d8eae60e3079d12eb8d04ab8484e16d3a31a80f37c96) were committed and pushed at 02:29:53 UTC (7fba5dd) together with the rule: (randomness of drand round 6763591, as an integer) mod 100, plus 1. That round was published at 02:32:30 UTC: 77d2d2e6...9d7972be, mod 100 = 26, so draw 27, handed exactly as it stands. It is a way of choosing among equally likely tickets, not a recommendation of the model. Its ball, 16, is the ball of the overdue ticket 07 09 32 36 41 + 16 on record for this night: all sixteen balls were already on record, so a repeat could not be avoided; next to that ticket it adds no Súper Balota coverage. One ticket with Revancha, 12.11 %.",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-28T00:40:31.204Z",
+      "targetDate": "2026-12-28",
+      "game": "baloto",
+      "model": "random/os-entropy",
+      "tickets": [
+        {
+          "main": [
+            2,
+            13,
+            33,
+            39,
+            41
+          ],
+          "super": 14
+        }
+      ],
+      "note": "the owner asked for a totally random combination ('Dame una combinación aleatoria totalmente', 2026-12-27 19:39 COT, a Sunday, so the next draw 2026-12-28). One run of experiments/random/ticket.ts 1, taken as it came: five numbers and the ball from operating-system entropy. Nothing was on record for this night, so no ball was excluded and nothing at all was looked at. Exactly as likely as any other ticket: 6.25 % for the Súper Balota in one draw, 12.11 % with Revancha.",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-28T05:27:05.896Z",
+      "targetDate": "2026-12-28",
+      "game": "baloto",
+      "model": "terminal/automatic",
+      "tickets": [
+        {
+          "main": [
+            5,
+            7,
+            25,
+            37,
+            38
+          ],
+          "super": 5
+        }
+      ],
+      "note": "the automatic ticket the owner bought at baloto.com on 2026-12-27 19:43 COT together with the random/os-entropy ticket of this night (02 13 33 39 41 + 14), read from the purchase confirmation the owner asked to have checked. The operator's own quick pick, not a recommendation. Different ball and no shared number: the two together are 23.44 % for the Súper Balota with Revancha.",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2026-12-31T01:37:28.888Z",
+      "targetDate": "2026-12-30",
+      "game": "baloto",
+      "model": "council/five-models",
+      "tickets": [
+        {
+          "main": [
+            4,
+            12,
+            19,
+            27,
+            35
+          ],
+          "super": 4
+        },
+        {
+          "main": [
+            14,
+            17,
+            18,
+            28,
+            39
+          ],
+          "super": 8
+        }
+      ],
+      "note": "the owner asked for tonight's numbers 'using all your potential to do this in a different way' (2026-12-30). The five frozen models of the blind challenge vote together, equal weights, both draws (experiments/council/council.py; rule committed as b9643e1 before its replay). Replay on 152 nights the models never saw: 41 nights with the ball against 35.6 (z +1.03), numbers 0.5888 and 0.5789 a draw against 0.5814. Inside noise: an order among equals. Different balls and no shared number: 23.44 % with Revancha.",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2026-12-31T09:24:06.389Z",
+      "targetDate": "2027-01-02",
+      "game": "baloto",
+      "model": "naive/fresh-agent",
+      "tickets": [
+        {
+          "main": [
+            33,
+            35,
+            36,
+            39,
+            42
+          ],
+          "super": 13
+        },
+        {
+          "main": [
+            32,
+            37,
+            38,
+            40,
+            43
+          ],
+          "super": 14
+        }
+      ],
+      "note": "the fresh agent's tickets (experiments/naive/), handed to the owner on 2026-12-30 23:50 COT for 2027-01-02; recorded once the 2026-12-30 draw was in the dataset. Its own method: coverage, numbers above 31 by a hash. Replay on 629 nights: 149 nights with the ball against 147.4 (z +0.15).",
+      "revancha": true,
+      "cost": 18000
+    },
+    {
+      "recordedAt": "2027-01-01T00:46:03.717Z",
+      "targetDate": "2027-01-02",
+      "game": "baloto",
+      "model": "wald/least-hit",
+      "tickets": [
+        {
+          "main": [
+            12,
+            18,
+            23,
+            24,
+            30
+          ],
+          "super": 15
+        }
+      ],
+      "note": "the owner asked for the ticket made of combinations that never came out (experiments/wald/, rule least-hit-exact): no quintet is left whose ten triples were never drawn; leaving out the ten numbers and the balls 13 and 14 on record for the night, this is the only one with a single triple drawn once (18 23 30, Revancha 2024-03-30). Ball: the one that came out least next to these numbers. Replay on 630 nights: 0.6222 matches a draw (z +2.13 against 2.64 for six cells; 2 of 40 fair machines show as much), ball 79 against 78.8. An order among equals.",
+      "revancha": true,
+      "cost": 9000
+    },
+    {
+      "recordedAt": "2027-01-01T03:34:22.380Z",
+      "targetDate": "2027-01-02",
+      "game": "baloto",
+      "model": "judgment/own-criteria",
+      "tickets": [
+        {
+          "main": [
+            4,
+            5,
+            8,
+            25,
+            28
+          ],
+          "super": 3
+        }
+      ],
+      "note": "Owner asked for the selection of an expert player who wants luck on his side; built by experiments/judgment/ticket.ts against the naive and wald tickets on record (balls 13 14 15 excluded, no number shared). Ball and numbers are an order among equals.",
+      "revancha": true,
+      "cost": 9000
+    }
+  ]
+}

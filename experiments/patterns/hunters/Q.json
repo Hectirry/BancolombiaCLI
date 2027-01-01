@@ -1,0 +1,89 @@
+{
+ "hunter": "experiments/patterns/hunters/Q.py",
+ "hiddenDraws": 600,
+ "from": "2024-12-04",
+ "to": "2026-12-30",
+ "sims": 5000,
+ "claims": [
+  {
+   "name": "sb11-baloto",
+   "what": "Super Balota 11 comes out more often than 1 in 16 on the baloto machine.",
+   "direction": "+",
+   "hunterProbabilityReal": 0.08,
+   "hidden": 0.04666666666666667,
+   "fair": 0.06282333333333333,
+   "sd": 0.013914976344452283,
+   "z": -1.1610991112541926,
+   "p": 0.9008198360327935,
+   "sameSideAsClaimed": false
+  },
+  {
+   "name": "same-last-digit-pairs",
+   "what": "A draw holds more pairs of numbers sharing a last digit (10/20/30 apart, same rack column) than a fair draw.",
+   "direction": "+",
+   "hunterProbabilityReal": 0.05,
+   "hidden": 0.8283333333333334,
+   "fair": 0.7975776666666666,
+   "sd": 0.032242459430246805,
+   "z": 0.95388711686847,
+   "p": 0.17696460707858427,
+   "sameSideAsClaimed": true
+  },
+  {
+   "name": "baloto-avoids-prev-revancha",
+   "what": "Tonight's baloto shares fewer numbers with the previous night's revancha than chance (25/43).",
+   "direction": "-",
+   "hunterProbabilityReal": 0.05,
+   "hidden": 0.5886287625418061,
+   "fair": 0.5809886287625418,
+   "sd": 0.039708943853009444,
+   "z": 0.1924033489167022,
+   "p": 0.6006798640271945,
+   "sameSideAsClaimed": false
+  },
+  {
+   "name": "cold-38-17",
+   "what": "Numbers 38 and 17 appear less often than 5/43 each, on both machines.",
+   "direction": "-",
+   "hunterProbabilityReal": 0.04,
+   "hidden": 0.24166666666666667,
+   "fair": 0.23273566666666665,
+   "sd": 0.017987990286731745,
+   "z": 0.49649793321200997,
+   "p": 0.7090581883623275,
+   "sameSideAsClaimed": false
+  },
+  {
+   "name": "anti-repeat-32",
+   "what": "Each draw shares fewer numbers with the 32 draws before it (both machines interleaved) than chance: frequencies are too even.",
+   "direction": "-",
+   "hunterProbabilityReal": 0.03,
+   "hidden": 0.582369323050557,
+   "fair": 0.5815083119108826,
+   "sd": 0.005041875639710301,
+   "z": 0.1707719906641486,
+   "p": 0.5756848630273945,
+   "sameSideAsClaimed": false
+  }
+ ],
+ "picker": {
+  "nights": 300,
+  "ballNights": 63,
+  "ballExpected": 70.3125,
+  "ballZ": -0.9966474413999062,
+  "ticketMatchesPerDraw": [
+   0.5833333333333334,
+   0.5483333333333333
+  ],
+  "ticketZ": [
+   0.06962503450169753,
+   -1.1878030885989999
+  ],
+  "threeOrMore": 9,
+  "threeOrMoreExpected": 9.001888638871055,
+  "bestMatch": 3,
+  "sameBallNights": 0,
+  "sharedNumbersPerNight": 0.0,
+  "nightsPairChanged": 226
+ }
+}

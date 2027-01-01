@@ -1,0 +1,5 @@
+
+=== CONFIRM 701-859 (looked at once, chosen pair only) ===
+pooled    n= 318  top2  31 (exp 39.8, z -1.48)  ball rank 8.761 (8.5, z -1.01)  top5 mains 0.6164 (0.5814, z +0.91)  main rank 22.076 (22, z -0.26)  zsum -1.84  LL ball 4.3535 (ln16 2.7726)  LL main 5.1507 (ln43 3.7612)
+baloto    n= 159  top2  18 (exp 19.9, z -0.45)  ball rank 8.969 (8.5, z -1.28)  top5 mains 0.5912 (0.5814, z +0.18)  main rank 22.057 (22, z -0.14)  zsum -1.69  LL ball 4.3359 (ln16 2.7726)  LL main 5.1743 (ln43 3.7612)
+revancha  n= 159  top2  13 (exp 19.9, z -1.65)  ball rank 8.553 (8.5, z -0.15)  top5 mains 0.6415 (0.5814, z +1.11)  main rank 22.096 (22, z -0.23)  zsum -0.91  LL ball 4.3711 (ln16 2.7726)  LL main 5.1270 (ln43 3.7612)

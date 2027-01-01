@@ -1,0 +1,16 @@
+Written 2026-12-25 before any dev result was read (only the first Chronos smoke test and timings had been seen).
+
+Candidates (all parameters fixed here, none tuned afterwards):
+ 1 chronos-bolt-tiny  / indicator series (0/1 per night, full history), score = mean of the 9 quantile forecasts for the next step
+ 2 chronos-bolt-tiny  / rolling-count series (balls: 32 nights, mains: 16 nights), same read-out
+ 3 chronos-bolt-small / indicator
+ 4 chronos-bolt-small / rolling count
+ 5 TabPFN v2 (open weights) on 8 lag features (absence, previous gap, f10, f50, f200, all-time rate, other machine's absence and f50),
+   context 2000 random past rows (both machines pooled), refit every 25 nights, 2 estimators
+ 6 distilgpt2 in-context: balls = last 200 balls as tokens; mains = last 60 draws in a fixed pseudo-random order, read the first token of the next draw
+ 7 rank-average ensemble of 1..6 (added only as a seventh candidate, equal weights)
+
+Selection rule: on nights 401-700, both machines pooled, pick for the BALLS the candidate with the largest
+top2_z + ballrank_z, and for the MAINS the candidate with the largest top5_z + mainrank_z (z oriented so + = good).
+Then look at 701-859 once, for the chosen pair only, and freeze whatever it says.
+Things tried = 7 candidates x 2 targets = 14. Bonferroni two-sided 5% over 14: |z| > 2.91 (single metric).

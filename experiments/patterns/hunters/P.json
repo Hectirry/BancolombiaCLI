@@ -1,0 +1,89 @@
+{
+ "hunter": "experiments/patterns/hunters/P.py",
+ "hiddenDraws": 600,
+ "from": "2024-12-04",
+ "to": "2026-12-30",
+ "sims": 5000,
+ "claims": [
+  {
+   "name": "same-last-digit-pairs",
+   "what": "Numbers ending in the same digit (e.g. 2, 12, 32) come out together in one draw more often than chance.",
+   "direction": "+",
+   "hunterProbabilityReal": 0.04,
+   "hidden": 0.8283333333333334,
+   "fair": 0.7975776666666666,
+   "sd": 0.032242459430246805,
+   "z": 0.95388711686847,
+   "p": 0.17696460707858427,
+   "sameSideAsClaimed": true
+  },
+  {
+   "name": "revancha-to-next-baloto-repeat",
+   "what": "Numbers drawn in a night's revancha reappear in the baloto draw of the following draw night less often than chance.",
+   "direction": "-",
+   "hunterProbabilityReal": 0.03,
+   "hidden": 0.5886287625418061,
+   "fair": 0.5809886287625418,
+   "sd": 0.039708943853009444,
+   "z": 0.1924033489167022,
+   "p": 0.6006798640271945,
+   "sameSideAsClaimed": false
+  },
+  {
+   "name": "baloto-superbalota-11",
+   "what": "On the baloto machine the Super Balota 11 comes out more often than 1 in 16 (a marginal bias, not a combination pattern).",
+   "direction": "+",
+   "hunterProbabilityReal": 0.03,
+   "hidden": 0.04666666666666667,
+   "fair": 0.06282333333333333,
+   "sd": 0.013914976344452283,
+   "z": -1.1610991112541926,
+   "p": 0.9008198360327935,
+   "sameSideAsClaimed": false
+  },
+  {
+   "name": "even-recurrence-blocks",
+   "what": "Within each machine, each number's count per block of 10 draws varies less than chance (numbers recur too evenly).",
+   "direction": "-",
+   "hunterProbabilityReal": 0.02,
+   "hidden": 1.009250645994832,
+   "fair": 0.9934923875968993,
+   "sd": 0.027698579749394478,
+   "z": 0.5689193648377319,
+   "p": 0.7216556688662268,
+   "sameSideAsClaimed": false
+  },
+  {
+   "name": "sb-last-digit-avoids-numbers",
+   "what": "The Super Balota's last digit coincides with the last digit of one of the five numbers less often than chance.",
+   "direction": "-",
+   "hunterProbabilityReal": 0.015,
+   "hidden": 0.4166666666666667,
+   "fair": 0.4308913333333333,
+   "sd": 0.020330190259808194,
+   "z": -0.6996819254952124,
+   "p": 0.2571485702859428,
+   "sameSideAsClaimed": true
+  }
+ ],
+ "picker": {
+  "nights": 300,
+  "ballNights": 61,
+  "ballExpected": 70.3125,
+  "ballZ": -1.2692347757998808,
+  "ticketMatchesPerDraw": [
+   0.585,
+   0.5733333333333334
+  ],
+  "ticketZ": [
+   0.1295025641731593,
+   -0.2896401435270732
+  ],
+  "threeOrMore": 11,
+  "threeOrMoreExpected": 9.001888638871055,
+  "bestMatch": 3,
+  "sameBallNights": 0,
+  "sharedNumbersPerNight": 0.0,
+  "nightsPairChanged": 267
+ }
+}
