@@ -282,6 +282,23 @@ ticket against the draw after the last one in the dataset, so between a draw
 and its publication it would stamp the night just played — update first, and
 if the result is not out, record after it is.
 
+On 2026-12-31 he asked for "a dispersion analysis, like the one of the planes
+that came back from the Second World War" — Wald's survivorship argument:
+look where the holes are missing. `experiments/wald/wald.ts`, fixed and
+committed before its first run on the real draws: triples never drawn over
+both machines 2 188 against 2 222.0 ± 36.4 (17.9 % of fair histories as few),
+quadruples 113 316 against 113 275.0 ± 20.9 (2.7 % as many, the smallest of
+eleven cells against 0.45 %); a walk-forward ticket built from never-hit
+triples matched 0.5889 a draw (z +0.39) and the most-hit one 0.5770 (−0.23)
+over 630 nights; a planted blind zone is found at z −3.3 to −7.3. No zone
+without holes, and 99.78 % of the quintets have never come out only because
+2 115 shots cannot reach them. The survivors are in the fleet: the best of a
+million fair players shows the ball on 41 % of nights against 23.4 %, and
+every documented case of a beaten lottery was prize rules, a readable ticket,
+a biased wheel or fraud — never a ball machine predicted. `impactos.png`
+(`chart.ts`) is the picture he was sent. Nothing changes; no ticket was
+handed.
+
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
 `baloto algorithms` (`src/baloto/algorithms.ts`) runs the predictors that
@@ -365,6 +382,7 @@ a tiebreak.
 | The leading rule's "cold" family (windows 50/100/200, recency-weighted, rank-sum ensemble, cold-and-absent), pre-registered | whether "cold" at z = +1.62 is signal or the max of 13 noises | TESTED 2026-10-06 `docs/PRERREGISTRO.md`: a uniform prior never changes the cold order (monotone in the count); the reported cell (n=3, warmup 400) is the max of a 16-cell grid; all excess sits in the middle third (z +2.40, outer thirds +0.03/+0.37); fair Monte Carlo of the rule itself gives P(z ≥ 1.62) = 0.058; cold played 11 triples, modal 6-9-15 (fixed z +1.20, rank 75/560), today's 1-4-8 ranks 535/560; six variants ENTERED (`coldFamilyRules`), all within ±1.05 against a 19-rule threshold of 3.01. Live hypothesis needs 1 767 nights. Verdict: noise. |
 | Evenness of the counts (Pearson statistic of the final counts, cold and hot numbers walk-forward, repeats at lags 1–3, against 20 000 fair pairs of machines) | draws that remember: numbers that are behind catching up | TESTED 2026-12-25 (`experiments/dispersion/`), **watch item**: both machines' main numbers are more even than a fair machine usually leaves them — Pearson 23.06 (Baloto, 2.1 % of fair machines as even) and 27.73 (Revancha, 9.5 %), both together 0.8 % (27.78 and 0.9 % once one Revancha number was corrected, `experiments/official-crosscheck/`); the five least drawn of each machine matched 0.6128 a draw (z +1.96), the five most drawn 0.5402 (−2.60), against 2.97 for the main-number tournament. Found by looking, among dozens of tests. Not playable: the two machines' counts are unrelated (−0.034) and a ticket plays both draws, so the five least drawn over both matched 0.5781 against 0.5811. The Súper Balota shows nothing (26.8 %). Pairs add nothing beyond the single counts (`experiments/audit/`); the 2017 nights neither confirm nor dissolve it (1.6 % with them). |
 | Pair uniformity (Genest–Lockhart–Stephens, Canada 6/49), order statistics of the sorted numbers (Coronel-Brizio, the test that rejected Mexico's Melate at p = 0.006), era splits at the two operational changes (2022-05-25 new operator, 2022-09-28 new studio) | two balls that travel together; a machine that favours low or high numbers; a change of balls or machine | TESTED 2026-12-25 (`experiments/audit/`), 20 000 fair histories: pair statistic 1 681.7 against 1 785.2 ± 70.2 (7.0 % as low) and exactly at the middle (50.8 %) once the single counts are taken out; order statistics Q 4.38 and 1.50 against 5.0 ± 3.2; the eight era cells between 6.7 % and 79 %. Nothing. The audits by ball set and by order of extraction that the UK allows cannot be run: Baloto publishes neither (at least five sets per game, tonight's chosen by a certified generator; the signed record of machines and sets exists and is not published). |
+| Survivorship, Wald's question (combinations of numbers never drawn, the number × ball board, tickets built from never-hit and most-hit triples) | a blind zone of the board, or a machine that evens itself out above the level of single numbers | TESTED 2026-12-31 (`experiments/wald/`), script committed before the real run, 20 000 fair histories: never-drawn triples 2 188 against 2 222.0 ± 36.4, quadruples 113 316 against 113 275.0 ± 20.9 (2.7 %, the smallest of eleven cells against 0.45 %), board p = 0.95 and 0.49; walk-forward 630 nights, never-hit 0.5889 a draw (z +0.39), most-hit 0.5770 (−0.23), balls +0.38 and −1.25 against 2.50. A planted blind zone (draws with three numbers up to 14 drawn again half of the time) is found at z −3.25 and −4.20. Null. |
 | The 2017 nights as a holdout (the game began 2017-04-22; the dataset starts 2018-01-03, so 73 Baloto and 18 Revancha nights had never been read) | a lasting preference of a machine: let 2018–2026 "predict" 2017 | TESTED 2026-12-25 (`experiments/holdout-2017/`), six tests written before any figure was computed: the two most drawn balls of each machine came out 18 times in 91 draws against 11.4 (z +2.10, the only one that leans; family threshold 2.64; mean rank +0.81; their rate in 2017, 17.8 % and 27.8 %, is above their own selected rate of 15.1 % and 14.3 % in 2018–2026, so the excess is luck on any reading); five most drawn numbers −0.60, five least drawn +0.94, correlation of the counts −0.09 (fair ± 0.15); Súper Balota 10 came out 5 times against 4.6; Baloto's lag-2 shortage is 0.6197 there against 0.5814. The nights were merged into the dataset afterwards, the same day, at the owner's request (`rules.ts`, `FORMAT_START_DATE`). |
 
 ### Information theory & algorithmic randomness
