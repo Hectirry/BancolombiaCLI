@@ -1114,6 +1114,27 @@
       "note": "the fresh agent's tickets (experiments/naive/), handed to the owner on 2026-12-30 23:50 COT for 2027-01-02; recorded once the 2026-12-30 draw was in the dataset. Its own method: coverage, numbers above 31 by a hash. Replay on 629 nights: 149 nights with the ball against 147.4 (z +0.15).",
       "revancha": true,
       "cost": 18000
+    },
+    {
+      "recordedAt": "2027-01-01T00:46:03.717Z",
+      "targetDate": "2027-01-02",
+      "game": "baloto",
+      "model": "wald/least-hit",
+      "tickets": [
+        {
+          "main": [
+            12,
+            18,
+            23,
+            24,
+            30
+          ],
+          "super": 15
+        }
+      ],
+      "note": "the owner asked for the ticket made of combinations that never came out (experiments/wald/, rule least-hit-exact): no quintet is left whose ten triples were never drawn; leaving out the ten numbers and the balls 13 and 14 on record for the night, this is the only one with a single triple drawn once (18 23 30, Revancha 2024-03-30). Ball: the one that came out least next to these numbers. Replay on 630 nights: 0.6222 matches a draw (z +2.13 against 2.64 for six cells; 2 of 40 fair machines show as much), ball 79 against 78.8. An order among equals.",
+      "revancha": true,
+      "cost": 9000
     }
   ]
 }

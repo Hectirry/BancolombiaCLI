@@ -153,6 +153,8 @@
     "ballExpected": 78.75,
     "ballZ": 0.37824434307572014,
     "nightsTicketChanged": 37,
+    "meanTripleDrawsInTicket": 1.3682539682539683,
+    "nightsWithNoTripleEverDrawn": 133,
     "ticketForNextNight": {
      "main": [
       3,
@@ -162,7 +164,8 @@
       41
      ],
      "ball": 6
-    }
+    },
+    "tripleDrawsInNextTicket": 4
    },
    {
     "rule": "most-hit",
@@ -176,6 +179,8 @@
     "ballExpected": 78.75,
     "ballZ": -1.2511159040196895,
     "nightsTicketChanged": 42,
+    "meanTripleDrawsInTicket": 35.042857142857144,
+    "nightsWithNoTripleEverDrawn": 0,
     "ticketForNextNight": {
      "main": [
       2,
@@ -184,8 +189,35 @@
       28,
       34
      ],
-     "ball": 13
-    }
+     "ball": 12
+    },
+    "tripleDrawsInNextTicket": 41
+   },
+   {
+    "rule": "least-hit-exact",
+    "draws": 1260,
+    "matchesPerDraw": 0.6222222222222222,
+    "matchesZ": 2.125547889827066,
+    "threeOrMore": 8,
+    "threeOrMoreExpected": 9.451983070814608,
+    "bestMatch": 3,
+    "ballHits": 79,
+    "ballExpected": 78.75,
+    "ballZ": 0.029095718698132315,
+    "nightsTicketChanged": 27,
+    "meanTripleDrawsInTicket": 0.13333333333333333,
+    "nightsWithNoTripleEverDrawn": 546,
+    "ticketForNextNight": {
+     "main": [
+      12,
+      18,
+      23,
+      24,
+      30
+     ],
+     "ball": 15
+    },
+    "tripleDrawsInNextTicket": 1
    }
   ]
  },

@@ -16,6 +16,7 @@
  *     they bought?
  *
  *   bun experiments/wald/wald.ts [--sims 5000] [--seed 1943] [--fair <seed> | --planted <seed> [--redraw 0.5]] [--out results.json]
+ *                                [--balls "n n"] [--avoid "n n n"]   (on record for the next night: left out of its ticket)
  *
  * `--fair <seed>` replaces the real numbers by a fair machine's on the real
  * dates, `--planted <seed>` by a machine with a blind zone (a share `--redraw`
@@ -45,6 +46,10 @@ const FAIR = opt("--fair");
 const PLANTED = opt("--planted");
 const REDRAW = Number(opt("--redraw", "0.5"));
 const OUT = opt("--out");
+// The ticket for the next night leaves out what is already on record for it (rules 2 and 5 across entries).
+const list = (text?: string) => (text ?? "").split(/[\s,]+/).filter(Boolean).map(Number);
+const AVOID_BALLS = new Set(list(opt("--balls")));
+const AVOID_NUMBERS = new Set(list(opt("--avoid")));
 const FIRST_NIGHT = 401; // the window every walk-forward test of the study uses
 
 type Plain = { date: string; main: number[]; ball: number };
@@ -186,7 +191,7 @@ function boardTest(draws: Plain[], rng: () => number, sims: number) {
 
 // ── 1c. Playing where the holes are missing, walk-forward ───────────────────
 
-type Rule = "never-hit" | "most-hit";
+type Rule = "never-hit" | "most-hit" | "least-hit-exact";
 
 /**
  * A quintet built one number at a time from the counts of every draw before
@@ -194,7 +199,8 @@ type Rule = "never-hit" | "most-hit";
  * that came out together least (most) often, then three times the number that
  * adds the fewest (most) already-drawn triples, then pairs, then appearances,
  * then the lowest number. The ball is the one that came out least (most)
- * often next to those five numbers.
+ * often next to those five numbers. `least-hit-exact` looks at every quintet
+ * instead (see `exact`).
  */
 class History {
   single = new Int32Array(N);
@@ -224,7 +230,98 @@ class History {
     return this.triple[(x * N + y) * N + z]!;
   }
 
-  ticket(rule: Rule): { main: number[]; ball: number } {
+  /**
+   * The quintet whose ten triples have come out the fewest times, by looking
+   * at every quintet (added 2027-01-01: the one-number-at-a-time rule above
+   * does not reach the minimum). Ties: the fewest pair appearances, then the
+   * fewest single appearances, then the first in order.
+   */
+  exact(avoidNumbers = new Set<number>(), avoidBalls = new Set<number>()): { main: number[]; ball: number } {
+    const ok: number[] = [];
+    for (let x = 0; x < N; x++) if (!avoidNumbers.has(x + 1)) ok.push(x);
+    const T = this.triple;
+    const P = this.pair;
+    const S = this.single;
+    const n = ok.length;
+    let best = Infinity;
+    let bestPair = Infinity;
+    let bestSingle = Infinity;
+    let chosen: number[] = [];
+    for (let i = 0; i < n; i++) {
+      const a = ok[i]!;
+      for (let j = i + 1; j < n; j++) {
+        const b = ok[j]!;
+        const ab = (a * N + b) * N;
+        for (let k = j + 1; k < n; k++) {
+          const c = ok[k]!;
+          const t3 = T[ab + c]!;
+          if (t3 > best) continue;
+          const ac = (a * N + c) * N;
+          const bc = (b * N + c) * N;
+          for (let l = k + 1; l < n; l++) {
+            const d = ok[l]!;
+            const t4 = t3 + T[ab + d]! + T[ac + d]! + T[bc + d]!;
+            if (t4 > best) continue;
+            const ad = (a * N + d) * N;
+            const bd = (b * N + d) * N;
+            const cd = (c * N + d) * N;
+            for (let m = l + 1; m < n; m++) {
+              const e = ok[m]!;
+              const t5 = t4 + T[ab + e]! + T[ac + e]! + T[ad + e]! + T[bc + e]! + T[bd + e]! + T[cd + e]!;
+              if (t5 > best) continue;
+              const pairs =
+                P[a * N + b]! + P[a * N + c]! + P[a * N + d]! + P[a * N + e]! + P[b * N + c]! +
+                P[b * N + d]! + P[b * N + e]! + P[c * N + d]! + P[c * N + e]! + P[d * N + e]!;
+              const singles = S[a]! + S[b]! + S[c]! + S[d]! + S[e]!;
+              if (t5 < best || pairs < bestPair || (pairs === bestPair && singles < bestSingle)) {
+                best = t5;
+                bestPair = pairs;
+                bestSingle = singles;
+                chosen = [a, b, c, d, e];
+              }
+            }
+          }
+        }
+      }
+    }
+    return { main: chosen.map((x) => x + 1), ball: this.ballFor(chosen, 1, avoidBalls) + 1 };
+  }
+
+  /** The ball that came out least (sign 1) or most (sign −1) often next to these numbers. */
+  private ballFor(chosen: number[], sign: number, avoidBalls: Set<number>): number {
+    let best: number[] | null = null;
+    let ball = 0;
+    for (let b = 0; b < BALLS; b++) {
+      if (avoidBalls.has(b + 1)) continue;
+      let c = 0;
+      for (const x of chosen) c += this.board[x * BALLS + b]!;
+      const key = [sign * c, sign * this.ballCount[b]!, b];
+      let better = !best;
+      if (best) {
+        for (let i = 0; i < key.length; i++)
+          if (key[i] !== best[i]) {
+            better = key[i]! < best[i]!;
+            break;
+          }
+      }
+      if (better) {
+        best = key;
+        ball = b;
+      }
+    }
+    return ball;
+  }
+
+  /** How many times the ten triples of a quintet have come out, all together. */
+  triplesDrawn(main: number[]): number {
+    const n = subsets([...main].sort((p, q) => p - q), 3, this.buf);
+    let total = 0;
+    for (let j = 0; j < n; j++) total += this.triple[this.buf[j]!]!;
+    return total;
+  }
+
+  ticket(rule: Rule, avoidNumbers = new Set<number>(), avoidBalls = new Set<number>()): { main: number[]; ball: number } {
+    if (rule === "least-hit-exact") return this.exact(avoidNumbers, avoidBalls);
     const sign = rule === "never-hit" ? 1 : -1;
     const better = (a: number[], b: number[]) => {
       for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i]! < b[i]!;
@@ -234,6 +331,7 @@ class History {
     let chosen: number[] = [];
     for (let a = 0; a < N; a++)
       for (let b = a + 1; b < N; b++) {
+        if (avoidNumbers.has(a + 1) || avoidNumbers.has(b + 1)) continue;
         const key = [sign * this.pair[a * N + b]!, sign * (this.single[a]! + this.single[b]!), a, b];
         if (!best || better(key, best)) {
           best = key;
@@ -244,7 +342,7 @@ class History {
       best = null;
       let pick = -1;
       for (let x = 0; x < N; x++) {
-        if (chosen.includes(x)) continue;
+        if (chosen.includes(x) || avoidNumbers.has(x + 1)) continue;
         let t = 0;
         let p = 0;
         for (let i = 0; i < chosen.length; i++) {
@@ -259,17 +357,7 @@ class History {
       }
       chosen.push(pick);
     }
-    best = null;
-    let ball = 0;
-    for (let b = 0; b < BALLS; b++) {
-      let c = 0;
-      for (const x of chosen) c += this.board[x * BALLS + b]!;
-      const key = [sign * c, sign * this.ballCount[b]!, b];
-      if (!best || better(key, best)) {
-        best = key;
-        ball = b;
-      }
-    }
+    const ball = this.ballFor(chosen, sign, avoidBalls);
     return { main: chosen.map((x) => x + 1).sort((a, b) => a - b), ball: ball + 1 };
   }
 }
@@ -280,10 +368,11 @@ function walkForward(baloto: Plain[], revancha: Plain[]) {
   for (const d of revancha) byDate.set(d.date, { ...byDate.get(d.date), revancha: d });
   const dates = [...byDate.keys()].sort();
   const history = new History();
-  const rules: Rule[] = ["never-hit", "most-hit"];
+  const rules: Rule[] = ["never-hit", "most-hit", "least-hit-exact"];
+  type Tally = { draws: number; matches: number; three: number; ballHits: number; best: number; changed: number; last: string; tripleHits: number; clean: number };
   const score = Object.fromEntries(
-    rules.map((r) => [r, { draws: 0, matches: 0, three: 0, ballHits: 0, best: 0, changed: 0, last: "" }]),
-  ) as Record<Rule, { draws: number; matches: number; three: number; ballHits: number; best: number; changed: number; last: string }>;
+    rules.map((r) => [r, { draws: 0, matches: 0, three: 0, ballHits: 0, best: 0, changed: 0, last: "", tripleHits: 0, clean: 0 }]),
+  ) as Record<Rule, Tally>;
   let paired = 0;
   let nights = 0;
   let first = "";
@@ -302,6 +391,9 @@ function walkForward(baloto: Plain[], revancha: Plain[]) {
           const text = `${t.main.join(" ")} + ${t.ball}`;
           if (s.last && s.last !== text) s.changed++;
           s.last = text;
+          const hits = history.triplesDrawn(t.main);
+          s.tripleHits += hits;
+          if (hits === 0) s.clean++;
           for (const d of [night.baloto, night.revancha]) {
             const m = d.main.filter((x) => t.main.includes(x)).length;
             s.draws++;
@@ -330,7 +422,10 @@ function walkForward(baloto: Plain[], revancha: Plain[]) {
       ballExpected: s.draws / BALLS,
       ballZ: (s.ballHits - s.draws / BALLS) / Math.sqrt((s.draws * 15) / 256),
       nightsTicketChanged: s.changed,
-      ticketForNextNight: history.ticket(rule),
+      meanTripleDrawsInTicket: s.tripleHits / nights,
+      nightsWithNoTripleEverDrawn: s.clean,
+      ticketForNextNight: history.ticket(rule, AVOID_NUMBERS, AVOID_BALLS),
+      tripleDrawsInNextTicket: history.triplesDrawn(history.ticket(rule, AVOID_NUMBERS, AVOID_BALLS).main),
     };
   });
   return { nights, first, last, rules: out };
@@ -456,10 +551,12 @@ console.log(
 );
 for (const r of wf.rules)
   console.log(
-    `${r.rule.padEnd(10)} ${r.matchesPerDraw.toFixed(4)} matches a draw (z ${r.matchesZ >= 0 ? "+" : ""}${r.matchesZ.toFixed(2)}); ` +
+    `${r.rule.padEnd(16)} ${r.matchesPerDraw.toFixed(4)} matches a draw (z ${r.matchesZ >= 0 ? "+" : ""}${r.matchesZ.toFixed(2)}); ` +
       `three or more ${r.threeOrMore} against ${r.threeOrMoreExpected.toFixed(1)} (best ${r.bestMatch}); ` +
       `ball ${r.ballHits} against ${r.ballExpected.toFixed(1)} (z ${r.ballZ >= 0 ? "+" : ""}${r.ballZ.toFixed(2)}); ` +
-      `ticket changed on ${r.nightsTicketChanged} of ${wf.nights - 1} nights; next: ${r.ticketForNextNight.main.join(" ")} + ${r.ticketForNextNight.ball}`,
+      `ticket changed on ${r.nightsTicketChanged} of ${wf.nights - 1} nights; its ten triples had come out ${r.meanTripleDrawsInTicket.toFixed(2)} times on average ` +
+      `(none on ${r.nightsWithNoTripleEverDrawn} nights); next: ${r.ticketForNextNight.main.join(" ")} + ${r.ticketForNextNight.ball} ` +
+      `(its ten triples have come out ${r.tripleDrawsInNextTicket} times)`,
   );
 
 // 2

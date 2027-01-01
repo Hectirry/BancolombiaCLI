@@ -288,7 +288,7 @@ look where the holes are missing. `experiments/wald/wald.ts`, fixed and
 committed before its first run on the real draws: triples never drawn over
 both machines 2 188 against 2 222.0 ± 36.4 (17.9 % of fair histories as few),
 quadruples 113 316 against 113 275.0 ± 20.9 (2.7 % as many, the smallest of
-eleven cells against 0.45 %); a walk-forward ticket built from never-hit
+eleven cells against 0.45 %); a walk-forward ticket built from the least-hit
 triples matched 0.5889 a draw (z +0.39) and the most-hit one 0.5770 (−0.23)
 over 630 nights; a planted blind zone is found at z −3.3 to −7.3. No zone
 without holes, and 99.78 % of the quintets have never come out only because
@@ -296,8 +296,20 @@ without holes, and 99.78 % of the quintets have never come out only because
 million fair players shows the ball on 41 % of nights against 23.4 %, and
 every documented case of a beaten lottery was prize rules, a readable ticket,
 a biased wheel or fraud — never a ball machine predicted. `impactos.png`
-(`chart.ts`) is the picture he was sent. Nothing changes; no ticket was
-handed.
+(`chart.ts`) is the picture he was sent. The next day he asked for "the ticket
+with combinations that never came out". Building it showed that the rule
+above adds one number at a time and misses the minimum, so `least-hit-exact`
+went in (every quintet looked at; tie-breaks written before its replay): no
+quintet is left whose ten triples were never drawn — each of the 962 598 has
+shared three numbers with some draw, three of them only once. Replay, 630
+nights: 0.6222 matches a draw (z +2.13 against 2.64 for six cells; 2 of 40
+fair machines show as much; its tie-break is the cold strategy at the level
+of pairs, the evenness watch item again), ball 79 against 78.8. Family
+`wald/least-hit`, never `super/*`:
+`bun experiments/wald/wald.ts --sims 50 --balls "<balls on record>" --avoid "<numbers on record>"`
+prints it on the `least-hit-exact` line. First use: 12 18 23 24 30 + 15 for
+2027-01-02. Say that a clean ticket does not exist, which one this is, and
+that it is an order among equals.
 
 ## Baloto: "have you tried machine learning?" — yes, it is measured
 
